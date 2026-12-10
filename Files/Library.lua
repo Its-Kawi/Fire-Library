@@ -13034,52 +13034,51 @@ local function tryHttpGet()
 end
 
 local function httpG()
-    local s, r = pcall(tryHttpGet)
-    if s then
-        local s, d = pcall(http.JSONDecode, http, r)
-        if s then
-            succ = true
-            data = d
-            wf("FireLibrary/Cache/Translations.raw")
-        end
-    end
+	local s, r = pcall(tryHttpGet)
+	if s then
+		local s, d = pcall(http.JSONDecode, http, r)
+		if s and r:gsub("\n\r\f\t \0", "") ~= "" then
+			succ = true
+			data = d
+			wf("FireLibrary/Cache/Translations.raw", r)
+		end
+	end
 end
 
 if rf and wf then
-    local s, gottenFile = pcall(rf, "FireLibrary/Cache/Translations.raw")
-    if s then
-        local s, d = pcall(http.JSONDecode, http, gottenFile)
-        if s then
-            succ = true
-            data = d
-        end
-    end
-    
-    if not succ then
-        local req = getfenv().request
-        local newData
-        
-        if req then
-            local s, r = pcall(req, { Url = neededURL, Method = "GET" })
-            s = s and (r.Success or r.StatusCode < 300)
-            
-            if not s then
-                local s, r = pcall(tryHttpGet)
-                if s then
-                    httpG()
-                end
-			else
-				local s, d = pcall(http.JSONDecode, http, r.Body or r.Text or r.Content or "")
+	local s, gottenFile = pcall(rf, "FireLibrary/Cache/Translations.raw")
+	if s then
+		local s, d = pcall(http.JSONDecode, http, gottenFile)
+		if s then
+			succ = true
+			data = d
+		end
+	end
+	
+	if not succ then
+		local req = getfenv().request
+		if req then
+			local s, r = pcall(req, { Url = neededURL, Method = "GET" })
+			s = s and (r.Success or r.StatusCode < 300)
+			
+			if not s then
+				local s, r = pcall(tryHttpGet)
 				if s then
+					httpG()
+				end
+			else
+				local t = r.Body or r.Text or r.Content or ""
+				local s, d = pcall(http.JSONDecode, http, t)
+				if s and t:gsub("\n\r\f\t \0", "") ~= "" then
 					succ = true
 					data = d
-					wf("FireLibrary/Cache/Translations.raw")
+					wf("FireLibrary/Cache/Translations.raw", t)
 				end
-            end
-        else
-            httpG()
-        end
-    end
+			end
+		else
+			httpG()
+		end
+	end
 end
 
 if not succ then
