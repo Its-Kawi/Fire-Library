@@ -942,6 +942,10 @@ Update `window.Options.Theme` using valid `Color3` values and call `window:Refre
 
 Icon strings must match identifiers available to the library. Some text formatting is field-specific. Try a known bundled icon and plain text first, then add formatting back incrementally.
 
+### UI library takes too long to load
+
+Your environment supports: writefile & readfile, game:HttpGet/request - library tries to download all of it's translations, so make sure to pre-install those into `FireLibrary/Cache/Translations.raw` from the https://raw.githubusercontent.com/Its-Kawi/Fire-Library/refs/heads/main/Files/Translations/Full.raw if you want it to load instantly!
+
 ---
 
 ## Quick API reference
