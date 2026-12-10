@@ -13068,6 +13068,13 @@ if rf and wf then
                 if s then
                     httpG()
                 end
+			else
+				local s, d = pcall(http.JSONDecode, http, r.Body or r.Text or r.Content or "")
+				if s then
+					succ = true
+					data = d
+					wf("FireLibrary/Cache/Translations.raw")
+				end
             end
         else
             httpG()
