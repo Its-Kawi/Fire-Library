@@ -305,137 +305,149 @@ local objects = {
     ["Instance296"] = Instance.new("TextLabel");
     ["Instance297"] = Instance.new("Frame");
     ["Instance298"] = Instance.new("Frame");
-    ["Instance299"] = Instance.new("CanvasGroup");
+    ["Instance299"] = Instance.new("TextButton");
     ["Instance300"] = Instance.new("Frame");
-    ["Instance301"] = Instance.new("CanvasGroup");
-    ["Instance302"] = Instance.new("TextButton");
-    ["Instance303"] = Instance.new("UIGradient");
+    ["Instance301"] = Instance.new("TextLabel");
+    ["Instance302"] = Instance.new("CanvasGroup");
+    ["Instance303"] = Instance.new("UIStroke");
     ["Instance304"] = Instance.new("UICorner");
-    ["Instance305"] = Instance.new("UIStroke");
-    ["Instance306"] = Instance.new("UIStroke");
+    ["Instance305"] = Instance.new("CanvasGroup");
+    ["Instance306"] = Instance.new("UICorner");
     ["Instance307"] = Instance.new("Frame");
-    ["Instance308"] = Instance.new("TextButton");
-    ["Instance309"] = Instance.new("UICorner");
-    ["Instance310"] = Instance.new("UICorner");
-    ["Instance311"] = Instance.new("Folder");
-    ["Instance312"] = Instance.new("TextButton");
+    ["Instance308"] = Instance.new("UICorner");
+    ["Instance309"] = Instance.new("UIGradient");
+    ["Instance310"] = Instance.new("Frame");
+    ["Instance311"] = Instance.new("CanvasGroup");
+    ["Instance312"] = Instance.new("Frame");
     ["Instance313"] = Instance.new("CanvasGroup");
-    ["Instance314"] = Instance.new("Frame");
-    ["Instance315"] = Instance.new("Frame");
-    ["Instance316"] = Instance.new("Frame");
-    ["Instance317"] = Instance.new("TextButton");
-    ["Instance318"] = Instance.new("CanvasGroup");
-    ["Instance319"] = Instance.new("UICorner");
-    ["Instance320"] = Instance.new("Frame");
-    ["Instance321"] = Instance.new("UIGradient");
-    ["Instance322"] = Instance.new("Frame");
-    ["Instance323"] = Instance.new("UIStroke");
-    ["Instance324"] = Instance.new("UICorner");
-    ["Instance325"] = Instance.new("Frame");
-    ["Instance326"] = Instance.new("UIGradient");
-    ["Instance327"] = Instance.new("UIStroke");
-    ["Instance328"] = Instance.new("TextButton");
-    ["Instance329"] = Instance.new("UIGradient");
-    ["Instance330"] = Instance.new("Frame");
-    ["Instance331"] = Instance.new("UIStroke");
-    ["Instance332"] = Instance.new("UIStroke");
-    ["Instance333"] = Instance.new("UICorner");
+    ["Instance314"] = Instance.new("TextButton");
+    ["Instance315"] = Instance.new("UIGradient");
+    ["Instance316"] = Instance.new("UICorner");
+    ["Instance317"] = Instance.new("UIStroke");
+    ["Instance318"] = Instance.new("UIStroke");
+    ["Instance319"] = Instance.new("Frame");
+    ["Instance320"] = Instance.new("TextButton");
+    ["Instance321"] = Instance.new("UICorner");
+    ["Instance322"] = Instance.new("UICorner");
+    ["Instance323"] = Instance.new("Folder");
+    ["Instance324"] = Instance.new("TextButton");
+    ["Instance325"] = Instance.new("CanvasGroup");
+    ["Instance326"] = Instance.new("Frame");
+    ["Instance327"] = Instance.new("Frame");
+    ["Instance328"] = Instance.new("Frame");
+    ["Instance329"] = Instance.new("TextButton");
+    ["Instance330"] = Instance.new("CanvasGroup");
+    ["Instance331"] = Instance.new("UICorner");
+    ["Instance332"] = Instance.new("Frame");
+    ["Instance333"] = Instance.new("UIGradient");
     ["Instance334"] = Instance.new("Frame");
     ["Instance335"] = Instance.new("UIStroke");
     ["Instance336"] = Instance.new("UICorner");
     ["Instance337"] = Instance.new("Frame");
-    ["Instance338"] = Instance.new("Folder");
-    ["Instance339"] = Instance.new("UIListLayout");
+    ["Instance338"] = Instance.new("UIGradient");
+    ["Instance339"] = Instance.new("UIStroke");
     ["Instance340"] = Instance.new("TextButton");
-    ["Instance341"] = Instance.new("TextLabel");
-    ["Instance342"] = Instance.new("UIPadding");
-    ["Instance343"] = Instance.new("TextBox");
-    ["Instance344"] = Instance.new("UIPadding");
-    ["Instance345"] = Instance.new("UIStroke");
-    ["Instance346"] = Instance.new("UICorner");
-    ["Instance347"] = Instance.new("TextButton");
-    ["Instance348"] = Instance.new("TextLabel");
-    ["Instance349"] = Instance.new("UIPadding");
-    ["Instance350"] = Instance.new("TextBox");
-    ["Instance351"] = Instance.new("UIPadding");
-    ["Instance352"] = Instance.new("UIStroke");
-    ["Instance353"] = Instance.new("UICorner");
-    ["Instance354"] = Instance.new("TextButton");
-    ["Instance355"] = Instance.new("TextLabel");
+    ["Instance341"] = Instance.new("UIGradient");
+    ["Instance342"] = Instance.new("Frame");
+    ["Instance343"] = Instance.new("UIStroke");
+    ["Instance344"] = Instance.new("UIStroke");
+    ["Instance345"] = Instance.new("UICorner");
+    ["Instance346"] = Instance.new("Frame");
+    ["Instance347"] = Instance.new("UIStroke");
+    ["Instance348"] = Instance.new("UICorner");
+    ["Instance349"] = Instance.new("Frame");
+    ["Instance350"] = Instance.new("Folder");
+    ["Instance351"] = Instance.new("UIListLayout");
+    ["Instance352"] = Instance.new("TextButton");
+    ["Instance353"] = Instance.new("TextLabel");
+    ["Instance354"] = Instance.new("UIPadding");
+    ["Instance355"] = Instance.new("TextBox");
     ["Instance356"] = Instance.new("UIPadding");
-    ["Instance357"] = Instance.new("TextBox");
-    ["Instance358"] = Instance.new("UIPadding");
-    ["Instance359"] = Instance.new("UIStroke");
-    ["Instance360"] = Instance.new("UICorner");
-    ["Instance361"] = Instance.new("TextButton");
-    ["Instance362"] = Instance.new("UIPadding");
-    ["Instance363"] = Instance.new("UIStroke");
-    ["Instance364"] = Instance.new("UICorner");
-    ["Instance365"] = Instance.new("Frame");
-    ["Instance366"] = Instance.new("Frame");
-    ["Instance367"] = Instance.new("UIListLayout");
-    ["Instance368"] = Instance.new("TextButton");
-    ["Instance369"] = Instance.new("UIAspectRatioConstraint");
-    ["Instance370"] = Instance.new("ImageLabel");
-    ["Instance371"] = Instance.new("TextLabel");
-    ["Instance372"] = Instance.new("Frame");
-    ["Instance373"] = Instance.new("UIStroke");
-    ["Instance374"] = Instance.new("UICorner");
-    ["Instance375"] = Instance.new("UIAspectRatioConstraint");
-    ["Instance376"] = Instance.new("Folder");
-    ["Instance377"] = Instance.new("TextButton");
-    ["Instance378"] = Instance.new("CanvasGroup");
-    ["Instance379"] = Instance.new("UIStroke");
-    ["Instance380"] = Instance.new("ImageLabel");
-    ["Instance381"] = Instance.new("UICorner");
-    ["Instance382"] = Instance.new("TextLabel");
-    ["Instance383"] = Instance.new("UICorner");
-    ["Instance384"] = Instance.new("UIStroke");
-    ["Instance385"] = Instance.new("Frame");
-    ["Instance386"] = Instance.new("UIStroke");
-    ["Instance387"] = Instance.new("TextLabel");
-    ["Instance388"] = Instance.new("UIPadding");
-    ["Instance389"] = Instance.new("TextLabel");
-    ["Instance390"] = Instance.new("Folder");
-    ["Instance391"] = Instance.new("Frame");
-    ["Instance392"] = Instance.new("UIListLayout");
-    ["Instance393"] = Instance.new("Frame");
-    ["Instance394"] = Instance.new("UIPadding");
-    ["Instance395"] = Instance.new("Frame");
-    ["Instance396"] = Instance.new("Frame");
-    ["Instance397"] = Instance.new("TextLabel");
-    ["Instance398"] = Instance.new("UIPadding");
-    ["Instance399"] = Instance.new("Frame");
-    ["Instance400"] = Instance.new("TextLabel");
-    ["Instance401"] = Instance.new("UIPadding");
-    ["Instance402"] = Instance.new("Frame");
-    ["Instance403"] = Instance.new("UIAspectRatioConstraint");
-    ["Instance404"] = Instance.new("ImageButton");
-    ["Instance405"] = Instance.new("ImageButton");
-    ["Instance406"] = Instance.new("Frame");
-    ["Instance407"] = Instance.new("UICorner");
+    ["Instance357"] = Instance.new("UIStroke");
+    ["Instance358"] = Instance.new("UICorner");
+    ["Instance359"] = Instance.new("TextButton");
+    ["Instance360"] = Instance.new("TextLabel");
+    ["Instance361"] = Instance.new("UIPadding");
+    ["Instance362"] = Instance.new("TextBox");
+    ["Instance363"] = Instance.new("UIPadding");
+    ["Instance364"] = Instance.new("UIStroke");
+    ["Instance365"] = Instance.new("UICorner");
+    ["Instance366"] = Instance.new("TextButton");
+    ["Instance367"] = Instance.new("TextLabel");
+    ["Instance368"] = Instance.new("UIPadding");
+    ["Instance369"] = Instance.new("TextBox");
+    ["Instance370"] = Instance.new("UIPadding");
+    ["Instance371"] = Instance.new("UIStroke");
+    ["Instance372"] = Instance.new("UICorner");
+    ["Instance373"] = Instance.new("TextButton");
+    ["Instance374"] = Instance.new("UIPadding");
+    ["Instance375"] = Instance.new("UIStroke");
+    ["Instance376"] = Instance.new("UICorner");
+    ["Instance377"] = Instance.new("Frame");
+    ["Instance378"] = Instance.new("Frame");
+    ["Instance379"] = Instance.new("UIListLayout");
+    ["Instance380"] = Instance.new("TextButton");
+    ["Instance381"] = Instance.new("UIAspectRatioConstraint");
+    ["Instance382"] = Instance.new("ImageLabel");
+    ["Instance383"] = Instance.new("TextLabel");
+    ["Instance384"] = Instance.new("Frame");
+    ["Instance385"] = Instance.new("UIStroke");
+    ["Instance386"] = Instance.new("UICorner");
+    ["Instance387"] = Instance.new("UIAspectRatioConstraint");
+    ["Instance388"] = Instance.new("Folder");
+    ["Instance389"] = Instance.new("TextButton");
+    ["Instance390"] = Instance.new("CanvasGroup");
+    ["Instance391"] = Instance.new("UIStroke");
+    ["Instance392"] = Instance.new("ImageLabel");
+    ["Instance393"] = Instance.new("UICorner");
+    ["Instance394"] = Instance.new("TextLabel");
+    ["Instance395"] = Instance.new("UICorner");
+    ["Instance396"] = Instance.new("UIStroke");
+    ["Instance397"] = Instance.new("Frame");
+    ["Instance398"] = Instance.new("UIStroke");
+    ["Instance399"] = Instance.new("TextLabel");
+    ["Instance400"] = Instance.new("UIPadding");
+    ["Instance401"] = Instance.new("TextLabel");
+    ["Instance402"] = Instance.new("Folder");
+    ["Instance403"] = Instance.new("Frame");
+    ["Instance404"] = Instance.new("UIListLayout");
+    ["Instance405"] = Instance.new("Frame");
+    ["Instance406"] = Instance.new("UIPadding");
+    ["Instance407"] = Instance.new("Frame");
     ["Instance408"] = Instance.new("Frame");
-    ["Instance409"] = Instance.new("Frame");
-    ["Instance410"] = Instance.new("CanvasGroup");
+    ["Instance409"] = Instance.new("TextLabel");
+    ["Instance410"] = Instance.new("UIPadding");
     ["Instance411"] = Instance.new("Frame");
-    ["Instance412"] = Instance.new("Frame");
-    ["Instance413"] = Instance.new("UICorner");
-    ["Instance414"] = Instance.new("UIStroke");
-    ["Instance415"] = Instance.new("UICorner");
-    ["Instance416"] = Instance.new("Frame");
-    ["Instance417"] = Instance.new("UIListLayout");
-    ["Instance418"] = Instance.new("TextButton");
-    ["Instance419"] = Instance.new("CanvasGroup");
+    ["Instance412"] = Instance.new("TextLabel");
+    ["Instance413"] = Instance.new("UIPadding");
+    ["Instance414"] = Instance.new("Frame");
+    ["Instance415"] = Instance.new("UIAspectRatioConstraint");
+    ["Instance416"] = Instance.new("ImageButton");
+    ["Instance417"] = Instance.new("ImageButton");
+    ["Instance418"] = Instance.new("Frame");
+    ["Instance419"] = Instance.new("UICorner");
     ["Instance420"] = Instance.new("Frame");
-    ["Instance421"] = Instance.new("UIStroke");
-    ["Instance422"] = Instance.new("Frame");
-    ["Instance423"] = Instance.new("TextLabel");
-    ["Instance424"] = Instance.new("ImageLabel");
-    ["Instance425"] = Instance.new("UIAspectRatioConstraint");
-    ["Instance426"] = Instance.new("TextLabel");
+    ["Instance421"] = Instance.new("Frame");
+    ["Instance422"] = Instance.new("CanvasGroup");
+    ["Instance423"] = Instance.new("Frame");
+    ["Instance424"] = Instance.new("Frame");
+    ["Instance425"] = Instance.new("UICorner");
+    ["Instance426"] = Instance.new("UIStroke");
     ["Instance427"] = Instance.new("UICorner");
-    ["Instance428"] = Instance.new("Folder");
-    ["Instance429"] = Instance.new("Folder");
+    ["Instance428"] = Instance.new("Frame");
+    ["Instance429"] = Instance.new("UIListLayout");
+    ["Instance430"] = Instance.new("TextButton");
+    ["Instance431"] = Instance.new("CanvasGroup");
+    ["Instance432"] = Instance.new("Frame");
+    ["Instance433"] = Instance.new("UIStroke");
+    ["Instance434"] = Instance.new("Frame");
+    ["Instance435"] = Instance.new("TextLabel");
+    ["Instance436"] = Instance.new("ImageLabel");
+    ["Instance437"] = Instance.new("UIAspectRatioConstraint");
+    ["Instance438"] = Instance.new("TextLabel");
+    ["Instance439"] = Instance.new("UICorner");
+    ["Instance440"] = Instance.new("Folder");
+    ["Instance441"] = Instance.new("Folder");
 };
 
 do -- Set properties
@@ -611,6 +623,7 @@ do -- Set properties
     objects["Instance32"]["BorderSizePixel"] = 0;
     objects["Instance32"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
+    objects["Instance33"]["Visible"] = false;
     objects["Instance33"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
     objects["Instance33"]["Active"] = false;
     objects["Instance33"]["Parent"] = objects["Instance32"];
@@ -1234,6 +1247,7 @@ do -- Set properties
     objects["Instance90"]["PaddingLeft"] = UDim.new(0, 5);
     objects["Instance90"]["PaddingBottom"] = UDim.new(0, 1);
 
+    objects["Instance91"]["Visible"] = false;
     objects["Instance91"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
     objects["Instance91"]["TextColor3"] = Color3.new(0, 0, 0);
     objects["Instance91"]["BorderColor3"] = Color3.new(0, 0, 0);
@@ -1985,22 +1999,23 @@ do -- Set properties
     objects["Instance163"]["BorderSizePixel"] = 0;
     objects["Instance163"]["BackgroundColor3"] = Color3.new(0, 0, 0);
 
-    objects["Instance164"]["ScrollBarImageColor3"] = Color3.new(1, 0, 0.498039);
-    objects["Instance164"]["BottomImage"] = "rbxasset://textures/ui/Scroll/scroll-middle.png";
-    objects["Instance164"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance164"]["BackgroundTransparency"] = 1;
-    objects["Instance164"]["Parent"] = objects["Instance163"];
-    objects["Instance164"]["ScrollBarThickness"] = 4;
-    objects["Instance164"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance164"]["Size"] = UDim2.new(1, -1, 1, 0);
-    objects["Instance164"]["TopImageContent"] = Content.fromUri("rbxasset://textures/ui/Scroll/scroll-middle.png");
     objects["Instance164"]["AutomaticCanvasSize"] = Enum.AutomaticSize.Y;
-    objects["Instance164"]["TopImage"] = "rbxasset://textures/ui/Scroll/scroll-middle.png";
-    objects["Instance164"]["BottomImageContent"] = Content.fromUri("rbxasset://textures/ui/Scroll/scroll-middle.png");
-    objects["Instance164"]["Name"] = "Page";
     objects["Instance164"]["ZIndex"] = 4;
     objects["Instance164"]["BorderSizePixel"] = 0;
     objects["Instance164"]["CanvasSize"] = UDim2.new(0, 0, 0, 0);
+    objects["Instance164"]["ScrollBarImageColor3"] = Color3.new(1, 0, 0.498039);
+    objects["Instance164"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance164"]["ScrollBarThickness"] = 4;
+    objects["Instance164"]["CanvasPosition"] = Vector2.new(0, 28.625);
+    objects["Instance164"]["Name"] = "Page";
+    objects["Instance164"]["TopImageContent"] = Content.fromUri("rbxasset://textures/ui/Scroll/scroll-middle.png");
+    objects["Instance164"]["BackgroundTransparency"] = 1;
+    objects["Instance164"]["TopImage"] = "rbxasset://textures/ui/Scroll/scroll-middle.png";
+    objects["Instance164"]["BottomImageContent"] = Content.fromUri("rbxasset://textures/ui/Scroll/scroll-middle.png");
+    objects["Instance164"]["Parent"] = objects["Instance163"];
+    objects["Instance164"]["BottomImage"] = "rbxasset://textures/ui/Scroll/scroll-middle.png";
+    objects["Instance164"]["Size"] = UDim2.new(1, -1, 1, 0);
+    objects["Instance164"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
     objects["Instance165"]["Parent"] = objects["Instance164"];
     objects["Instance165"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
@@ -2150,7 +2165,7 @@ do -- Set properties
     objects["Instance182"]["Parent"] = objects["Instance164"];
     objects["Instance182"]["ZIndex"] = 5;
     objects["Instance182"]["BorderSizePixel"] = 0;
-    objects["Instance182"]["Size"] = UDim2.new(1, 0, 0, 360);
+    objects["Instance182"]["Size"] = UDim2.new(1, 0, 0, 370);
 
     objects["Instance183"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
     objects["Instance183"]["BackgroundColor3"] = Color3.new(1, 1, 1);
@@ -2409,7 +2424,7 @@ do -- Set properties
     objects["Instance210"]["Size"] = UDim2.new(1, 0, 1, 0);
     objects["Instance210"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance210"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance210"]["Text"] = "Slider / progress bar";
+    objects["Instance210"]["Text"] = "Slider";
     objects["Instance210"]["TextSize"] = 14;
     objects["Instance210"]["TextWrap"] = true;
     objects["Instance210"]["TextWrapped"] = true;
@@ -3290,7 +3305,7 @@ do -- Set properties
     objects["Instance296"]["Parent"] = objects["Instance293"];
     objects["Instance296"]["ZIndex"] = 51;
     objects["Instance296"]["BorderSizePixel"] = 0;
-    objects["Instance296"]["Size"] = UDim2.new(0, 36, 1, 0);
+    objects["Instance296"]["Size"] = UDim2.new(0, 37, 1, 0);
     objects["Instance296"]["RichText"] = true;
     objects["Instance296"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance296"]["BorderColor3"] = Color3.new(0, 0, 0);
@@ -3329,270 +3344,386 @@ do -- Set properties
     objects["Instance298"]["BorderSizePixel"] = 0;
     objects["Instance298"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance299"]["BackgroundTransparency"] = 1;
-    objects["Instance299"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance299"]["Name"] = "CustomPage";
-    objects["Instance299"]["Size"] = UDim2.new(1, -1, 1, 0);
-    objects["Instance299"]["Parent"] = objects["Instance163"];
-    objects["Instance299"]["ZIndex"] = 5;
-    objects["Instance299"]["BorderSizePixel"] = 0;
+    objects["Instance299"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
     objects["Instance299"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance299"]["ClipsDescendants"] = true;
+    objects["Instance299"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance299"]["Text"] = "";
+    objects["Instance299"]["BackgroundTransparency"] = 1;
+    objects["Instance299"]["TextColor3"] = Color3.new(0, 0, 0);
+    objects["Instance299"]["Active"] = false;
+    objects["Instance299"]["TextSize"] = 14;
+    objects["Instance299"]["Name"] = "ProgressBar";
+    objects["Instance299"]["Parent"] = objects["Instance182"];
+    objects["Instance299"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance299"]["ZIndex"] = 50;
+    objects["Instance299"]["BorderSizePixel"] = 0;
+    objects["Instance299"]["Size"] = UDim2.new(1, 0, 0, 40);
 
-    objects["Instance300"]["BackgroundTransparency"] = 0.949999988079071;
+    objects["Instance300"]["Parent"] = objects["Instance299"];
     objects["Instance300"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance300"]["Name"] = "PagesDark";
-    objects["Instance300"]["Size"] = UDim2.new(1, -1, 1, 0);
-    objects["Instance300"]["Parent"] = objects["Instance163"];
-    objects["Instance300"]["ZIndex"] = 2;
+    objects["Instance300"]["AnchorPoint"] = Vector2.new(0, 0.5);
+    objects["Instance300"]["BackgroundTransparency"] = 1;
+    objects["Instance300"]["Name"] = "View";
+    objects["Instance300"]["Position"] = UDim2.new(0, 15, 0.375, 0);
+    objects["Instance300"]["Size"] = UDim2.new(1, -30, 0, 16);
+    objects["Instance300"]["ZIndex"] = 51;
     objects["Instance300"]["BorderSizePixel"] = 0;
-    objects["Instance300"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance300"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance301"]["Parent"] = objects["Instance31"];
-    objects["Instance301"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance301"]["BackgroundTransparency"] = 1;
-    objects["Instance301"]["Name"] = "Corner";
-    objects["Instance301"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance301"]["Size"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance301"]["ZIndex"] = 49;
+    objects["Instance301"]["LayoutOrder"] = 1;
+    objects["Instance301"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance301"]["Parent"] = objects["Instance300"];
+    objects["Instance301"]["ZIndex"] = 52;
     objects["Instance301"]["BorderSizePixel"] = 0;
+    objects["Instance301"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance301"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance301"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance301"]["Text"] = "Progress bar";
+    objects["Instance301"]["TextSize"] = 14;
+    objects["Instance301"]["TextWrap"] = true;
+    objects["Instance301"]["TextWrapped"] = true;
+    objects["Instance301"]["BackgroundTransparency"] = 1;
+    objects["Instance301"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+    objects["Instance301"]["Name"] = "Label";
+    objects["Instance301"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance301"]["TextScaled"] = true;
     objects["Instance301"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance302"]["Active"] = false;
-    objects["Instance302"]["Selectable"] = false;
-    objects["Instance302"]["Text"] = "";
-    objects["Instance302"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
-    objects["Instance302"]["AutoButtonColor"] = false;
-    objects["Instance302"]["AnchorPoint"] = Vector2.new(1, 1);
-    objects["Instance302"]["Parent"] = objects["Instance301"];
-    objects["Instance302"]["Name"] = "Resize";
-    objects["Instance302"]["Position"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance302"]["Parent"] = objects["Instance300"];
     objects["Instance302"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance302"]["ZIndex"] = 50;
+    objects["Instance302"]["AnchorPoint"] = Vector2.new(0.5, 0);
+    objects["Instance302"]["BackgroundTransparency"] = 0.75;
+    objects["Instance302"]["Name"] = "Bar";
+    objects["Instance302"]["Position"] = UDim2.new(0.5, 0, 1, 3);
+    objects["Instance302"]["Size"] = UDim2.new(1, 0, 0, 5);
+    objects["Instance302"]["ZIndex"] = 52;
     objects["Instance302"]["BorderSizePixel"] = 0;
-    objects["Instance302"]["Size"] = UDim2.new(0, 20, 0, 20);
+    objects["Instance302"]["BackgroundColor3"] = Color3.new(0.0666667, 0.0666667, 0.0666667);
 
-    objects["Instance303"]["Rotation"] = 45;
-    objects["Instance303"]["Transparency"] = NumberSequence.new({
+    objects["Instance303"]["Parent"] = objects["Instance302"];
+    objects["Instance303"]["Transparency"] = 0.5;
+
+    objects["Instance304"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance304"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance304"]["Parent"] = objects["Instance302"];
+    objects["Instance304"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance304"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance304"]["BottomLeftRadius"] = UDim.new(0, 3);
+
+    objects["Instance305"]["Parent"] = objects["Instance302"];
+    objects["Instance305"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance305"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance305"]["Name"] = "Fill";
+    objects["Instance305"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+    objects["Instance305"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance305"]["ZIndex"] = 53;
+    objects["Instance305"]["BorderSizePixel"] = 0;
+    objects["Instance305"]["BackgroundColor3"] = Color3.new(1, 0, 0.490196);
+
+    objects["Instance306"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance306"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance306"]["Parent"] = objects["Instance305"];
+    objects["Instance306"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance306"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance306"]["BottomLeftRadius"] = UDim.new(0, 3);
+
+    objects["Instance307"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance307"]["Name"] = "Gradient";
+    objects["Instance307"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+    objects["Instance307"]["Parent"] = objects["Instance305"];
+    objects["Instance307"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance307"]["BorderSizePixel"] = 0;
+    objects["Instance307"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance308"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance308"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance308"]["Parent"] = objects["Instance307"];
+    objects["Instance308"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance308"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance308"]["BottomLeftRadius"] = UDim.new(0, 3);
+
+    objects["Instance309"]["Parent"] = objects["Instance307"];
+    objects["Instance309"]["Transparency"] = NumberSequence.new({
+    [1] = NumberSequenceKeypoint.new(0, 1, 0),
+    [2] = NumberSequenceKeypoint.new(1, 0, 0)
+});
+
+    objects["Instance310"]["Parent"] = objects["Instance299"];
+    objects["Instance310"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance310"]["AnchorPoint"] = Vector2.new(0.5, 1);
+    objects["Instance310"]["BackgroundTransparency"] = 0.949999988079071;
+    objects["Instance310"]["Name"] = "Separator";
+    objects["Instance310"]["Position"] = UDim2.new(0.5, 0, 1, 0);
+    objects["Instance310"]["Size"] = UDim2.new(1, -20, 0, 1);
+    objects["Instance310"]["ZIndex"] = 51;
+    objects["Instance310"]["BorderSizePixel"] = 0;
+    objects["Instance310"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance311"]["BackgroundTransparency"] = 1;
+    objects["Instance311"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance311"]["Name"] = "CustomPage";
+    objects["Instance311"]["Size"] = UDim2.new(1, -1, 1, 0);
+    objects["Instance311"]["Parent"] = objects["Instance163"];
+    objects["Instance311"]["ZIndex"] = 5;
+    objects["Instance311"]["BorderSizePixel"] = 0;
+    objects["Instance311"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance312"]["BackgroundTransparency"] = 0.949999988079071;
+    objects["Instance312"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance312"]["Name"] = "PagesDark";
+    objects["Instance312"]["Size"] = UDim2.new(1, -1, 1, 0);
+    objects["Instance312"]["Parent"] = objects["Instance163"];
+    objects["Instance312"]["ZIndex"] = 2;
+    objects["Instance312"]["BorderSizePixel"] = 0;
+    objects["Instance312"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+
+    objects["Instance313"]["Parent"] = objects["Instance31"];
+    objects["Instance313"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance313"]["BackgroundTransparency"] = 1;
+    objects["Instance313"]["Name"] = "Corner";
+    objects["Instance313"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance313"]["Size"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance313"]["ZIndex"] = 49;
+    objects["Instance313"]["BorderSizePixel"] = 0;
+    objects["Instance313"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance314"]["Active"] = false;
+    objects["Instance314"]["Selectable"] = false;
+    objects["Instance314"]["Text"] = "";
+    objects["Instance314"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
+    objects["Instance314"]["AutoButtonColor"] = false;
+    objects["Instance314"]["AnchorPoint"] = Vector2.new(1, 1);
+    objects["Instance314"]["Parent"] = objects["Instance313"];
+    objects["Instance314"]["Name"] = "Resize";
+    objects["Instance314"]["Position"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance314"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance314"]["ZIndex"] = 50;
+    objects["Instance314"]["BorderSizePixel"] = 0;
+    objects["Instance314"]["Size"] = UDim2.new(0, 20, 0, 20);
+
+    objects["Instance315"]["Rotation"] = 45;
+    objects["Instance315"]["Transparency"] = NumberSequence.new({
     [1] = NumberSequenceKeypoint.new(0, 1, 0),
     [2] = NumberSequenceKeypoint.new(0.5, 1, 0),
     [3] = NumberSequenceKeypoint.new(0.5009999871253967, 0, 0),
     [4] = NumberSequenceKeypoint.new(1, 0, 0)
 });
-    objects["Instance303"]["Parent"] = objects["Instance302"];
-
-    objects["Instance304"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance304"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance304"]["Parent"] = objects["Instance301"];
-    objects["Instance304"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance304"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance304"]["BottomLeftRadius"] = UDim.new(0, 4);
-
-    objects["Instance305"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance305"]["Name"] = "InsideStroke";
-    objects["Instance305"]["Color"] = Color3.new(1, 0, 0.498039);
-    objects["Instance305"]["ZIndex"] = 999;
-    objects["Instance305"]["Parent"] = objects["Instance31"];
-    objects["Instance305"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
-
-    objects["Instance306"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance306"]["ZIndex"] = 999;
-    objects["Instance306"]["Name"] = "OutsideStroke";
-    objects["Instance306"]["Parent"] = objects["Instance31"];
-
-    objects["Instance307"]["Visible"] = false;
-    objects["Instance307"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance307"]["Name"] = "TopNeon";
-    objects["Instance307"]["Size"] = UDim2.new(1, 0, 0, 1);
-    objects["Instance307"]["Parent"] = objects["Instance31"];
-    objects["Instance307"]["ZIndex"] = 3;
-    objects["Instance307"]["BorderSizePixel"] = 0;
-    objects["Instance307"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
-
-    objects["Instance308"]["Visible"] = false;
-    objects["Instance308"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
-    objects["Instance308"]["Active"] = false;
-    objects["Instance308"]["Selectable"] = false;
-    objects["Instance308"]["Text"] = "";
-    objects["Instance308"]["BackgroundTransparency"] = 1;
-    objects["Instance308"]["AutoButtonColor"] = false;
-    objects["Instance308"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance308"]["Parent"] = objects["Instance31"];
-    objects["Instance308"]["Name"] = "Overlay";
-    objects["Instance308"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance308"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance308"]["ZIndex"] = 99;
-    objects["Instance308"]["BorderSizePixel"] = 0;
-    objects["Instance308"]["Size"] = UDim2.new(1, 0, 1, 0);
-
-    objects["Instance309"]["TopLeftRadius"] = UDim.new(0, 0);
-    objects["Instance309"]["CornerRadius"] = UDim.new(0, 0);
-    objects["Instance309"]["Parent"] = objects["Instance308"];
-    objects["Instance309"]["BottomRightRadius"] = UDim.new(0, 0);
-    objects["Instance309"]["TopRightRadius"] = UDim.new(0, 0);
-    objects["Instance309"]["BottomLeftRadius"] = UDim.new(0, 0);
-
-    objects["Instance310"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance310"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance310"]["Parent"] = objects["Instance31"];
-    objects["Instance310"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance310"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance310"]["BottomLeftRadius"] = UDim.new(0, 4);
-
-    objects["Instance311"]["Name"] = "Windows";
-    objects["Instance311"]["Parent"] = objects["Instance25"];
-
-    objects["Instance312"]["Visible"] = false;
-    objects["Instance312"]["TextTransparency"] = 1;
-    objects["Instance312"]["Active"] = false;
-    objects["Instance312"]["Selectable"] = false;
-    objects["Instance312"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance312"]["BackgroundTransparency"] = 1;
-    objects["Instance312"]["AutoButtonColor"] = false;
-    objects["Instance312"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance312"]["Parent"] = objects["Instance25"];
-    objects["Instance312"]["Name"] = "ColorPickerWindow";
-    objects["Instance312"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance312"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance312"]["ZIndex"] = 202;
-    objects["Instance312"]["BorderSizePixel"] = 0;
-    objects["Instance312"]["Size"] = UDim2.new(0.20000000298023224, 350, 0.20000000298023224, 250);
-
-    objects["Instance313"]["Name"] = "Contents";
-    objects["Instance313"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance313"]["Parent"] = objects["Instance312"];
-    objects["Instance313"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance313"]["BorderSizePixel"] = 0;
-    objects["Instance313"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
-
-    objects["Instance314"]["ClipsDescendants"] = true;
-    objects["Instance314"]["Parent"] = objects["Instance313"];
-    objects["Instance314"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance314"]["BackgroundTransparency"] = 1;
-    objects["Instance314"]["Name"] = "Contents";
-    objects["Instance314"]["Position"] = UDim2.new(0, 0, 0, 1);
-    objects["Instance314"]["Size"] = UDim2.new(1, -2, 1, -2);
-    objects["Instance314"]["ZIndex"] = 203;
-    objects["Instance314"]["BorderSizePixel"] = 0;
-    objects["Instance314"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-
     objects["Instance315"]["Parent"] = objects["Instance314"];
-    objects["Instance315"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance315"]["BackgroundTransparency"] = 1;
-    objects["Instance315"]["Name"] = "Display";
-    objects["Instance315"]["Position"] = UDim2.new(0, 5, 0, 45);
-    objects["Instance315"]["Size"] = UDim2.new(1, -10, 1, -50);
-    objects["Instance315"]["ZIndex"] = 204;
-    objects["Instance315"]["BorderSizePixel"] = 0;
-    objects["Instance315"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance316"]["BackgroundTransparency"] = 1;
-    objects["Instance316"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance316"]["Name"] = "ColorZone";
-    objects["Instance316"]["Size"] = UDim2.new(1, 0, 1, -30);
-    objects["Instance316"]["Parent"] = objects["Instance315"];
-    objects["Instance316"]["ZIndex"] = 205;
-    objects["Instance316"]["BorderSizePixel"] = 0;
-    objects["Instance316"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance316"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance316"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance316"]["Parent"] = objects["Instance313"];
+    objects["Instance316"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance316"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance316"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance317"]["ClipsDescendants"] = true;
-    objects["Instance317"]["Selectable"] = false;
-    objects["Instance317"]["Text"] = "";
-    objects["Instance317"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance317"]["AutoButtonColor"] = false;
-    objects["Instance317"]["BackgroundTransparency"] = 1;
-    objects["Instance317"]["Active"] = false;
-    objects["Instance317"]["Name"] = "PickerZone";
-    objects["Instance317"]["Parent"] = objects["Instance316"];
-    objects["Instance317"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance317"]["ZIndex"] = 206;
-    objects["Instance317"]["BorderSizePixel"] = 0;
-    objects["Instance317"]["Size"] = UDim2.new(1, -30, 1, 0);
+    objects["Instance317"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance317"]["Name"] = "InsideStroke";
+    objects["Instance317"]["Color"] = Color3.new(1, 0, 0.498039);
+    objects["Instance317"]["ZIndex"] = 999;
+    objects["Instance317"]["Parent"] = objects["Instance31"];
+    objects["Instance317"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance318"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance318"]["Name"] = "Contents";
-    objects["Instance318"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance318"]["Parent"] = objects["Instance317"];
-    objects["Instance318"]["ZIndex"] = 206;
-    objects["Instance318"]["BorderSizePixel"] = 0;
-    objects["Instance318"]["BackgroundColor3"] = Color3.new(1, 0, 0);
+    objects["Instance318"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance318"]["ZIndex"] = 999;
+    objects["Instance318"]["Name"] = "OutsideStroke";
+    objects["Instance318"]["Parent"] = objects["Instance31"];
 
-    objects["Instance319"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance319"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance319"]["Parent"] = objects["Instance318"];
-    objects["Instance319"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance319"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance319"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance319"]["Visible"] = false;
+    objects["Instance319"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance319"]["Name"] = "TopNeon";
+    objects["Instance319"]["Size"] = UDim2.new(1, 0, 0, 1);
+    objects["Instance319"]["Parent"] = objects["Instance31"];
+    objects["Instance319"]["ZIndex"] = 3;
+    objects["Instance319"]["BorderSizePixel"] = 0;
+    objects["Instance319"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
 
+    objects["Instance320"]["Visible"] = false;
+    objects["Instance320"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance320"]["Active"] = false;
+    objects["Instance320"]["Selectable"] = false;
+    objects["Instance320"]["Text"] = "";
+    objects["Instance320"]["BackgroundTransparency"] = 1;
+    objects["Instance320"]["AutoButtonColor"] = false;
+    objects["Instance320"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance320"]["Parent"] = objects["Instance31"];
+    objects["Instance320"]["Name"] = "Overlay";
+    objects["Instance320"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
     objects["Instance320"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance320"]["Name"] = "Black";
-    objects["Instance320"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance320"]["Parent"] = objects["Instance318"];
-    objects["Instance320"]["ZIndex"] = 208;
+    objects["Instance320"]["ZIndex"] = 99;
     objects["Instance320"]["BorderSizePixel"] = 0;
-    objects["Instance320"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance320"]["Size"] = UDim2.new(1, 0, 1, 0);
 
-    objects["Instance321"]["Rotation"] = -90;
-    objects["Instance321"]["Transparency"] = NumberSequence.new({
-    [1] = NumberSequenceKeypoint.new(0, 0, 0),
-    [2] = NumberSequenceKeypoint.new(1, 1, 0)
-});
+    objects["Instance321"]["TopLeftRadius"] = UDim.new(0, 0);
+    objects["Instance321"]["CornerRadius"] = UDim.new(0, 0);
     objects["Instance321"]["Parent"] = objects["Instance320"];
+    objects["Instance321"]["BottomRightRadius"] = UDim.new(0, 0);
+    objects["Instance321"]["TopRightRadius"] = UDim.new(0, 0);
+    objects["Instance321"]["BottomLeftRadius"] = UDim.new(0, 0);
 
-    objects["Instance322"]["Parent"] = objects["Instance318"];
-    objects["Instance322"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance322"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance322"]["BackgroundTransparency"] = 0.25;
-    objects["Instance322"]["Name"] = "Cursor";
-    objects["Instance322"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance322"]["Size"] = UDim2.new(0, 5, 0, 5);
-    objects["Instance322"]["ZIndex"] = 209;
-    objects["Instance322"]["BorderSizePixel"] = 0;
-    objects["Instance322"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance322"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance322"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance322"]["Parent"] = objects["Instance31"];
+    objects["Instance322"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance322"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance322"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance323"]["Thickness"] = 2;
-    objects["Instance323"]["ZIndex"] = 210;
-    objects["Instance323"]["Parent"] = objects["Instance322"];
-    objects["Instance323"]["Transparency"] = 0.5;
+    objects["Instance323"]["Name"] = "Windows";
+    objects["Instance323"]["Parent"] = objects["Instance25"];
 
-    objects["Instance324"]["Parent"] = objects["Instance322"];
+    objects["Instance324"]["Visible"] = false;
+    objects["Instance324"]["TextTransparency"] = 1;
+    objects["Instance324"]["Active"] = false;
+    objects["Instance324"]["Selectable"] = false;
+    objects["Instance324"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance324"]["BackgroundTransparency"] = 1;
+    objects["Instance324"]["AutoButtonColor"] = false;
+    objects["Instance324"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance324"]["Parent"] = objects["Instance25"];
+    objects["Instance324"]["Name"] = "ColorPickerWindow";
+    objects["Instance324"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance324"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance324"]["ZIndex"] = 202;
+    objects["Instance324"]["BorderSizePixel"] = 0;
+    objects["Instance324"]["Size"] = UDim2.new(0.20000000298023224, 350, 0.20000000298023224, 250);
 
+    objects["Instance325"]["Name"] = "Contents";
     objects["Instance325"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance325"]["Name"] = "White";
+    objects["Instance325"]["Parent"] = objects["Instance324"];
     objects["Instance325"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance325"]["Parent"] = objects["Instance318"];
-    objects["Instance325"]["ZIndex"] = 207;
     objects["Instance325"]["BorderSizePixel"] = 0;
-    objects["Instance325"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance325"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
+    objects["Instance326"]["ClipsDescendants"] = true;
     objects["Instance326"]["Parent"] = objects["Instance325"];
-    objects["Instance326"]["Transparency"] = NumberSequence.new({
+    objects["Instance326"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance326"]["BackgroundTransparency"] = 1;
+    objects["Instance326"]["Name"] = "Contents";
+    objects["Instance326"]["Position"] = UDim2.new(0, 0, 0, 1);
+    objects["Instance326"]["Size"] = UDim2.new(1, -2, 1, -2);
+    objects["Instance326"]["ZIndex"] = 203;
+    objects["Instance326"]["BorderSizePixel"] = 0;
+    objects["Instance326"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance327"]["Parent"] = objects["Instance326"];
+    objects["Instance327"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance327"]["BackgroundTransparency"] = 1;
+    objects["Instance327"]["Name"] = "Display";
+    objects["Instance327"]["Position"] = UDim2.new(0, 5, 0, 45);
+    objects["Instance327"]["Size"] = UDim2.new(1, -10, 1, -50);
+    objects["Instance327"]["ZIndex"] = 204;
+    objects["Instance327"]["BorderSizePixel"] = 0;
+    objects["Instance327"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance328"]["BackgroundTransparency"] = 1;
+    objects["Instance328"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance328"]["Name"] = "ColorZone";
+    objects["Instance328"]["Size"] = UDim2.new(1, 0, 1, -30);
+    objects["Instance328"]["Parent"] = objects["Instance327"];
+    objects["Instance328"]["ZIndex"] = 205;
+    objects["Instance328"]["BorderSizePixel"] = 0;
+    objects["Instance328"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance329"]["ClipsDescendants"] = true;
+    objects["Instance329"]["Selectable"] = false;
+    objects["Instance329"]["Text"] = "";
+    objects["Instance329"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance329"]["AutoButtonColor"] = false;
+    objects["Instance329"]["BackgroundTransparency"] = 1;
+    objects["Instance329"]["Active"] = false;
+    objects["Instance329"]["Name"] = "PickerZone";
+    objects["Instance329"]["Parent"] = objects["Instance328"];
+    objects["Instance329"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance329"]["ZIndex"] = 206;
+    objects["Instance329"]["BorderSizePixel"] = 0;
+    objects["Instance329"]["Size"] = UDim2.new(1, -30, 1, 0);
+
+    objects["Instance330"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance330"]["Name"] = "Contents";
+    objects["Instance330"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance330"]["Parent"] = objects["Instance329"];
+    objects["Instance330"]["ZIndex"] = 206;
+    objects["Instance330"]["BorderSizePixel"] = 0;
+    objects["Instance330"]["BackgroundColor3"] = Color3.new(1, 0, 0);
+
+    objects["Instance331"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance331"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance331"]["Parent"] = objects["Instance330"];
+    objects["Instance331"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance331"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance331"]["BottomLeftRadius"] = UDim.new(0, 4);
+
+    objects["Instance332"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance332"]["Name"] = "Black";
+    objects["Instance332"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance332"]["Parent"] = objects["Instance330"];
+    objects["Instance332"]["ZIndex"] = 208;
+    objects["Instance332"]["BorderSizePixel"] = 0;
+    objects["Instance332"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+
+    objects["Instance333"]["Rotation"] = -90;
+    objects["Instance333"]["Transparency"] = NumberSequence.new({
+    [1] = NumberSequenceKeypoint.new(0, 0, 0),
+    [2] = NumberSequenceKeypoint.new(1, 1, 0)
+});
+    objects["Instance333"]["Parent"] = objects["Instance332"];
+
+    objects["Instance334"]["Parent"] = objects["Instance330"];
+    objects["Instance334"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance334"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance334"]["BackgroundTransparency"] = 0.25;
+    objects["Instance334"]["Name"] = "Cursor";
+    objects["Instance334"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance334"]["Size"] = UDim2.new(0, 5, 0, 5);
+    objects["Instance334"]["ZIndex"] = 209;
+    objects["Instance334"]["BorderSizePixel"] = 0;
+    objects["Instance334"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance335"]["Thickness"] = 2;
+    objects["Instance335"]["ZIndex"] = 210;
+    objects["Instance335"]["Parent"] = objects["Instance334"];
+    objects["Instance335"]["Transparency"] = 0.5;
+
+    objects["Instance336"]["Parent"] = objects["Instance334"];
+
+    objects["Instance337"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance337"]["Name"] = "White";
+    objects["Instance337"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance337"]["Parent"] = objects["Instance330"];
+    objects["Instance337"]["ZIndex"] = 207;
+    objects["Instance337"]["BorderSizePixel"] = 0;
+    objects["Instance337"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance338"]["Parent"] = objects["Instance337"];
+    objects["Instance338"]["Transparency"] = NumberSequence.new({
     [1] = NumberSequenceKeypoint.new(0, 0, 0),
     [2] = NumberSequenceKeypoint.new(1, 1, 0)
 });
 
-    objects["Instance327"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance327"]["ZIndex"] = 211;
-    objects["Instance327"]["Parent"] = objects["Instance318"];
-    objects["Instance327"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance339"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance339"]["ZIndex"] = 211;
+    objects["Instance339"]["Parent"] = objects["Instance330"];
+    objects["Instance339"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance328"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance328"]["ClipsDescendants"] = true;
-    objects["Instance328"]["Selectable"] = false;
-    objects["Instance328"]["Text"] = "";
-    objects["Instance328"]["Active"] = false;
-    objects["Instance328"]["AutoButtonColor"] = false;
-    objects["Instance328"]["AnchorPoint"] = Vector2.new(1, 0);
-    objects["Instance328"]["Parent"] = objects["Instance316"];
-    objects["Instance328"]["Name"] = "HUEZone";
-    objects["Instance328"]["Position"] = UDim2.new(1, 0, 0, 30);
-    objects["Instance328"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance328"]["ZIndex"] = 206;
-    objects["Instance328"]["BorderSizePixel"] = 0;
-    objects["Instance328"]["Size"] = UDim2.new(0, 25, 1, -30);
+    objects["Instance340"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance340"]["ClipsDescendants"] = true;
+    objects["Instance340"]["Selectable"] = false;
+    objects["Instance340"]["Text"] = "";
+    objects["Instance340"]["Active"] = false;
+    objects["Instance340"]["AutoButtonColor"] = false;
+    objects["Instance340"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance340"]["Parent"] = objects["Instance328"];
+    objects["Instance340"]["Name"] = "HUEZone";
+    objects["Instance340"]["Position"] = UDim2.new(1, 0, 0, 30);
+    objects["Instance340"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance340"]["ZIndex"] = 206;
+    objects["Instance340"]["BorderSizePixel"] = 0;
+    objects["Instance340"]["Size"] = UDim2.new(0, 25, 1, -30);
 
-    objects["Instance329"]["Rotation"] = 90;
-    objects["Instance329"]["Parent"] = objects["Instance328"];
-    objects["Instance329"]["Color"] = ColorSequence.new({
+    objects["Instance341"]["Rotation"] = 90;
+    objects["Instance341"]["Parent"] = objects["Instance340"];
+    objects["Instance341"]["Color"] = ColorSequence.new({
     [1] = ColorSequenceKeypoint.new(0, Color3.new(1, 0, 0)),
     [2] = ColorSequenceKeypoint.new(0.17499999701976776, Color3.new(1, 1, 0)),
     [3] = ColorSequenceKeypoint.new(0.3499999940395355, Color3.new(0.333333, 1, 0)),
@@ -3602,896 +3733,896 @@ do -- Set properties
     [7] = ColorSequenceKeypoint.new(1, Color3.new(1, 0, 0))
 });
 
-    objects["Instance330"]["Parent"] = objects["Instance328"];
-    objects["Instance330"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance330"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance330"]["BackgroundTransparency"] = 0.25;
-    objects["Instance330"]["Name"] = "Cursor";
-    objects["Instance330"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance330"]["Size"] = UDim2.new(1, 2, 0, 2);
-    objects["Instance330"]["ZIndex"] = 207;
-    objects["Instance330"]["BorderSizePixel"] = 0;
-    objects["Instance330"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance342"]["Parent"] = objects["Instance340"];
+    objects["Instance342"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance342"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance342"]["BackgroundTransparency"] = 0.25;
+    objects["Instance342"]["Name"] = "Cursor";
+    objects["Instance342"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance342"]["Size"] = UDim2.new(1, 2, 0, 2);
+    objects["Instance342"]["ZIndex"] = 207;
+    objects["Instance342"]["BorderSizePixel"] = 0;
+    objects["Instance342"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance331"]["Thickness"] = 2;
-    objects["Instance331"]["Transparency"] = 0.5;
-    objects["Instance331"]["Parent"] = objects["Instance330"];
+    objects["Instance343"]["Thickness"] = 2;
+    objects["Instance343"]["Transparency"] = 0.5;
+    objects["Instance343"]["Parent"] = objects["Instance342"];
 
-    objects["Instance332"]["Parent"] = objects["Instance328"];
-    objects["Instance332"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance332"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance344"]["Parent"] = objects["Instance340"];
+    objects["Instance344"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance344"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance333"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance333"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance333"]["Parent"] = objects["Instance328"];
-    objects["Instance333"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance333"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance333"]["BottomLeftRadius"] = UDim.new(0, 4);
-
-    objects["Instance334"]["Parent"] = objects["Instance316"];
-    objects["Instance334"]["AnchorPoint"] = Vector2.new(1, 0);
-    objects["Instance334"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance334"]["Name"] = "Preview";
-    objects["Instance334"]["Position"] = UDim2.new(1, 0, 0, 0);
-    objects["Instance334"]["Size"] = UDim2.new(0, 25, 0, 25);
-    objects["Instance334"]["ZIndex"] = 206;
-    objects["Instance334"]["BorderSizePixel"] = 0;
-    objects["Instance334"]["BackgroundColor3"] = Color3.new(0.501961, 0.25098, 0.25098);
-
-    objects["Instance335"]["Parent"] = objects["Instance334"];
-    objects["Instance335"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance335"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
-
-    objects["Instance336"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance336"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance336"]["Parent"] = objects["Instance334"];
-    objects["Instance336"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance336"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance336"]["BottomLeftRadius"] = UDim.new(0, 4);
-
-    objects["Instance337"]["Parent"] = objects["Instance315"];
-    objects["Instance337"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance337"]["AnchorPoint"] = Vector2.new(0, 1);
-    objects["Instance337"]["BackgroundTransparency"] = 1;
-    objects["Instance337"]["Name"] = "BottomZone";
-    objects["Instance337"]["Position"] = UDim2.new(0, 0, 1, 0);
-    objects["Instance337"]["Size"] = UDim2.new(1, 0, 0, 25);
-    objects["Instance337"]["ZIndex"] = 205;
-    objects["Instance337"]["BorderSizePixel"] = 0;
-    objects["Instance337"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-
-    objects["Instance338"]["Name"] = "TextBoxes";
-    objects["Instance338"]["Parent"] = objects["Instance337"];
-
-    objects["Instance339"]["Parent"] = objects["Instance338"];
-    objects["Instance339"]["FillDirection"] = Enum.FillDirection.Horizontal;
-    objects["Instance339"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-    objects["Instance339"]["Padding"] = UDim.new(0, 5);
-
-    objects["Instance340"]["LayoutOrder"] = 2;
-    objects["Instance340"]["Active"] = false;
-    objects["Instance340"]["Selectable"] = false;
-    objects["Instance340"]["TextTransparency"] = 1;
-    objects["Instance340"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance340"]["BackgroundTransparency"] = 0.800000011920929;
-    objects["Instance340"]["Name"] = "B";
-    objects["Instance340"]["Parent"] = objects["Instance338"];
-    objects["Instance340"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance340"]["ZIndex"] = 207;
-    objects["Instance340"]["BorderSizePixel"] = 0;
-    objects["Instance340"]["Size"] = UDim2.new(0, 75, 1, 0);
-
-    objects["Instance341"]["TextWrapped"] = true;
-    objects["Instance341"]["TextWrap"] = true;
-    objects["Instance341"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance341"]["TextTransparency"] = 0.5;
-    objects["Instance341"]["Text"] = "B:";
-    objects["Instance341"]["TextSize"] = 14;
-    objects["Instance341"]["Parent"] = objects["Instance340"];
-    objects["Instance341"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance341"]["TextScaled"] = true;
-    objects["Instance341"]["BackgroundTransparency"] = 1;
-    objects["Instance341"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance341"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance341"]["Size"] = UDim2.new(0, 20, 1, 0);
-    objects["Instance341"]["BorderSizePixel"] = 0;
-    objects["Instance341"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-
-    objects["Instance342"]["Parent"] = objects["Instance341"];
-    objects["Instance342"]["PaddingTop"] = UDim.new(0.200000003, 0);
-    objects["Instance342"]["PaddingLeft"] = UDim.new(0.200000003, 0);
-    objects["Instance342"]["PaddingBottom"] = UDim.new(0.200000003, 0);
-
-    objects["Instance343"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance343"]["Active"] = false;
-    objects["Instance343"]["Parent"] = objects["Instance340"];
-    objects["Instance343"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
-    objects["Instance343"]["BorderSizePixel"] = 0;
-    objects["Instance343"]["Size"] = UDim2.new(1, -25, 1, 0);
-    objects["Instance343"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance343"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance343"]["Text"] = "255";
-    objects["Instance343"]["TextSize"] = 14;
-    objects["Instance343"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance343"]["TextWrapped"] = true;
-    objects["Instance343"]["BackgroundTransparency"] = 1;
-    objects["Instance343"]["Position"] = UDim2.new(0, 25, 0, 0);
-    objects["Instance343"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance343"]["ClearTextOnFocus"] = false;
-    objects["Instance343"]["TextScaled"] = true;
-    objects["Instance343"]["TextWrap"] = true;
-
-    objects["Instance344"]["PaddingTop"] = UDim.new(0.150000006, 0);
-    objects["Instance344"]["PaddingBottom"] = UDim.new(0.150000006, 0);
-    objects["Instance344"]["PaddingRight"] = UDim.new(0.100000001, 0);
-    objects["Instance344"]["PaddingLeft"] = UDim.new(0.100000001, 0);
-    objects["Instance344"]["Parent"] = objects["Instance343"];
-
-    objects["Instance345"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance345"]["Transparency"] = 0.5;
+    objects["Instance345"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance345"]["CornerRadius"] = UDim.new(0, 4);
     objects["Instance345"]["Parent"] = objects["Instance340"];
-    objects["Instance345"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance345"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance345"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance345"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance346"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance346"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance346"]["Parent"] = objects["Instance340"];
-    objects["Instance346"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance346"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance346"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance346"]["Parent"] = objects["Instance328"];
+    objects["Instance346"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance346"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance346"]["Name"] = "Preview";
+    objects["Instance346"]["Position"] = UDim2.new(1, 0, 0, 0);
+    objects["Instance346"]["Size"] = UDim2.new(0, 25, 0, 25);
+    objects["Instance346"]["ZIndex"] = 206;
+    objects["Instance346"]["BorderSizePixel"] = 0;
+    objects["Instance346"]["BackgroundColor3"] = Color3.new(0.501961, 0.25098, 0.25098);
 
-    objects["Instance347"]["Active"] = false;
-    objects["Instance347"]["Selectable"] = false;
-    objects["Instance347"]["TextTransparency"] = 1;
-    objects["Instance347"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance347"]["BackgroundTransparency"] = 0.800000011920929;
-    objects["Instance347"]["Name"] = "R";
-    objects["Instance347"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance347"]["Parent"] = objects["Instance338"];
-    objects["Instance347"]["ZIndex"] = 207;
-    objects["Instance347"]["BorderSizePixel"] = 0;
-    objects["Instance347"]["Size"] = UDim2.new(0, 75, 1, 0);
+    objects["Instance347"]["Parent"] = objects["Instance346"];
+    objects["Instance347"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance347"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance348"]["TextWrapped"] = true;
-    objects["Instance348"]["TextWrap"] = true;
-    objects["Instance348"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance348"]["TextTransparency"] = 0.5;
-    objects["Instance348"]["Text"] = "R:";
-    objects["Instance348"]["TextSize"] = 14;
-    objects["Instance348"]["Parent"] = objects["Instance347"];
-    objects["Instance348"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance348"]["TextScaled"] = true;
-    objects["Instance348"]["BackgroundTransparency"] = 1;
-    objects["Instance348"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance348"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance348"]["Size"] = UDim2.new(0, 20, 1, 0);
-    objects["Instance348"]["BorderSizePixel"] = 0;
-    objects["Instance348"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance348"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance348"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance348"]["Parent"] = objects["Instance346"];
+    objects["Instance348"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance348"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance348"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance349"]["Parent"] = objects["Instance348"];
-    objects["Instance349"]["PaddingTop"] = UDim.new(0.200000003, 0);
-    objects["Instance349"]["PaddingLeft"] = UDim.new(0.200000003, 0);
-    objects["Instance349"]["PaddingBottom"] = UDim.new(0.200000003, 0);
+    objects["Instance349"]["Parent"] = objects["Instance327"];
+    objects["Instance349"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance349"]["AnchorPoint"] = Vector2.new(0, 1);
+    objects["Instance349"]["BackgroundTransparency"] = 1;
+    objects["Instance349"]["Name"] = "BottomZone";
+    objects["Instance349"]["Position"] = UDim2.new(0, 0, 1, 0);
+    objects["Instance349"]["Size"] = UDim2.new(1, 0, 0, 25);
+    objects["Instance349"]["ZIndex"] = 205;
+    objects["Instance349"]["BorderSizePixel"] = 0;
+    objects["Instance349"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance350"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance350"]["Active"] = false;
-    objects["Instance350"]["Parent"] = objects["Instance347"];
-    objects["Instance350"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
-    objects["Instance350"]["BorderSizePixel"] = 0;
-    objects["Instance350"]["Size"] = UDim2.new(1, -25, 1, 0);
-    objects["Instance350"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance350"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance350"]["Text"] = "255";
-    objects["Instance350"]["TextSize"] = 14;
-    objects["Instance350"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance350"]["TextWrapped"] = true;
-    objects["Instance350"]["BackgroundTransparency"] = 1;
-    objects["Instance350"]["Position"] = UDim2.new(0, 25, 0, 0);
-    objects["Instance350"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance350"]["ClearTextOnFocus"] = false;
-    objects["Instance350"]["TextScaled"] = true;
-    objects["Instance350"]["TextWrap"] = true;
+    objects["Instance350"]["Name"] = "TextBoxes";
+    objects["Instance350"]["Parent"] = objects["Instance349"];
 
-    objects["Instance351"]["PaddingTop"] = UDim.new(0.150000006, 0);
-    objects["Instance351"]["PaddingBottom"] = UDim.new(0.150000006, 0);
-    objects["Instance351"]["PaddingRight"] = UDim.new(0.100000001, 0);
-    objects["Instance351"]["PaddingLeft"] = UDim.new(0.100000001, 0);
     objects["Instance351"]["Parent"] = objects["Instance350"];
+    objects["Instance351"]["FillDirection"] = Enum.FillDirection.Horizontal;
+    objects["Instance351"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+    objects["Instance351"]["Padding"] = UDim.new(0, 5);
 
-    objects["Instance352"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance352"]["Transparency"] = 0.5;
-    objects["Instance352"]["Parent"] = objects["Instance347"];
-    objects["Instance352"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance352"]["LayoutOrder"] = 2;
+    objects["Instance352"]["Active"] = false;
+    objects["Instance352"]["Selectable"] = false;
+    objects["Instance352"]["TextTransparency"] = 1;
+    objects["Instance352"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance352"]["BackgroundTransparency"] = 0.800000011920929;
+    objects["Instance352"]["Name"] = "B";
+    objects["Instance352"]["Parent"] = objects["Instance350"];
+    objects["Instance352"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance352"]["ZIndex"] = 207;
+    objects["Instance352"]["BorderSizePixel"] = 0;
+    objects["Instance352"]["Size"] = UDim2.new(0, 75, 1, 0);
 
-    objects["Instance353"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance353"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance353"]["Parent"] = objects["Instance347"];
-    objects["Instance353"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance353"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance353"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance353"]["TextWrapped"] = true;
+    objects["Instance353"]["TextWrap"] = true;
+    objects["Instance353"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance353"]["TextTransparency"] = 0.5;
+    objects["Instance353"]["Text"] = "B:";
+    objects["Instance353"]["TextSize"] = 14;
+    objects["Instance353"]["Parent"] = objects["Instance352"];
+    objects["Instance353"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance353"]["TextScaled"] = true;
+    objects["Instance353"]["BackgroundTransparency"] = 1;
+    objects["Instance353"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance353"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance353"]["Size"] = UDim2.new(0, 20, 1, 0);
+    objects["Instance353"]["BorderSizePixel"] = 0;
+    objects["Instance353"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance354"]["LayoutOrder"] = 1;
-    objects["Instance354"]["Active"] = false;
-    objects["Instance354"]["Selectable"] = false;
-    objects["Instance354"]["TextTransparency"] = 1;
-    objects["Instance354"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance354"]["BackgroundTransparency"] = 0.800000011920929;
-    objects["Instance354"]["Name"] = "G";
-    objects["Instance354"]["Parent"] = objects["Instance338"];
-    objects["Instance354"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance354"]["ZIndex"] = 207;
-    objects["Instance354"]["BorderSizePixel"] = 0;
-    objects["Instance354"]["Size"] = UDim2.new(0, 75, 1, 0);
+    objects["Instance354"]["Parent"] = objects["Instance353"];
+    objects["Instance354"]["PaddingTop"] = UDim.new(0.200000003, 0);
+    objects["Instance354"]["PaddingLeft"] = UDim.new(0.200000003, 0);
+    objects["Instance354"]["PaddingBottom"] = UDim.new(0.200000003, 0);
 
-    objects["Instance355"]["TextWrapped"] = true;
-    objects["Instance355"]["TextWrap"] = true;
-    objects["Instance355"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance355"]["TextTransparency"] = 0.5;
-    objects["Instance355"]["Text"] = "G:";
-    objects["Instance355"]["TextSize"] = 14;
-    objects["Instance355"]["Parent"] = objects["Instance354"];
-    objects["Instance355"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance355"]["TextScaled"] = true;
-    objects["Instance355"]["BackgroundTransparency"] = 1;
     objects["Instance355"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance355"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance355"]["Size"] = UDim2.new(0, 20, 1, 0);
+    objects["Instance355"]["Active"] = false;
+    objects["Instance355"]["Parent"] = objects["Instance352"];
+    objects["Instance355"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
     objects["Instance355"]["BorderSizePixel"] = 0;
-    objects["Instance355"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance355"]["Size"] = UDim2.new(1, -25, 1, 0);
+    objects["Instance355"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance355"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance355"]["Text"] = "255";
+    objects["Instance355"]["TextSize"] = 14;
+    objects["Instance355"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance355"]["TextWrapped"] = true;
+    objects["Instance355"]["BackgroundTransparency"] = 1;
+    objects["Instance355"]["Position"] = UDim2.new(0, 25, 0, 0);
+    objects["Instance355"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance355"]["ClearTextOnFocus"] = false;
+    objects["Instance355"]["TextScaled"] = true;
+    objects["Instance355"]["TextWrap"] = true;
 
+    objects["Instance356"]["PaddingTop"] = UDim.new(0.150000006, 0);
+    objects["Instance356"]["PaddingBottom"] = UDim.new(0.150000006, 0);
+    objects["Instance356"]["PaddingRight"] = UDim.new(0.100000001, 0);
+    objects["Instance356"]["PaddingLeft"] = UDim.new(0.100000001, 0);
     objects["Instance356"]["Parent"] = objects["Instance355"];
-    objects["Instance356"]["PaddingTop"] = UDim.new(0.200000003, 0);
-    objects["Instance356"]["PaddingLeft"] = UDim.new(0.200000003, 0);
-    objects["Instance356"]["PaddingBottom"] = UDim.new(0.200000003, 0);
 
-    objects["Instance357"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance357"]["Active"] = false;
-    objects["Instance357"]["Parent"] = objects["Instance354"];
-    objects["Instance357"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
-    objects["Instance357"]["BorderSizePixel"] = 0;
-    objects["Instance357"]["Size"] = UDim2.new(1, -25, 1, 0);
-    objects["Instance357"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance357"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance357"]["Text"] = "255";
-    objects["Instance357"]["TextSize"] = 14;
-    objects["Instance357"]["BackgroundColor3"] = Color3.new(0, 0, 0);
-    objects["Instance357"]["TextWrapped"] = true;
-    objects["Instance357"]["BackgroundTransparency"] = 1;
-    objects["Instance357"]["Position"] = UDim2.new(0, 25, 0, 0);
-    objects["Instance357"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance357"]["ClearTextOnFocus"] = false;
-    objects["Instance357"]["TextScaled"] = true;
-    objects["Instance357"]["TextWrap"] = true;
+    objects["Instance357"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance357"]["Transparency"] = 0.5;
+    objects["Instance357"]["Parent"] = objects["Instance352"];
+    objects["Instance357"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance358"]["PaddingTop"] = UDim.new(0.150000006, 0);
-    objects["Instance358"]["PaddingBottom"] = UDim.new(0.150000006, 0);
-    objects["Instance358"]["PaddingRight"] = UDim.new(0.100000001, 0);
-    objects["Instance358"]["PaddingLeft"] = UDim.new(0.100000001, 0);
-    objects["Instance358"]["Parent"] = objects["Instance357"];
+    objects["Instance358"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance358"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance358"]["Parent"] = objects["Instance352"];
+    objects["Instance358"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance358"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance358"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance359"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance359"]["Transparency"] = 0.5;
-    objects["Instance359"]["Parent"] = objects["Instance354"];
-    objects["Instance359"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance359"]["Active"] = false;
+    objects["Instance359"]["Selectable"] = false;
+    objects["Instance359"]["TextTransparency"] = 1;
+    objects["Instance359"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance359"]["BackgroundTransparency"] = 0.800000011920929;
+    objects["Instance359"]["Name"] = "R";
+    objects["Instance359"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance359"]["Parent"] = objects["Instance350"];
+    objects["Instance359"]["ZIndex"] = 207;
+    objects["Instance359"]["BorderSizePixel"] = 0;
+    objects["Instance359"]["Size"] = UDim2.new(0, 75, 1, 0);
 
-    objects["Instance360"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance360"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance360"]["Parent"] = objects["Instance354"];
-    objects["Instance360"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance360"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance360"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance360"]["TextWrapped"] = true;
+    objects["Instance360"]["TextWrap"] = true;
+    objects["Instance360"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance360"]["TextTransparency"] = 0.5;
+    objects["Instance360"]["Text"] = "R:";
+    objects["Instance360"]["TextSize"] = 14;
+    objects["Instance360"]["Parent"] = objects["Instance359"];
+    objects["Instance360"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance360"]["TextScaled"] = true;
+    objects["Instance360"]["BackgroundTransparency"] = 1;
+    objects["Instance360"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance360"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance360"]["Size"] = UDim2.new(0, 20, 1, 0);
+    objects["Instance360"]["BorderSizePixel"] = 0;
+    objects["Instance360"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance361"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance361"]["Active"] = false;
-    objects["Instance361"]["Parent"] = objects["Instance337"];
-    objects["Instance361"]["AnchorPoint"] = Vector2.new(1, 0);
-    objects["Instance361"]["ZIndex"] = 206;
-    objects["Instance361"]["BorderSizePixel"] = 0;
-    objects["Instance361"]["Size"] = UDim2.new(0, 100, 1, 0);
-    objects["Instance361"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance361"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance361"]["Text"] = "Accept";
-    objects["Instance361"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance361"]["TextSize"] = 14;
-    objects["Instance361"]["BackgroundTransparency"] = 0.8999999761581421;
-    objects["Instance361"]["Position"] = UDim2.new(1, 0, 0, 0);
-    objects["Instance361"]["TextWrapped"] = true;
-    objects["Instance361"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance361"]["TextScaled"] = true;
-    objects["Instance361"]["TextWrap"] = true;
+    objects["Instance361"]["Parent"] = objects["Instance360"];
+    objects["Instance361"]["PaddingTop"] = UDim.new(0.200000003, 0);
+    objects["Instance361"]["PaddingLeft"] = UDim.new(0.200000003, 0);
+    objects["Instance361"]["PaddingBottom"] = UDim.new(0.200000003, 0);
 
-    objects["Instance362"]["PaddingTop"] = UDim.new(0.150000006, 0);
-    objects["Instance362"]["PaddingBottom"] = UDim.new(0.150000006, 0);
-    objects["Instance362"]["PaddingRight"] = UDim.new(0.100000001, 0);
-    objects["Instance362"]["PaddingLeft"] = UDim.new(0.100000001, 0);
-    objects["Instance362"]["Parent"] = objects["Instance361"];
+    objects["Instance362"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance362"]["Active"] = false;
+    objects["Instance362"]["Parent"] = objects["Instance359"];
+    objects["Instance362"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
+    objects["Instance362"]["BorderSizePixel"] = 0;
+    objects["Instance362"]["Size"] = UDim2.new(1, -25, 1, 0);
+    objects["Instance362"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance362"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance362"]["Text"] = "255";
+    objects["Instance362"]["TextSize"] = 14;
+    objects["Instance362"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance362"]["TextWrapped"] = true;
+    objects["Instance362"]["BackgroundTransparency"] = 1;
+    objects["Instance362"]["Position"] = UDim2.new(0, 25, 0, 0);
+    objects["Instance362"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance362"]["ClearTextOnFocus"] = false;
+    objects["Instance362"]["TextScaled"] = true;
+    objects["Instance362"]["TextWrap"] = true;
 
-    objects["Instance363"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance363"]["Transparency"] = 0.25;
-    objects["Instance363"]["Parent"] = objects["Instance361"];
-    objects["Instance363"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
+    objects["Instance363"]["PaddingTop"] = UDim.new(0.150000006, 0);
+    objects["Instance363"]["PaddingBottom"] = UDim.new(0.150000006, 0);
+    objects["Instance363"]["PaddingRight"] = UDim.new(0.100000001, 0);
+    objects["Instance363"]["PaddingLeft"] = UDim.new(0.100000001, 0);
+    objects["Instance363"]["Parent"] = objects["Instance362"];
 
-    objects["Instance364"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance364"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance364"]["Parent"] = objects["Instance361"];
-    objects["Instance364"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance364"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance364"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance364"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance364"]["Transparency"] = 0.5;
+    objects["Instance364"]["Parent"] = objects["Instance359"];
+    objects["Instance364"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance365"]["BackgroundTransparency"] = 1;
-    objects["Instance365"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance365"]["Name"] = "TopbarZone";
-    objects["Instance365"]["Size"] = UDim2.new(1, 0, 0, 40);
-    objects["Instance365"]["Parent"] = objects["Instance314"];
-    objects["Instance365"]["ZIndex"] = 205;
-    objects["Instance365"]["BorderSizePixel"] = 0;
-    objects["Instance365"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance365"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance365"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance365"]["Parent"] = objects["Instance359"];
+    objects["Instance365"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance365"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance365"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance366"]["Parent"] = objects["Instance365"];
+    objects["Instance366"]["LayoutOrder"] = 1;
+    objects["Instance366"]["Active"] = false;
+    objects["Instance366"]["Selectable"] = false;
+    objects["Instance366"]["TextTransparency"] = 1;
+    objects["Instance366"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance366"]["BackgroundTransparency"] = 0.800000011920929;
+    objects["Instance366"]["Name"] = "G";
+    objects["Instance366"]["Parent"] = objects["Instance350"];
     objects["Instance366"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance366"]["AnchorPoint"] = Vector2.new(1, 0);
-    objects["Instance366"]["BackgroundTransparency"] = 1;
-    objects["Instance366"]["Name"] = "Right";
-    objects["Instance366"]["Position"] = UDim2.new(1, 0, 0, 0);
-    objects["Instance366"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance366"]["ZIndex"] = 206;
+    objects["Instance366"]["ZIndex"] = 207;
     objects["Instance366"]["BorderSizePixel"] = 0;
-    objects["Instance366"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance366"]["Size"] = UDim2.new(0, 75, 1, 0);
 
-    objects["Instance367"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
-    objects["Instance367"]["FillDirection"] = Enum.FillDirection.Horizontal;
-    objects["Instance367"]["HorizontalAlignment"] = Enum.HorizontalAlignment.Right;
+    objects["Instance367"]["TextWrapped"] = true;
+    objects["Instance367"]["TextWrap"] = true;
+    objects["Instance367"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance367"]["TextTransparency"] = 0.5;
+    objects["Instance367"]["Text"] = "G:";
+    objects["Instance367"]["TextSize"] = 14;
     objects["Instance367"]["Parent"] = objects["Instance366"];
-    objects["Instance367"]["Padding"] = UDim.new(0, 5);
-    objects["Instance367"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+    objects["Instance367"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance367"]["TextScaled"] = true;
+    objects["Instance367"]["BackgroundTransparency"] = 1;
+    objects["Instance367"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance367"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance367"]["Size"] = UDim2.new(0, 20, 1, 0);
+    objects["Instance367"]["BorderSizePixel"] = 0;
+    objects["Instance367"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance368"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance368"]["Active"] = false;
-    objects["Instance368"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance368"]["Text"] = "";
-    objects["Instance368"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance368"]["BackgroundTransparency"] = 1;
-    objects["Instance368"]["TextColor3"] = Color3.new(0, 0, 0);
-    objects["Instance368"]["TextSize"] = 14;
-    objects["Instance368"]["Name"] = "Close";
-    objects["Instance368"]["Parent"] = objects["Instance366"];
-    objects["Instance368"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance368"]["ZIndex"] = 208;
-    objects["Instance368"]["BorderSizePixel"] = 0;
-    objects["Instance368"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance368"]["Parent"] = objects["Instance367"];
+    objects["Instance368"]["PaddingTop"] = UDim.new(0.200000003, 0);
+    objects["Instance368"]["PaddingLeft"] = UDim.new(0.200000003, 0);
+    objects["Instance368"]["PaddingBottom"] = UDim.new(0.200000003, 0);
 
-    objects["Instance369"]["Parent"] = objects["Instance368"];
-    objects["Instance369"]["AspectRatio"] = 0.9750000238418579;
+    objects["Instance369"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance369"]["Active"] = false;
+    objects["Instance369"]["Parent"] = objects["Instance366"];
+    objects["Instance369"]["PlaceholderColor3"] = Color3.new(0.698039, 0.698039, 0.698039);
+    objects["Instance369"]["BorderSizePixel"] = 0;
+    objects["Instance369"]["Size"] = UDim2.new(1, -25, 1, 0);
+    objects["Instance369"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance369"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance369"]["Text"] = "255";
+    objects["Instance369"]["TextSize"] = 14;
+    objects["Instance369"]["BackgroundColor3"] = Color3.new(0, 0, 0);
+    objects["Instance369"]["TextWrapped"] = true;
+    objects["Instance369"]["BackgroundTransparency"] = 1;
+    objects["Instance369"]["Position"] = UDim2.new(0, 25, 0, 0);
+    objects["Instance369"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance369"]["ClearTextOnFocus"] = false;
+    objects["Instance369"]["TextScaled"] = true;
+    objects["Instance369"]["TextWrap"] = true;
 
-    objects["Instance370"]["ScaleType"] = Enum.ScaleType.Fit;
-    objects["Instance370"]["ImageTransparency"] = 0.25;
-    objects["Instance370"]["Parent"] = objects["Instance368"];
-    objects["Instance370"]["Size"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance370"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance370"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance370"]["Image"] = "rbxassetid://10152135063";
-    objects["Instance370"]["BackgroundTransparency"] = 1;
-    objects["Instance370"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance370"]["ImageContent"] = Content.fromUri("rbxassetid://10152135063");
-    objects["Instance370"]["ZIndex"] = 209;
-    objects["Instance370"]["BorderSizePixel"] = 0;
-    objects["Instance370"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance370"]["PaddingTop"] = UDim.new(0.150000006, 0);
+    objects["Instance370"]["PaddingBottom"] = UDim.new(0.150000006, 0);
+    objects["Instance370"]["PaddingRight"] = UDim.new(0.100000001, 0);
+    objects["Instance370"]["PaddingLeft"] = UDim.new(0.100000001, 0);
+    objects["Instance370"]["Parent"] = objects["Instance369"];
 
-    objects["Instance371"]["LayoutOrder"] = 1;
-    objects["Instance371"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance371"]["Parent"] = objects["Instance365"];
-    objects["Instance371"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance371"]["ZIndex"] = 207;
-    objects["Instance371"]["BorderSizePixel"] = 0;
-    objects["Instance371"]["Size"] = UDim2.new(1, 0, 1, -16);
-    objects["Instance371"]["RichText"] = true;
-    objects["Instance371"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance371"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance371"]["Text"] = "Color picker";
-    objects["Instance371"]["TextWrap"] = true;
-    objects["Instance371"]["TextSize"] = 14;
-    objects["Instance371"]["TextWrapped"] = true;
-    objects["Instance371"]["BackgroundTransparency"] = 1;
-    objects["Instance371"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance371"]["Name"] = "Title";
-    objects["Instance371"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance371"]["TextScaled"] = true;
-    objects["Instance371"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance371"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance371"]["Transparency"] = 0.5;
+    objects["Instance371"]["Parent"] = objects["Instance366"];
+    objects["Instance371"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance372"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance372"]["Name"] = "TopNeon";
-    objects["Instance372"]["Size"] = UDim2.new(1, 0, 0, 1);
-    objects["Instance372"]["Parent"] = objects["Instance313"];
-    objects["Instance372"]["ZIndex"] = 203;
-    objects["Instance372"]["BorderSizePixel"] = 0;
-    objects["Instance372"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
+    objects["Instance372"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance372"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance372"]["Parent"] = objects["Instance366"];
+    objects["Instance372"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance372"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance372"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance373"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance373"]["Name"] = "OutsideStroke";
-    objects["Instance373"]["Parent"] = objects["Instance313"];
+    objects["Instance373"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance373"]["Active"] = false;
+    objects["Instance373"]["Parent"] = objects["Instance349"];
+    objects["Instance373"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance373"]["ZIndex"] = 206;
+    objects["Instance373"]["BorderSizePixel"] = 0;
+    objects["Instance373"]["Size"] = UDim2.new(0, 100, 1, 0);
+    objects["Instance373"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance373"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance373"]["Text"] = "Accept";
+    objects["Instance373"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance373"]["TextSize"] = 14;
+    objects["Instance373"]["BackgroundTransparency"] = 0.8999999761581421;
+    objects["Instance373"]["Position"] = UDim2.new(1, 0, 0, 0);
+    objects["Instance373"]["TextWrapped"] = true;
+    objects["Instance373"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance373"]["TextScaled"] = true;
+    objects["Instance373"]["TextWrap"] = true;
 
-    objects["Instance374"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance374"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance374"]["Parent"] = objects["Instance313"];
-    objects["Instance374"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance374"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance374"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance374"]["PaddingTop"] = UDim.new(0.150000006, 0);
+    objects["Instance374"]["PaddingBottom"] = UDim.new(0.150000006, 0);
+    objects["Instance374"]["PaddingRight"] = UDim.new(0.100000001, 0);
+    objects["Instance374"]["PaddingLeft"] = UDim.new(0.100000001, 0);
+    objects["Instance374"]["Parent"] = objects["Instance373"];
 
-    objects["Instance375"]["Parent"] = objects["Instance312"];
-    objects["Instance375"]["AspectRatio"] = 1.399999976158142;
+    objects["Instance375"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance375"]["Transparency"] = 0.25;
+    objects["Instance375"]["Parent"] = objects["Instance373"];
+    objects["Instance375"]["BorderStrokePosition"] = Enum.BorderStrokePosition.Inner;
 
-    objects["Instance376"]["Name"] = "ColorPickerWindows";
-    objects["Instance376"]["Parent"] = objects["Instance25"];
+    objects["Instance376"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance376"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance376"]["Parent"] = objects["Instance373"];
+    objects["Instance376"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance376"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance376"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance377"]["Visible"] = false;
-    objects["Instance377"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance377"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
-    objects["Instance377"]["Active"] = false;
+    objects["Instance377"]["BackgroundTransparency"] = 1;
     objects["Instance377"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance377"]["Text"] = "";
-    objects["Instance377"]["TextColor3"] = Color3.new(0, 0, 0);
-    objects["Instance377"]["TextSize"] = 14;
-    objects["Instance377"]["AnchorPoint"] = Vector2.new(0.5, 0);
-    objects["Instance377"]["Parent"] = objects["Instance25"];
-    objects["Instance377"]["Name"] = "MobileButton";
-    objects["Instance377"]["Position"] = UDim2.new(0.5, 0, 0, 50);
-    objects["Instance377"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance377"]["ZIndex"] = 2047483646;
+    objects["Instance377"]["Name"] = "TopbarZone";
+    objects["Instance377"]["Size"] = UDim2.new(1, 0, 0, 40);
+    objects["Instance377"]["Parent"] = objects["Instance326"];
+    objects["Instance377"]["ZIndex"] = 205;
     objects["Instance377"]["BorderSizePixel"] = 0;
-    objects["Instance377"]["Size"] = UDim2.new(0, 40, 0, 40);
+    objects["Instance377"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
     objects["Instance378"]["Parent"] = objects["Instance377"];
-    objects["Instance378"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
     objects["Instance378"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance378"]["AnchorPoint"] = Vector2.new(1, 0);
     objects["Instance378"]["BackgroundTransparency"] = 1;
-    objects["Instance378"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance378"]["Size"] = UDim2.new(1, -2, 1, -2);
-    objects["Instance378"]["ZIndex"] = 2047483647;
+    objects["Instance378"]["Name"] = "Right";
+    objects["Instance378"]["Position"] = UDim2.new(1, 0, 0, 0);
+    objects["Instance378"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance378"]["ZIndex"] = 206;
     objects["Instance378"]["BorderSizePixel"] = 0;
     objects["Instance378"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance379"]["Color"] = Color3.new(1, 0, 0.498039);
+    objects["Instance379"]["VerticalAlignment"] = Enum.VerticalAlignment.Center;
+    objects["Instance379"]["FillDirection"] = Enum.FillDirection.Horizontal;
+    objects["Instance379"]["HorizontalAlignment"] = Enum.HorizontalAlignment.Right;
     objects["Instance379"]["Parent"] = objects["Instance378"];
-    objects["Instance379"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance379"]["Padding"] = UDim.new(0, 5);
+    objects["Instance379"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
 
-    objects["Instance380"]["Visible"] = false;
-    objects["Instance380"]["ImageTransparency"] = 0.20000000298023224;
-    objects["Instance380"]["Parent"] = objects["Instance378"];
-    objects["Instance380"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance380"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance380"]["Active"] = false;
     objects["Instance380"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance380"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance380"]["Image"] = "rbxassetid://8508980527";
-    objects["Instance380"]["BackgroundTransparency"] = 1;
-    objects["Instance380"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance380"]["ImageContent"] = Content.fromUri("rbxassetid://8508980527");
-    objects["Instance380"]["ZIndex"] = 2047483649;
-    objects["Instance380"]["BorderSizePixel"] = 0;
+    objects["Instance380"]["Text"] = "";
     objects["Instance380"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance380"]["BackgroundTransparency"] = 1;
+    objects["Instance380"]["TextColor3"] = Color3.new(0, 0, 0);
+    objects["Instance380"]["TextSize"] = 14;
+    objects["Instance380"]["Name"] = "Close";
+    objects["Instance380"]["Parent"] = objects["Instance378"];
+    objects["Instance380"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance380"]["ZIndex"] = 208;
+    objects["Instance380"]["BorderSizePixel"] = 0;
+    objects["Instance380"]["Size"] = UDim2.new(1, 0, 1, 0);
 
-    objects["Instance381"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance381"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance381"]["Parent"] = objects["Instance378"];
-    objects["Instance381"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance381"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance381"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance381"]["Parent"] = objects["Instance380"];
+    objects["Instance381"]["AspectRatio"] = 0.9750000238418579;
 
-    objects["Instance382"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance382"]["Parent"] = objects["Instance378"];
-    objects["Instance382"]["TextStrokeTransparency"] = 0;
-    objects["Instance382"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
-    objects["Instance382"]["ZIndex"] = 2047483648;
-    objects["Instance382"]["BorderSizePixel"] = 0;
-    objects["Instance382"]["Size"] = UDim2.new(0.8999999761581421, 0, 0.8999999761581421, 0);
-    objects["Instance382"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance382"]["ScaleType"] = Enum.ScaleType.Fit;
+    objects["Instance382"]["ImageTransparency"] = 0.25;
+    objects["Instance382"]["Parent"] = objects["Instance380"];
+    objects["Instance382"]["Size"] = UDim2.new(0.5, 0, 0.5, 0);
     objects["Instance382"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance382"]["Text"] = "N";
-    objects["Instance382"]["TextWrap"] = true;
-    objects["Instance382"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal, true);
+    objects["Instance382"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance382"]["Image"] = "rbxassetid://10152135063";
     objects["Instance382"]["BackgroundTransparency"] = 1;
     objects["Instance382"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
-    objects["Instance382"]["TextWrapped"] = true;
-    objects["Instance382"]["TextSize"] = 14;
-    objects["Instance382"]["TextScaled"] = true;
+    objects["Instance382"]["ImageContent"] = Content.fromUri("rbxassetid://10152135063");
+    objects["Instance382"]["ZIndex"] = 209;
+    objects["Instance382"]["BorderSizePixel"] = 0;
     objects["Instance382"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance383"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance383"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance383"]["LayoutOrder"] = 1;
+    objects["Instance383"]["FontSize"] = Enum.FontSize.Size14;
     objects["Instance383"]["Parent"] = objects["Instance377"];
-    objects["Instance383"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance383"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance383"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance383"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance383"]["ZIndex"] = 207;
+    objects["Instance383"]["BorderSizePixel"] = 0;
+    objects["Instance383"]["Size"] = UDim2.new(1, 0, 1, -16);
+    objects["Instance383"]["RichText"] = true;
+    objects["Instance383"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance383"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance383"]["Text"] = "Color picker";
+    objects["Instance383"]["TextWrap"] = true;
+    objects["Instance383"]["TextSize"] = 14;
+    objects["Instance383"]["TextWrapped"] = true;
+    objects["Instance383"]["BackgroundTransparency"] = 1;
+    objects["Instance383"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance383"]["Name"] = "Title";
+    objects["Instance383"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance383"]["TextScaled"] = true;
+    objects["Instance383"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance384"]["Thickness"] = 2;
-    objects["Instance384"]["Parent"] = objects["Instance377"];
-    objects["Instance384"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance384"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance384"]["Name"] = "TopNeon";
+    objects["Instance384"]["Size"] = UDim2.new(1, 0, 0, 1);
+    objects["Instance384"]["Parent"] = objects["Instance325"];
+    objects["Instance384"]["ZIndex"] = 203;
+    objects["Instance384"]["BorderSizePixel"] = 0;
+    objects["Instance384"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
 
-    objects["Instance385"]["Visible"] = false;
-    objects["Instance385"]["Parent"] = objects["Instance0"];
-    objects["Instance385"]["AnchorPoint"] = Vector2.new(0, 1);
-    objects["Instance385"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance385"]["Name"] = "Tooltip";
-    objects["Instance385"]["Position"] = UDim2.new(0, 710, 0, 576);
-    objects["Instance385"]["Size"] = UDim2.new(0, 180, 0, 30);
-    objects["Instance385"]["ZIndex"] = 2147483646;
-    objects["Instance385"]["BorderSizePixel"] = 0;
-    objects["Instance385"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance385"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance385"]["Name"] = "OutsideStroke";
+    objects["Instance385"]["Parent"] = objects["Instance325"];
 
-    objects["Instance386"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance386"]["LineJoinMode"] = Enum.LineJoinMode.Miter;
-    objects["Instance386"]["Name"] = "OutsideStroke";
-    objects["Instance386"]["Parent"] = objects["Instance385"];
+    objects["Instance386"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance386"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance386"]["Parent"] = objects["Instance325"];
+    objects["Instance386"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance386"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance386"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance387"]["FontSize"] = Enum.FontSize.Size18;
-    objects["Instance387"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-    objects["Instance387"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance387"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance387"]["Text"] = "Just a regular checkbox!";
-    objects["Instance387"]["TextSize"] = 16;
-    objects["Instance387"]["Parent"] = objects["Instance385"];
-    objects["Instance387"]["FontFace"] = Font.new("rbxasset://fonts/families/Ubuntu.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance387"]["RichText"] = true;
-    objects["Instance387"]["BackgroundTransparency"] = 1;
-    objects["Instance387"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-    objects["Instance387"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance387"]["ZIndex"] = 2147483647;
-    objects["Instance387"]["BorderSizePixel"] = 0;
-    objects["Instance387"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance387"]["Parent"] = objects["Instance324"];
+    objects["Instance387"]["AspectRatio"] = 1.399999976158142;
 
-    objects["Instance388"]["Parent"] = objects["Instance385"];
-    objects["Instance388"]["PaddingTop"] = UDim.new(0, 6);
-    objects["Instance388"]["PaddingLeft"] = UDim.new(0, 7);
+    objects["Instance388"]["Name"] = "ColorPickerWindows";
+    objects["Instance388"]["Parent"] = objects["Instance25"];
 
-    objects["Instance389"]["FontFace"] = Font.new("rbxasset://fonts/families/Ubuntu.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance389"]["Parent"] = objects["Instance385"];
-    objects["Instance389"]["ZIndex"] = 2147483647;
-    objects["Instance389"]["BorderSizePixel"] = 0;
-    objects["Instance389"]["Size"] = UDim2.new(1, 0, 0, 10000);
-    objects["Instance389"]["RichText"] = true;
-    objects["Instance389"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance389"]["Visible"] = false;
+    objects["Instance389"]["FontFace"] = Font.new("rbxasset://fonts/families/SourceSansPro.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance389"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance389"]["Active"] = false;
     objects["Instance389"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance389"]["Text"] = "Just a regular checkbox!";
-    objects["Instance389"]["FontSize"] = Enum.FontSize.Size18;
-    objects["Instance389"]["Name"] = "TextLabelInvisible";
-    objects["Instance389"]["BackgroundTransparency"] = 1;
-    objects["Instance389"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-    objects["Instance389"]["TextSize"] = 16;
-    objects["Instance389"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-    objects["Instance389"]["TextTransparency"] = 1;
-    objects["Instance389"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance389"]["Text"] = "";
+    objects["Instance389"]["TextColor3"] = Color3.new(0, 0, 0);
+    objects["Instance389"]["TextSize"] = 14;
+    objects["Instance389"]["AnchorPoint"] = Vector2.new(0.5, 0);
+    objects["Instance389"]["Parent"] = objects["Instance25"];
+    objects["Instance389"]["Name"] = "MobileButton";
+    objects["Instance389"]["Position"] = UDim2.new(0.5, 0, 0, 50);
+    objects["Instance389"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance389"]["ZIndex"] = 2047483646;
+    objects["Instance389"]["BorderSizePixel"] = 0;
+    objects["Instance389"]["Size"] = UDim2.new(0, 40, 0, 40);
 
-    objects["Instance390"]["Name"] = "Notifications";
-    objects["Instance390"]["Parent"] = objects["Instance0"];
+    objects["Instance390"]["Parent"] = objects["Instance389"];
+    objects["Instance390"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance390"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance390"]["BackgroundTransparency"] = 1;
+    objects["Instance390"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance390"]["Size"] = UDim2.new(1, -2, 1, -2);
+    objects["Instance390"]["ZIndex"] = 2047483647;
+    objects["Instance390"]["BorderSizePixel"] = 0;
+    objects["Instance390"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance391"]["ClipsDescendants"] = true;
+    objects["Instance391"]["Color"] = Color3.new(1, 0, 0.498039);
     objects["Instance391"]["Parent"] = objects["Instance390"];
-    objects["Instance391"]["BackgroundTransparency"] = 1;
-    objects["Instance391"]["Name"] = "NotificationsLeft";
-    objects["Instance391"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance391"]["Size"] = UDim2.new(0, 250, 1, 0);
-    objects["Instance391"]["ZIndex"] = 214748364;
-    objects["Instance391"]["BorderSizePixel"] = 0;
-    objects["Instance391"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance391"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
 
-    objects["Instance392"]["VerticalAlignment"] = Enum.VerticalAlignment.Bottom;
-    objects["Instance392"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-    objects["Instance392"]["Parent"] = objects["Instance391"];
+    objects["Instance392"]["Visible"] = false;
+    objects["Instance392"]["ImageTransparency"] = 0.20000000298023224;
+    objects["Instance392"]["Parent"] = objects["Instance390"];
+    objects["Instance392"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance392"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance392"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance392"]["Image"] = "rbxassetid://8508980527";
+    objects["Instance392"]["BackgroundTransparency"] = 1;
+    objects["Instance392"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance392"]["ImageContent"] = Content.fromUri("rbxassetid://8508980527");
+    objects["Instance392"]["ZIndex"] = 2047483649;
+    objects["Instance392"]["BorderSizePixel"] = 0;
+    objects["Instance392"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance393"]["BackgroundTransparency"] = 1;
-    objects["Instance393"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance393"]["Name"] = "Holder";
-    objects["Instance393"]["Size"] = UDim2.new(1, 0, 0, 47);
-    objects["Instance393"]["Parent"] = objects["Instance391"];
-    objects["Instance393"]["ZIndex"] = 2147483641;
-    objects["Instance393"]["BorderSizePixel"] = 0;
-    objects["Instance393"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance393"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance393"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance393"]["Parent"] = objects["Instance390"];
+    objects["Instance393"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance393"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance393"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance394"]["Parent"] = objects["Instance393"];
-    objects["Instance394"]["PaddingTop"] = UDim.new(0, 1);
-    objects["Instance394"]["PaddingRight"] = UDim.new(0, 1);
-    objects["Instance394"]["PaddingBottom"] = UDim.new(0, 2);
+    objects["Instance394"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance394"]["Parent"] = objects["Instance390"];
+    objects["Instance394"]["TextStrokeTransparency"] = 0;
+    objects["Instance394"]["AnchorPoint"] = Vector2.new(0.5, 0.5);
+    objects["Instance394"]["ZIndex"] = 2047483648;
+    objects["Instance394"]["BorderSizePixel"] = 0;
+    objects["Instance394"]["Size"] = UDim2.new(0.8999999761581421, 0, 0.8999999761581421, 0);
+    objects["Instance394"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance394"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance394"]["Text"] = "N";
+    objects["Instance394"]["TextWrap"] = true;
+    objects["Instance394"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal, true);
+    objects["Instance394"]["BackgroundTransparency"] = 1;
+    objects["Instance394"]["Position"] = UDim2.new(0.5, 0, 0.5, 0);
+    objects["Instance394"]["TextWrapped"] = true;
+    objects["Instance394"]["TextSize"] = 14;
+    objects["Instance394"]["TextScaled"] = true;
+    objects["Instance394"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance395"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance395"]["Name"] = "Background";
-    objects["Instance395"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance395"]["Parent"] = objects["Instance393"];
-    objects["Instance395"]["ZIndex"] = 2147483642;
-    objects["Instance395"]["BorderSizePixel"] = 0;
-    objects["Instance395"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance395"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance395"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance395"]["Parent"] = objects["Instance389"];
+    objects["Instance395"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance395"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance395"]["BottomLeftRadius"] = UDim.new(0, 4);
 
-    objects["Instance396"]["Size"] = UDim2.new(1, -8, 1, -8);
-    objects["Instance396"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance396"]["Name"] = "Holder";
-    objects["Instance396"]["Position"] = UDim2.new(0, 0, 0, 3);
-    objects["Instance396"]["Parent"] = objects["Instance395"];
-    objects["Instance396"]["ZIndex"] = 2147483644;
-    objects["Instance396"]["BorderSizePixel"] = 0;
-    objects["Instance396"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance396"]["Thickness"] = 2;
+    objects["Instance396"]["Parent"] = objects["Instance389"];
+    objects["Instance396"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
 
-    objects["Instance397"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance397"]["Parent"] = objects["Instance396"];
+    objects["Instance397"]["Visible"] = false;
+    objects["Instance397"]["Parent"] = objects["Instance0"];
+    objects["Instance397"]["AnchorPoint"] = Vector2.new(0, 1);
+    objects["Instance397"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance397"]["Name"] = "Tooltip";
+    objects["Instance397"]["Position"] = UDim2.new(0, 710, 0, 576);
+    objects["Instance397"]["Size"] = UDim2.new(0, 180, 0, 30);
     objects["Instance397"]["ZIndex"] = 2147483646;
     objects["Instance397"]["BorderSizePixel"] = 0;
-    objects["Instance397"]["Size"] = UDim2.new(1, 0, 0, 16);
-    objects["Instance397"]["RichText"] = true;
-    objects["Instance397"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance397"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance397"]["Text"] = "A notification!";
-    objects["Instance397"]["TextWrap"] = true;
-    objects["Instance397"]["Name"] = "Title";
-    objects["Instance397"]["BackgroundTransparency"] = 1;
-    objects["Instance397"]["TextWrapped"] = true;
-    objects["Instance397"]["TextSize"] = 14;
-    objects["Instance397"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance397"]["TextScaled"] = true;
-    objects["Instance397"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance397"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
+    objects["Instance398"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance398"]["LineJoinMode"] = Enum.LineJoinMode.Miter;
+    objects["Instance398"]["Name"] = "OutsideStroke";
     objects["Instance398"]["Parent"] = objects["Instance397"];
-    objects["Instance398"]["PaddingTop"] = UDim.new(0, 2);
-    objects["Instance398"]["PaddingBottom"] = UDim.new(0, 1);
 
-    objects["Instance399"]["Parent"] = objects["Instance396"];
-    objects["Instance399"]["AnchorPoint"] = Vector2.new(0.5, 0);
+    objects["Instance399"]["FontSize"] = Enum.FontSize.Size18;
+    objects["Instance399"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+    objects["Instance399"]["TextColor3"] = Color3.new(1, 1, 1);
     objects["Instance399"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance399"]["BackgroundTransparency"] = 0.949999988079071;
-    objects["Instance399"]["Position"] = UDim2.new(0.5, 0, 0, 17);
-    objects["Instance399"]["Size"] = UDim2.new(0.949999988079071, 0, 0, 1);
-    objects["Instance399"]["ZIndex"] = 2147483646;
+    objects["Instance399"]["Text"] = "Just a regular checkbox!";
+    objects["Instance399"]["TextSize"] = 16;
+    objects["Instance399"]["Parent"] = objects["Instance397"];
+    objects["Instance399"]["FontFace"] = Font.new("rbxasset://fonts/families/Ubuntu.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance399"]["RichText"] = true;
+    objects["Instance399"]["BackgroundTransparency"] = 1;
+    objects["Instance399"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+    objects["Instance399"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance399"]["ZIndex"] = 2147483647;
     objects["Instance399"]["BorderSizePixel"] = 0;
     objects["Instance399"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance400"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance400"]["Parent"] = objects["Instance396"];
-    objects["Instance400"]["ZIndex"] = 2147483646;
-    objects["Instance400"]["BorderSizePixel"] = 0;
-    objects["Instance400"]["Size"] = UDim2.new(1, 0, 1, -18);
-    objects["Instance400"]["RichText"] = true;
-    objects["Instance400"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance400"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance400"]["Text"] = "Notification text should be here.";
-    objects["Instance400"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-    objects["Instance400"]["TextWrap"] = true;
-    objects["Instance400"]["Name"] = "Text";
-    objects["Instance400"]["TextWrapped"] = true;
-    objects["Instance400"]["BackgroundTransparency"] = 1;
-    objects["Instance400"]["Position"] = UDim2.new(0, 0, 0, 18);
-    objects["Instance400"]["TextSize"] = 14;
-    objects["Instance400"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-    objects["Instance400"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance400"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance400"]["Parent"] = objects["Instance397"];
+    objects["Instance400"]["PaddingTop"] = UDim.new(0, 6);
+    objects["Instance400"]["PaddingLeft"] = UDim.new(0, 7);
 
-    objects["Instance401"]["PaddingTop"] = UDim.new(0, 1);
-    objects["Instance401"]["PaddingBottom"] = UDim.new(0, 1);
-    objects["Instance401"]["PaddingRight"] = UDim.new(0, 3);
-    objects["Instance401"]["PaddingLeft"] = UDim.new(0, 3);
-    objects["Instance401"]["Parent"] = objects["Instance400"];
+    objects["Instance401"]["FontFace"] = Font.new("rbxasset://fonts/families/Ubuntu.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance401"]["Parent"] = objects["Instance397"];
+    objects["Instance401"]["ZIndex"] = 2147483647;
+    objects["Instance401"]["BorderSizePixel"] = 0;
+    objects["Instance401"]["Size"] = UDim2.new(1, 0, 0, 10000);
+    objects["Instance401"]["RichText"] = true;
+    objects["Instance401"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance401"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance401"]["Text"] = "Just a regular checkbox!";
+    objects["Instance401"]["FontSize"] = Enum.FontSize.Size18;
+    objects["Instance401"]["Name"] = "TextLabelInvisible";
+    objects["Instance401"]["BackgroundTransparency"] = 1;
+    objects["Instance401"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+    objects["Instance401"]["TextSize"] = 16;
+    objects["Instance401"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+    objects["Instance401"]["TextTransparency"] = 1;
+    objects["Instance401"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance402"]["Parent"] = objects["Instance396"];
-    objects["Instance402"]["AnchorPoint"] = Vector2.new(1, 0);
-    objects["Instance402"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance402"]["Name"] = "Buttons";
-    objects["Instance402"]["Position"] = UDim2.new(1, -1, 0, 0);
-    objects["Instance402"]["Size"] = UDim2.new(1, 0, 0, 17);
-    objects["Instance402"]["ZIndex"] = 2147483646;
-    objects["Instance402"]["BorderSizePixel"] = 0;
-    objects["Instance402"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance402"]["Name"] = "Notifications";
+    objects["Instance402"]["Parent"] = objects["Instance0"];
 
+    objects["Instance403"]["ClipsDescendants"] = true;
     objects["Instance403"]["Parent"] = objects["Instance402"];
-    objects["Instance403"]["AspectRatio"] = 2;
+    objects["Instance403"]["BackgroundTransparency"] = 1;
+    objects["Instance403"]["Name"] = "NotificationsLeft";
+    objects["Instance403"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance403"]["Size"] = UDim2.new(0, 250, 1, 0);
+    objects["Instance403"]["ZIndex"] = 214748364;
+    objects["Instance403"]["BorderSizePixel"] = 0;
+    objects["Instance403"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance404"]["Active"] = false;
-    objects["Instance404"]["Parent"] = objects["Instance402"];
-    objects["Instance404"]["BackgroundTransparency"] = 1;
-    objects["Instance404"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance404"]["Image"] = "rbxassetid://130396712201457";
-    objects["Instance404"]["Name"] = "Yes";
-    objects["Instance404"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-    objects["Instance404"]["ImageContent"] = Content.fromUri("rbxassetid://130396712201457");
-    objects["Instance404"]["ZIndex"] = 2147483646;
-    objects["Instance404"]["BorderSizePixel"] = 0;
-    objects["Instance404"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance404"]["VerticalAlignment"] = Enum.VerticalAlignment.Bottom;
+    objects["Instance404"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+    objects["Instance404"]["Parent"] = objects["Instance403"];
 
-    objects["Instance405"]["Active"] = false;
-    objects["Instance405"]["Parent"] = objects["Instance402"];
     objects["Instance405"]["BackgroundTransparency"] = 1;
-    objects["Instance405"]["Size"] = UDim2.new(0.5, 0, 1, 0);
     objects["Instance405"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance405"]["Image"] = "rbxassetid://10152135063";
-    objects["Instance405"]["Name"] = "No";
-    objects["Instance405"]["Position"] = UDim2.new(0.5, 0, 0, 0);
-    objects["Instance405"]["ImageContent"] = Content.fromUri("rbxassetid://10152135063");
-    objects["Instance405"]["ZIndex"] = 2147483646;
+    objects["Instance405"]["Name"] = "Holder";
+    objects["Instance405"]["Size"] = UDim2.new(1, 0, 0, 47);
+    objects["Instance405"]["Parent"] = objects["Instance403"];
+    objects["Instance405"]["ZIndex"] = 2147483641;
     objects["Instance405"]["BorderSizePixel"] = 0;
     objects["Instance405"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance406"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance406"]["Name"] = "Halfer";
-    objects["Instance406"]["Size"] = UDim2.new(0.5, 0, 1, 0);
-    objects["Instance406"]["Parent"] = objects["Instance396"];
-    objects["Instance406"]["ZIndex"] = 2147483645;
-    objects["Instance406"]["BorderSizePixel"] = 0;
-    objects["Instance406"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance406"]["Parent"] = objects["Instance405"];
+    objects["Instance406"]["PaddingTop"] = UDim.new(0, 1);
+    objects["Instance406"]["PaddingRight"] = UDim.new(0, 1);
+    objects["Instance406"]["PaddingBottom"] = UDim.new(0, 2);
 
-    objects["Instance407"]["TopLeftRadius"] = UDim.new(0, 3);
-    objects["Instance407"]["CornerRadius"] = UDim.new(0, 3);
-    objects["Instance407"]["Parent"] = objects["Instance396"];
-    objects["Instance407"]["BottomRightRadius"] = UDim.new(0, 3);
-    objects["Instance407"]["TopRightRadius"] = UDim.new(0, 3);
-    objects["Instance407"]["BottomLeftRadius"] = UDim.new(0, 3);
+    objects["Instance407"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance407"]["Name"] = "Background";
+    objects["Instance407"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance407"]["Parent"] = objects["Instance405"];
+    objects["Instance407"]["ZIndex"] = 2147483642;
+    objects["Instance407"]["BorderSizePixel"] = 0;
+    objects["Instance407"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
-    objects["Instance408"]["BackgroundTransparency"] = 1;
+    objects["Instance408"]["Size"] = UDim2.new(1, -8, 1, -8);
     objects["Instance408"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance408"]["Name"] = "Progress";
-    objects["Instance408"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance408"]["Parent"] = objects["Instance395"];
-    objects["Instance408"]["ZIndex"] = 2147483643;
+    objects["Instance408"]["Name"] = "Holder";
+    objects["Instance408"]["Position"] = UDim2.new(0, 0, 0, 3);
+    objects["Instance408"]["Parent"] = objects["Instance407"];
+    objects["Instance408"]["ZIndex"] = 2147483644;
     objects["Instance408"]["BorderSizePixel"] = 0;
-    objects["Instance408"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance408"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
-    objects["Instance409"]["Name"] = "Fill";
-    objects["Instance409"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance409"]["FontSize"] = Enum.FontSize.Size14;
     objects["Instance409"]["Parent"] = objects["Instance408"];
-    objects["Instance409"]["Size"] = UDim2.new(0.75, 0, 1, 0);
+    objects["Instance409"]["ZIndex"] = 2147483646;
     objects["Instance409"]["BorderSizePixel"] = 0;
-    objects["Instance409"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
+    objects["Instance409"]["Size"] = UDim2.new(1, 0, 0, 16);
+    objects["Instance409"]["RichText"] = true;
+    objects["Instance409"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance409"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance409"]["Text"] = "A notification!";
+    objects["Instance409"]["TextWrap"] = true;
+    objects["Instance409"]["Name"] = "Title";
+    objects["Instance409"]["BackgroundTransparency"] = 1;
+    objects["Instance409"]["TextWrapped"] = true;
+    objects["Instance409"]["TextSize"] = 14;
+    objects["Instance409"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance409"]["TextScaled"] = true;
+    objects["Instance409"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance410"]["GroupColor3"] = Color3.new(1, 0, 0.498039);
-    objects["Instance410"]["BackgroundTransparency"] = 1;
-    objects["Instance410"]["GroupTransparency"] = 0.5;
-    objects["Instance410"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance410"]["Parent"] = objects["Instance408"];
-    objects["Instance410"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance410"]["BorderSizePixel"] = 0;
-    objects["Instance410"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance410"]["Parent"] = objects["Instance409"];
+    objects["Instance410"]["PaddingTop"] = UDim.new(0, 2);
+    objects["Instance410"]["PaddingBottom"] = UDim.new(0, 1);
 
-    objects["Instance411"]["Name"] = "Half1";
+    objects["Instance411"]["Parent"] = objects["Instance408"];
+    objects["Instance411"]["AnchorPoint"] = Vector2.new(0.5, 0);
     objects["Instance411"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance411"]["Parent"] = objects["Instance410"];
-    objects["Instance411"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+    objects["Instance411"]["BackgroundTransparency"] = 0.949999988079071;
+    objects["Instance411"]["Position"] = UDim2.new(0.5, 0, 0, 17);
+    objects["Instance411"]["Size"] = UDim2.new(0.949999988079071, 0, 0, 1);
+    objects["Instance411"]["ZIndex"] = 2147483646;
     objects["Instance411"]["BorderSizePixel"] = 0;
     objects["Instance411"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance412"]["Name"] = "Half2";
-    objects["Instance412"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance412"]["Parent"] = objects["Instance410"];
-    objects["Instance412"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance412"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance412"]["Parent"] = objects["Instance408"];
+    objects["Instance412"]["ZIndex"] = 2147483646;
     objects["Instance412"]["BorderSizePixel"] = 0;
+    objects["Instance412"]["Size"] = UDim2.new(1, 0, 1, -18);
+    objects["Instance412"]["RichText"] = true;
+    objects["Instance412"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance412"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance412"]["Text"] = "Notification text should be here.";
+    objects["Instance412"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+    objects["Instance412"]["TextWrap"] = true;
+    objects["Instance412"]["Name"] = "Text";
+    objects["Instance412"]["TextWrapped"] = true;
+    objects["Instance412"]["BackgroundTransparency"] = 1;
+    objects["Instance412"]["Position"] = UDim2.new(0, 0, 0, 18);
+    objects["Instance412"]["TextSize"] = 14;
+    objects["Instance412"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+    objects["Instance412"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
     objects["Instance412"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance413"]["TopLeftRadius"] = UDim.new(0, 3);
-    objects["Instance413"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance413"]["PaddingTop"] = UDim.new(0, 1);
+    objects["Instance413"]["PaddingBottom"] = UDim.new(0, 1);
+    objects["Instance413"]["PaddingRight"] = UDim.new(0, 3);
+    objects["Instance413"]["PaddingLeft"] = UDim.new(0, 3);
     objects["Instance413"]["Parent"] = objects["Instance412"];
-    objects["Instance413"]["BottomRightRadius"] = UDim.new(0, 3);
-    objects["Instance413"]["TopRightRadius"] = UDim.new(0, 3);
-    objects["Instance413"]["BottomLeftRadius"] = UDim.new(0, 3);
 
-    objects["Instance414"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance414"]["Name"] = "OutsideStroke";
-    objects["Instance414"]["Parent"] = objects["Instance395"];
+    objects["Instance414"]["Parent"] = objects["Instance408"];
+    objects["Instance414"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance414"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance414"]["Name"] = "Buttons";
+    objects["Instance414"]["Position"] = UDim2.new(1, -1, 0, 0);
+    objects["Instance414"]["Size"] = UDim2.new(1, 0, 0, 17);
+    objects["Instance414"]["ZIndex"] = 2147483646;
+    objects["Instance414"]["BorderSizePixel"] = 0;
+    objects["Instance414"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
-    objects["Instance415"]["TopLeftRadius"] = UDim.new(0, 3);
-    objects["Instance415"]["CornerRadius"] = UDim.new(0, 3);
-    objects["Instance415"]["Parent"] = objects["Instance395"];
-    objects["Instance415"]["BottomRightRadius"] = UDim.new(0, 3);
-    objects["Instance415"]["TopRightRadius"] = UDim.new(0, 3);
-    objects["Instance415"]["BottomLeftRadius"] = UDim.new(0, 3);
+    objects["Instance415"]["Parent"] = objects["Instance414"];
+    objects["Instance415"]["AspectRatio"] = 2;
 
-    objects["Instance416"]["ClipsDescendants"] = true;
-    objects["Instance416"]["Parent"] = objects["Instance390"];
-    objects["Instance416"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance416"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance416"]["Active"] = false;
+    objects["Instance416"]["Parent"] = objects["Instance414"];
     objects["Instance416"]["BackgroundTransparency"] = 1;
-    objects["Instance416"]["Name"] = "NotificationsRight";
-    objects["Instance416"]["Position"] = UDim2.new(1, 0, 0, 50);
-    objects["Instance416"]["Size"] = UDim2.new(0, 250, 1, -50);
-    objects["Instance416"]["ZIndex"] = 214748364;
+    objects["Instance416"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance416"]["Image"] = "rbxassetid://130396712201457";
+    objects["Instance416"]["Name"] = "Yes";
+    objects["Instance416"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+    objects["Instance416"]["ImageContent"] = Content.fromUri("rbxassetid://130396712201457");
+    objects["Instance416"]["ZIndex"] = 2147483646;
     objects["Instance416"]["BorderSizePixel"] = 0;
     objects["Instance416"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance417"]["Parent"] = objects["Instance416"];
-    objects["Instance417"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
-    objects["Instance417"]["HorizontalAlignment"] = Enum.HorizontalAlignment.Right;
+    objects["Instance417"]["Active"] = false;
+    objects["Instance417"]["Parent"] = objects["Instance414"];
+    objects["Instance417"]["BackgroundTransparency"] = 1;
+    objects["Instance417"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+    objects["Instance417"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance417"]["Image"] = "rbxassetid://10152135063";
+    objects["Instance417"]["Name"] = "No";
+    objects["Instance417"]["Position"] = UDim2.new(0.5, 0, 0, 0);
+    objects["Instance417"]["ImageContent"] = Content.fromUri("rbxassetid://10152135063");
+    objects["Instance417"]["ZIndex"] = 2147483646;
+    objects["Instance417"]["BorderSizePixel"] = 0;
+    objects["Instance417"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance418"]["BackgroundColor3"] = Color3.new(1, 1, 1);
-    objects["Instance418"]["Active"] = false;
-    objects["Instance418"]["Selectable"] = false;
-    objects["Instance418"]["Text"] = "";
-    objects["Instance418"]["BackgroundTransparency"] = 1;
-    objects["Instance418"]["AutoButtonColor"] = false;
-    objects["Instance418"]["AnchorPoint"] = Vector2.new(0, 0.5);
-    objects["Instance418"]["Parent"] = objects["Instance0"];
-    objects["Instance418"]["Name"] = "FloatingLabel";
-    objects["Instance418"]["Position"] = UDim2.new(0.05000000074505806, 0, 0.5, 0);
     objects["Instance418"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance418"]["ZIndex"] = 147483646;
+    objects["Instance418"]["Name"] = "Halfer";
+    objects["Instance418"]["Size"] = UDim2.new(0.5, 0, 1, 0);
+    objects["Instance418"]["Parent"] = objects["Instance408"];
+    objects["Instance418"]["ZIndex"] = 2147483645;
     objects["Instance418"]["BorderSizePixel"] = 0;
-    objects["Instance418"]["Size"] = UDim2.new(0, 113, 0, 37);
+    objects["Instance418"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
 
-    objects["Instance419"]["Name"] = "Contents";
-    objects["Instance419"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance419"]["Parent"] = objects["Instance418"];
-    objects["Instance419"]["Size"] = UDim2.new(1, 0, 1, 0);
-    objects["Instance419"]["BorderSizePixel"] = 0;
-    objects["Instance419"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+    objects["Instance419"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance419"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance419"]["Parent"] = objects["Instance408"];
+    objects["Instance419"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance419"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance419"]["BottomLeftRadius"] = UDim.new(0, 3);
 
+    objects["Instance420"]["BackgroundTransparency"] = 1;
     objects["Instance420"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance420"]["Name"] = "TopNeon";
-    objects["Instance420"]["Size"] = UDim2.new(1, 0, 0, 1);
-    objects["Instance420"]["Parent"] = objects["Instance419"];
-    objects["Instance420"]["ZIndex"] = 147483647;
+    objects["Instance420"]["Name"] = "Progress";
+    objects["Instance420"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance420"]["Parent"] = objects["Instance407"];
+    objects["Instance420"]["ZIndex"] = 2147483643;
     objects["Instance420"]["BorderSizePixel"] = 0;
-    objects["Instance420"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
+    objects["Instance420"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance421"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
-    objects["Instance421"]["Name"] = "OutsideStroke";
-    objects["Instance421"]["Parent"] = objects["Instance419"];
+    objects["Instance421"]["Name"] = "Fill";
+    objects["Instance421"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance421"]["Parent"] = objects["Instance420"];
+    objects["Instance421"]["Size"] = UDim2.new(0.75, 0, 1, 0);
+    objects["Instance421"]["BorderSizePixel"] = 0;
+    objects["Instance421"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
 
-    objects["Instance422"]["Parent"] = objects["Instance419"];
-    objects["Instance422"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance422"]["AnchorPoint"] = Vector2.new(0.5, 0);
+    objects["Instance422"]["GroupColor3"] = Color3.new(1, 0, 0.498039);
     objects["Instance422"]["BackgroundTransparency"] = 1;
-    objects["Instance422"]["Name"] = "Contents";
-    objects["Instance422"]["Position"] = UDim2.new(0.5, 0, 0, 3);
-    objects["Instance422"]["Size"] = UDim2.new(1, -8, 1, -3);
-    objects["Instance422"]["ZIndex"] = 147483647;
+    objects["Instance422"]["GroupTransparency"] = 0.5;
+    objects["Instance422"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance422"]["Parent"] = objects["Instance420"];
+    objects["Instance422"]["Size"] = UDim2.new(1, 0, 1, 0);
     objects["Instance422"]["BorderSizePixel"] = 0;
     objects["Instance422"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance423"]["FontSize"] = Enum.FontSize.Size18;
-    objects["Instance423"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance423"]["Name"] = "Half1";
     objects["Instance423"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance423"]["Text"] = "Keybinds";
-    objects["Instance423"]["TextSize"] = 16;
-    objects["Instance423"]["Name"] = "Title";
     objects["Instance423"]["Parent"] = objects["Instance422"];
-    objects["Instance423"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal, true);
-    objects["Instance423"]["BackgroundTransparency"] = 1;
-    objects["Instance423"]["RichText"] = true;
-    objects["Instance423"]["Size"] = UDim2.new(1, 0, 0, 16);
-    objects["Instance423"]["ZIndex"] = 147483648;
+    objects["Instance423"]["Size"] = UDim2.new(0.5, 0, 1, 0);
     objects["Instance423"]["BorderSizePixel"] = 0;
     objects["Instance423"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance424"]["Visible"] = false;
-    objects["Instance424"]["Parent"] = objects["Instance423"];
-    objects["Instance424"]["Image"] = "rbxasset://textures/ui/GuiImagePlaceholder.png";
-    objects["Instance424"]["BackgroundTransparency"] = 1;
+    objects["Instance424"]["Name"] = "Half2";
     objects["Instance424"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance424"]["ImageContent"] = Content.fromUri("rbxasset://textures/ui/GuiImagePlaceholder.png");
+    objects["Instance424"]["Parent"] = objects["Instance422"];
     objects["Instance424"]["Size"] = UDim2.new(1, 0, 1, 0);
     objects["Instance424"]["BorderSizePixel"] = 0;
     objects["Instance424"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
+    objects["Instance425"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance425"]["CornerRadius"] = UDim.new(0, 3);
     objects["Instance425"]["Parent"] = objects["Instance424"];
+    objects["Instance425"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance425"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance425"]["BottomLeftRadius"] = UDim.new(0, 3);
 
-    objects["Instance426"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
-    objects["Instance426"]["Parent"] = objects["Instance422"];
-    objects["Instance426"]["ZIndex"] = 147483648;
-    objects["Instance426"]["BorderSizePixel"] = 0;
-    objects["Instance426"]["Size"] = UDim2.new(1, 0, 1, -16);
-    objects["Instance426"]["RichText"] = true;
-    objects["Instance426"]["TextColor3"] = Color3.new(1, 1, 1);
-    objects["Instance426"]["BorderColor3"] = Color3.new(0, 0, 0);
-    objects["Instance426"]["Text"] = "Keybinds";
-    objects["Instance426"]["TextXAlignment"] = Enum.TextXAlignment.Left;
-    objects["Instance426"]["Name"] = "Text";
-    objects["Instance426"]["BackgroundTransparency"] = 1;
-    objects["Instance426"]["Position"] = UDim2.new(0, 0, 0, 16);
-    objects["Instance426"]["FontSize"] = Enum.FontSize.Size14;
-    objects["Instance426"]["TextYAlignment"] = Enum.TextYAlignment.Top;
-    objects["Instance426"]["TextSize"] = 14;
-    objects["Instance426"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance426"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance426"]["Name"] = "OutsideStroke";
+    objects["Instance426"]["Parent"] = objects["Instance407"];
 
-    objects["Instance427"]["TopLeftRadius"] = UDim.new(0, 4);
-    objects["Instance427"]["CornerRadius"] = UDim.new(0, 4);
-    objects["Instance427"]["Parent"] = objects["Instance419"];
-    objects["Instance427"]["BottomRightRadius"] = UDim.new(0, 4);
-    objects["Instance427"]["TopRightRadius"] = UDim.new(0, 4);
-    objects["Instance427"]["BottomLeftRadius"] = UDim.new(0, 4);
+    objects["Instance427"]["TopLeftRadius"] = UDim.new(0, 3);
+    objects["Instance427"]["CornerRadius"] = UDim.new(0, 3);
+    objects["Instance427"]["Parent"] = objects["Instance407"];
+    objects["Instance427"]["BottomRightRadius"] = UDim.new(0, 3);
+    objects["Instance427"]["TopRightRadius"] = UDim.new(0, 3);
+    objects["Instance427"]["BottomLeftRadius"] = UDim.new(0, 3);
 
-    objects["Instance428"]["Name"] = "MobileButtons";
-    objects["Instance428"]["Parent"] = objects["Instance0"];
+    objects["Instance428"]["ClipsDescendants"] = true;
+    objects["Instance428"]["Parent"] = objects["Instance402"];
+    objects["Instance428"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance428"]["AnchorPoint"] = Vector2.new(1, 0);
+    objects["Instance428"]["BackgroundTransparency"] = 1;
+    objects["Instance428"]["Name"] = "NotificationsRight";
+    objects["Instance428"]["Position"] = UDim2.new(1, 0, 0, 50);
+    objects["Instance428"]["Size"] = UDim2.new(0, 250, 1, -50);
+    objects["Instance428"]["ZIndex"] = 214748364;
+    objects["Instance428"]["BorderSizePixel"] = 0;
+    objects["Instance428"]["BackgroundColor3"] = Color3.new(1, 1, 1);
 
-    objects["Instance429"]["Name"] = "FloatingLabels";
-    objects["Instance429"]["Parent"] = objects["Instance0"];
+    objects["Instance429"]["Parent"] = objects["Instance428"];
+    objects["Instance429"]["SortOrder"] = Enum.SortOrder.LayoutOrder;
+    objects["Instance429"]["HorizontalAlignment"] = Enum.HorizontalAlignment.Right;
+
+    objects["Instance430"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+    objects["Instance430"]["Active"] = false;
+    objects["Instance430"]["Selectable"] = false;
+    objects["Instance430"]["Text"] = "";
+    objects["Instance430"]["BackgroundTransparency"] = 1;
+    objects["Instance430"]["AutoButtonColor"] = false;
+    objects["Instance430"]["AnchorPoint"] = Vector2.new(0, 0.5);
+    objects["Instance430"]["Parent"] = objects["Instance0"];
+    objects["Instance430"]["Name"] = "FloatingLabel";
+    objects["Instance430"]["Position"] = UDim2.new(0.05000000074505806, 0, 0.5, 0);
+    objects["Instance430"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance430"]["ZIndex"] = 147483646;
+    objects["Instance430"]["BorderSizePixel"] = 0;
+    objects["Instance430"]["Size"] = UDim2.new(0, 113, 0, 37);
+
+    objects["Instance431"]["Name"] = "Contents";
+    objects["Instance431"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance431"]["Parent"] = objects["Instance430"];
+    objects["Instance431"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance431"]["BorderSizePixel"] = 0;
+    objects["Instance431"]["BackgroundColor3"] = Color3.new(0.0784314, 0.0784314, 0.0784314);
+
+    objects["Instance432"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance432"]["Name"] = "TopNeon";
+    objects["Instance432"]["Size"] = UDim2.new(1, 0, 0, 1);
+    objects["Instance432"]["Parent"] = objects["Instance431"];
+    objects["Instance432"]["ZIndex"] = 147483647;
+    objects["Instance432"]["BorderSizePixel"] = 0;
+    objects["Instance432"]["BackgroundColor3"] = Color3.new(1, 0, 0.498039);
+
+    objects["Instance433"]["ApplyStrokeMode"] = Enum.ApplyStrokeMode.Border;
+    objects["Instance433"]["Name"] = "OutsideStroke";
+    objects["Instance433"]["Parent"] = objects["Instance431"];
+
+    objects["Instance434"]["Parent"] = objects["Instance431"];
+    objects["Instance434"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance434"]["AnchorPoint"] = Vector2.new(0.5, 0);
+    objects["Instance434"]["BackgroundTransparency"] = 1;
+    objects["Instance434"]["Name"] = "Contents";
+    objects["Instance434"]["Position"] = UDim2.new(0.5, 0, 0, 3);
+    objects["Instance434"]["Size"] = UDim2.new(1, -8, 1, -3);
+    objects["Instance434"]["ZIndex"] = 147483647;
+    objects["Instance434"]["BorderSizePixel"] = 0;
+    objects["Instance434"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance435"]["FontSize"] = Enum.FontSize.Size18;
+    objects["Instance435"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance435"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance435"]["Text"] = "Keybinds";
+    objects["Instance435"]["TextSize"] = 16;
+    objects["Instance435"]["Name"] = "Title";
+    objects["Instance435"]["Parent"] = objects["Instance434"];
+    objects["Instance435"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Bold, Enum.FontStyle.Normal, true);
+    objects["Instance435"]["BackgroundTransparency"] = 1;
+    objects["Instance435"]["RichText"] = true;
+    objects["Instance435"]["Size"] = UDim2.new(1, 0, 0, 16);
+    objects["Instance435"]["ZIndex"] = 147483648;
+    objects["Instance435"]["BorderSizePixel"] = 0;
+    objects["Instance435"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance436"]["Visible"] = false;
+    objects["Instance436"]["Parent"] = objects["Instance435"];
+    objects["Instance436"]["Image"] = "rbxasset://textures/ui/GuiImagePlaceholder.png";
+    objects["Instance436"]["BackgroundTransparency"] = 1;
+    objects["Instance436"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance436"]["ImageContent"] = Content.fromUri("rbxasset://textures/ui/GuiImagePlaceholder.png");
+    objects["Instance436"]["Size"] = UDim2.new(1, 0, 1, 0);
+    objects["Instance436"]["BorderSizePixel"] = 0;
+    objects["Instance436"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance437"]["Parent"] = objects["Instance436"];
+
+    objects["Instance438"]["FontFace"] = Font.new("rbxasset://fonts/families/Arial.json", Enum.FontWeight.Regular, Enum.FontStyle.Normal, false);
+    objects["Instance438"]["Parent"] = objects["Instance434"];
+    objects["Instance438"]["ZIndex"] = 147483648;
+    objects["Instance438"]["BorderSizePixel"] = 0;
+    objects["Instance438"]["Size"] = UDim2.new(1, 0, 1, -16);
+    objects["Instance438"]["RichText"] = true;
+    objects["Instance438"]["TextColor3"] = Color3.new(1, 1, 1);
+    objects["Instance438"]["BorderColor3"] = Color3.new(0, 0, 0);
+    objects["Instance438"]["Text"] = "Keybinds";
+    objects["Instance438"]["TextXAlignment"] = Enum.TextXAlignment.Left;
+    objects["Instance438"]["Name"] = "Text";
+    objects["Instance438"]["BackgroundTransparency"] = 1;
+    objects["Instance438"]["Position"] = UDim2.new(0, 0, 0, 16);
+    objects["Instance438"]["FontSize"] = Enum.FontSize.Size14;
+    objects["Instance438"]["TextYAlignment"] = Enum.TextYAlignment.Top;
+    objects["Instance438"]["TextSize"] = 14;
+    objects["Instance438"]["BackgroundColor3"] = Color3.new(1, 1, 1);
+
+    objects["Instance439"]["TopLeftRadius"] = UDim.new(0, 4);
+    objects["Instance439"]["CornerRadius"] = UDim.new(0, 4);
+    objects["Instance439"]["Parent"] = objects["Instance431"];
+    objects["Instance439"]["BottomRightRadius"] = UDim.new(0, 4);
+    objects["Instance439"]["TopRightRadius"] = UDim.new(0, 4);
+    objects["Instance439"]["BottomLeftRadius"] = UDim.new(0, 4);
+
+    objects["Instance440"]["Name"] = "MobileButtons";
+    objects["Instance440"]["Parent"] = objects["Instance0"];
+
+    objects["Instance441"]["Name"] = "FloatingLabels";
+    objects["Instance441"]["Parent"] = objects["Instance0"];
 end;
 local ___args = table.pack(...); local ___up = unpack;
 
@@ -4587,15 +4718,18 @@ local lib = {
         if #str <= 1 then return str end
 
         local chars = self:GetCharacters(str)
-        local result: string = chars[1]:upper()
+        local resultParts = { chars[1]:upper() }
         for i = 2, #chars do
             local v = chars[i]
             local prev = chars[max(i - 1, 1)]
+            local needsSpace = isUpper(v) and not isUpper(prev)
+                or isUpper(v) and isUpper(prev) and isUpper(chars[max(i - 2, 1)]) and isLower(chars[min(i + 1, #chars)])
 
-            result ..= ((isUpper(v) and not isUpper(prev) or isUpper(v) and isUpper(prev) and isUpper(chars[max(i - 2, 1)]) and isLower(chars[min(i + 1, #str)])) and " " or "") .. v
+            resultParts[#resultParts + 1] = (needsSpace and " " or "") .. v
         end
 
-        local final = ""
+        local result = concat(resultParts)
+        local finalParts = { }
         chars = self:GetCharacters(result)
 
         for i = 1, #chars do
@@ -4603,22 +4737,14 @@ local lib = {
             local prev = chars[i - 1] or ""
 
             if special(char) and not isNumber(char) or prev ~= "" and special(prev) and not isNumber(prev) or isNumber(char) and isLower(prev) or isUpper(char) and isUpper(prev) and isLower(chars[i + 1] or "") then
-                final ..= " "
+                finalParts[#finalParts + 1] = " "
             end
 
-            final ..= char
+            finalParts[#finalParts + 1] = char
         end
 
-        while true do
-            local new, changes = final:gsub("  ", " ")
-            if changes > 0 then
-                final = new
-            else
-                break
-            end
-        end
-
-        return final
+        local final = concat(finalParts)
+        return (final:gsub("  +", " "))
     end,
     GetCharacters = memoize(function(self, str)
         local res = { }
@@ -4645,15 +4771,18 @@ local lib = {
     RichGradient = function(self, text, c1, c2, offset)
         offset = offset or 0
 
-        local result = ""
         local chars = self:GetCharacters(text)
-        local ch = #chars - 1
+        local count = #chars
+        if count == 0 then return "" end
+        if count == 1 then return self:RichPaint(chars[1], c1) end
 
+        local result = { }
+        local steps = count - 1
         for i, v in chars do
-            result ..= self:RichPaint(v, c1:Lerp(c2, abs((((i - 1) / ch) + offset) % 2 - 1)))
+            result[i] = self:RichPaint(v, c1:Lerp(c2, abs((((i - 1) / steps) + offset) % 2 - 1)))
         end
 
-        return result
+        return concat(result)
     end,
     RGBGradient = function(self, str, offset, speed, saturation, value, mirror)
         return self:RichGradient(str, c3h((abs(offset / (3 - (speed or 2))) + (mirror and 0.2 or 0 )) % 1, saturation or 1, value or 1), c3h((abs(offset / (3 - (speed or 2))) + (mirror and 0 or 0.2 )) % 1, saturation or 1, value or 1))
@@ -5046,6 +5175,7 @@ local uiBackBlur = require(script.Libraries.UIBackgroundBlur)
 local uiBlur = require(script.Libraries.UIBlur)
 
 local translate
+local langs
 local function windowSetup(object) -- in theory, that function is just a plugin for that UI lib
     local window = object.Proxy
     if window.Flag == guid then return end
@@ -5133,15 +5263,40 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
 
     settingsMainTab:AddSeparator()
 
-    local textList = {
-        "Executor: <b>" .. window.Executor .. "</b>",
-        "Executor version: <b>" .. window.ExecutorVersion .. "</b>",
-        "Device: <b>" .. window.Device .. "</b>",
-        "Emulator: <b>" .. (window.Emulator and "Yes" or "No") .. "</b>",
-        "Library version: <b>" .. window.Version .. "</b>"
-    }
+    local textList = { }
+    local executionTimes : number = nil
+    local einfo
+    local function settingText(source, category)
+        category = category or "Text"
+        local locale = translators[window.Options.Language] or translators.EN
+        local settings = locale and locale.Settings
+        local categoryData = settings and settings[category]
+        local translated = categoryData and categoryData[source]
+        if translated == nil then
+            local englishSettings = translators.EN and translators.EN.Settings
+            local englishCategory = englishSettings and englishSettings[category]
+            translated = englishCategory and englishCategory[source]
+        end
+        return translated or source
+    end
 
-    local einfo = settingsMainTab:AddLabel("EINFO", { Text = concat(textList, "\n") })
+    local function refreshExecutorInfo()
+        tclear(textList)
+        tinsert(textList, settingText("Executor") .. ": <b>" .. window.Executor .. "</b>")
+        tinsert(textList, settingText("Executor version") .. ": <b>" .. window.ExecutorVersion .. "</b>")
+        tinsert(textList, settingText("Device") .. ": <b>" .. window.Device .. "</b>")
+        tinsert(textList, settingText("Emulator") .. ": <b>" .. settingText(window.Emulator and "Yes" or "No") .. "</b>")
+        tinsert(textList, settingText("Library version") .. ": <b>" .. window.Version .. "</b>")
+        if executionTimes then
+            tinsert(textList, settingText("Library executions") .. ": <b>" .. ranTimes .. "</b>")
+        end
+        if einfo then
+            einfo.Text = concat(textList, "\n")
+        end
+    end
+
+    refreshExecutorInfo()
+    einfo = settingsMainTab:AddLabel("EINFO", { Text = concat(textList, "\n") })
 
     local theOnlySeparator = settingsMainTab:AddSeparator({ Visible = false })
 
@@ -5151,7 +5306,6 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
     end, Value = 1 })
 
     local cp1
-    local executionTimes : number = nil
 
     local configString
     spawn(function()
@@ -6029,8 +6183,9 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
         "None"
     }
 
-    local nt2 = outlineGb:AddDropdown({ Text = "Neon Type", NoConfigs = true, Convert = true, Values = neonTypes, Callback = function(val)
-        window.Options.NeonType = val
+    local localizedNeonTypes = tclone(neonTypes)
+    local nt2 = outlineGb:AddDropdown({ Text = "Neon Type", NoConfigs = true, Convert = true, Values = localizedNeonTypes, Callback = function(val, index)
+        window.Options.NeonType = neonTypes[index] or val
         window:Refresh()
     end, Value = tfind(neonTypes, window.Options.NeonType) or 1 })
 
@@ -6097,6 +6252,24 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
 
     --
 
+    local lastSettingsValueLanguage
+    local function refreshLocalizedSettingValues()
+        local language = window.Options.Language or "EN"
+        if lastSettingsValueLanguage == language then return end
+        lastSettingsValueLanguage = language
+
+        local locale = translators[language] or translators.EN
+        local values = locale and locale.Settings and locale.Settings.Values or { }
+        for i, value in neonTypes do
+            localizedNeonTypes[i] = values[value] or value
+        end
+
+        nt2:Refresh()
+        ns:Refresh()
+    end
+
+    window._Connections[#window._Connections + 1] = window.OnRefresh:Connect(refreshLocalizedSettingValues)
+
     local pr = window.Options.Image
     local function upd()
         if window.Closed or not window.Options.InfoLabel then return end
@@ -6160,7 +6333,7 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
 
         tclear(langs)
 
-        for i, v in window.PossibleLanguages do
+        for i, v in window.PossibleLanguages do            
             local v = window.Languages[v]
             if not v then
                 tremove(window.PossibleLanguages, i)
@@ -6172,6 +6345,7 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
 
         pl:Refresh()
         pl.Value = tfind(window.PossibleLanguages, window.Language) or 1
+        refreshExecutorInfo()
     end
 
     window._Connections[#window._Connections + 1] = window.LanguageAdded:Connect(upd)
@@ -6183,7 +6357,7 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
     window._Connections[#window._Connections + 1] = configString.Changed:Connect(upd)
 
     local function addTabToTab(name, icon)
-        settingsMainTab:AddButton({ Text = "Go to " .. name .. " Settings page", Tooltip = name, Callback = function()
+        settingsMainTab:AddButton({ Text = settingText("Go to " .. name .. " Settings page"), Tooltip = settingText(name), Callback = function()
             current = name
             reparent()
         end, Icon = icon })
@@ -6286,8 +6460,7 @@ local function windowSetup(object) -- in theory, that function is just a plugin 
     window.Options.FirstExecution = executionTimes <= 1
     window.Options.ExecutionTimes = round(executionTimes)
 
-    textList[#textList + 1] = "Library executions: <b>" .. ranTimes .. "</b>"
-    einfo.Text = concat(textList, "\n")
+    refreshExecutorInfo()
 
     window:Refresh()
 end
@@ -6449,7 +6622,7 @@ local mouse = plr:GetMouse()
 local userIcon = "rbxthumb://type=AvatarHeadShot&id=" .. plr.UserId .. "&w=420&h=420"
 
 local icons            = require(script.Data.Icons)
-local langs         = require(script.Data.Languages)
+langs = require(script.Data.Languages)
 
 defaultWindow.RealWindow.Contents.TopbarZone.TitleZone.UIListLayout.FillDirection = Enum.FillDirection.Horizontal
 defaultWindow.RealWindow.Contents.TopbarZone.TitleZone.UIListLayout.Wraps = true
@@ -7179,13 +7352,43 @@ translate = function(self, category, grabFromWindow)
     local window = getWindow(self.Proxy or self)
     local language = window and window.Options.Language or "EN"
     local options = grabFromWindow and window.Options or self.Options
+    local source = options[category]
+    local translations = options.Translations
+    local exactPage = translations and translations[language]
+    local fallbackPage = translations and translations.EN
 
-    local translationsPage = options.Translations and (options.Translations[language] or options.Translations.EN)
-    if not translationsPage then
-        return options[category] or ""
+    local function pageValue(page)
+        if typeof(page) == "string" then
+            if page ~= "" and category:sub(1, 1):upper() .. category:sub(2) == "Text" then
+                return page
+            end
+        elseif typeof(page) == "table" then
+            return page[category]
+        end
     end
 
-    return typeof(translationsPage) == "string" and translationsPage ~= "" and category:sub(1, 1):upper() .. category:sub(2) == "Text" and translationsPage or typeof(translationsPage) == "table" and translationsPage[category] or options[category] or ""
+    local exactValue = pageValue(exactPage)
+    if exactValue ~= nil then
+        return exactValue
+    end
+
+    local locale = translators[language] or translators.EN
+    local settings = locale and locale.Settings
+    local categoryData = settings and settings[category]
+    if categoryData == nil and category == "DisabledTooltip" then
+        categoryData = settings and settings.Tooltip
+    end
+    local settingValue = categoryData and categoryData[source]
+    if settingValue ~= nil then
+        return settingValue
+    end
+
+    local fallbackValue = pageValue(fallbackPage)
+    if fallbackValue ~= nil then
+        return fallbackValue
+    end
+
+    return source or ""
 end
 
 local tooltipColorWindow
@@ -7304,7 +7507,7 @@ tfreeze(allBackgrounds)
 
 local inputting = false
 local blockedKeys = {
-    Enum.KeyCode.Unknown,
+    Enum.KeyCode["Unknown"],
     Enum.KeyCode.Power,
     Enum.KeyCode.Left,
     Enum.KeyCode.Right,
@@ -8893,6 +9096,83 @@ local basicObjects = {
             inst.Label.Position = ispgb and U2o(9, 5) or U2o(15, 12)
         end
     },
+    ProgressBar = {
+        Class = "ProgressBar",
+        DefaultOptions = {
+            Text = "Progress Bar",
+            Value = 50,
+            _o = -1,
+            Visible = true,
+            Order = false,
+            Translations = tfreeze({ }),
+            HasGradient = true
+        },
+        Init = function(self, options)
+            local instance = getPlaceholder("ProgressBar")
+            local object = addFunctions({
+                Options = options,
+                Instance = instance,
+                Class = self.Class
+            }, self)
+
+            defer(connectColorsToWindow, object, {
+                Text = {
+                    { instance.Separator, "BackgroundColor3" },
+                    { instance.View.Label, "TextColor3" },
+                    { instance.View.Bar.Fill.Gradient, "BackgroundColor3" }
+                },
+                Back = {
+                    { instance.View.Bar, "BackgroundColor3" }
+                },
+                Main = {
+                    { instance.View.Bar.Fill, "BackgroundColor3" }
+                },
+                Stroke = {
+                    { instance.View.Bar.UIStroke, "Color" } 
+                }
+            })
+
+            local cons = { }
+            defer(addCons, object, cons)
+
+            local fill = instance.View.Bar.Fill
+            cons[#cons + 1] = fill:GetPropertyChangedSignal("Position"):Connect(function()
+                fill.Gradient.Position = U2s(1 - fill.Position.X, 0)
+            end)
+
+            return object
+        end,
+        Refresh = function(self)
+            local window = getWindow(self)
+            local inst = self.Instance
+            local options = self.Options
+            local parnt = self.Parent
+            local ispgb = parnt.Class == "Groupbox"
+
+            orderUpdate(inst, options.Order)
+            inst.Visible = options.Visible
+            safeReparent(inst, ispgb and parnt.Holder.Holder.Contents or parnt.Holder.NormalZone)
+
+            local v = clamp(options.Value, 0, 100)
+
+            local view = inst.View
+            local fill = view.Bar.Fill
+
+            if options._o ~= v then
+                options._o = v
+                fill:TweenPosition(U2n(1 - (v / 100), 0), nil, nil, 0.25 / handleAnimationSpeed(window.Options.AnimationSpeed), true)
+            end
+
+            fill.Gradient.Visible = options.HasGradient
+            view.Label.Text = translate(options, "Text"):sub(1, 199999)
+        end,
+        Progress = function(self, by)
+            self.Value += tonumber(by) or 100
+        end,
+        Set = function(self, value)
+            self.Value = tonumber(value) or 50
+        end,
+    },
     Header = {
         Class = "Header",
         DefaultOptions = {
@@ -10128,7 +10408,7 @@ local iwnFunctions = {
             localCons[#localCons + 1] = instance.ButtonsZone.Toggle.MouseButton1Down:Connect(function()
                 castCircle(instance.ButtonsZone.Toggle, getWindow(object.Proxy))
             end)
-            
+
             localCons[#localCons + 1] = instance.ButtonsZone.Toggle.MouseEnter:Connect(function()
                 spawn(playSound, "Hover", object)
             end)
@@ -10767,7 +11047,7 @@ local windowFuncs; windowFuncs = {
         cons[#cons + 1] = self.ThemeChanged:Connect(function()
             applyTheme(self.Options.ColorChangeSpeed)
         end)
-        
+
         applyTheme()
 
         cp.Size = U2o(50, 50)
@@ -11333,7 +11613,7 @@ local windowFuncs; windowFuncs = {
             footer.Parent.Visible = isVisible
             window.RealWindow.Contents.DisplayBlur.Downsampler.Display.Size = U2n(1, 0, 1, isVisible and -15 or 0)
         end)
-        
+
         local speed = tonumber(options.ColorChangeSpeed) or 0.3
         if speed ~= speed then speed = 0.3 end
         options.ColorChangeSpeed = clamp(speed, 0.005, 2)
@@ -11606,7 +11886,11 @@ local windowFuncs; windowFuncs = {
             end
         end)
 
-        local buffer = { }
+        -- Keep a bounded rolling FPS window without shifting an array each frame.
+        local FPS_SAMPLE_LIMIT = 2048
+        local fpsSamples = { }
+        local fpsHead, fpsTail, fpsCount = 1, 0, 0
+        local fpsTotal = 0
         local cnt = 0
 
         myCons[#myCons + 1] = rs.RenderStepped:Connect(function(dt)
@@ -11615,12 +11899,18 @@ local windowFuncs; windowFuncs = {
                 fps = 0
             end
 
-            local ffps = max(round(fps), 1)
-            while #buffer >= ffps do
-                tremove(buffer, 1)
+            local ffps = min(max(round(fps), 1), FPS_SAMPLE_LIMIT)
+            while fpsCount >= ffps do
+                fpsTotal -= fpsSamples[fpsHead] or 0
+                fpsSamples[fpsHead] = nil
+                fpsHead = fpsHead % FPS_SAMPLE_LIMIT + 1
+                fpsCount -= 1
             end
 
-            tinsert(buffer, fps)
+            fpsTail = fpsTail % FPS_SAMPLE_LIMIT + 1
+            fpsSamples[fpsTail] = fps
+            fpsTotal += fps
+            fpsCount += 1
 
             cnt = (cnt + 1) % 5
             if not label.Visible or cnt ~= 0 then return end
@@ -11643,12 +11933,8 @@ local windowFuncs; windowFuncs = {
                 inserted2 = true
                 inserts = 1
 
-                local estFps = 0
-                for i, v in buffer do
-                    estFps += v
-                end
-
-                estFps = clamp(round((estFps / #buffer) * 10) / 10, 0, 2e9)
+                local estFps = fpsCount > 0 and fpsTotal / fpsCount or 0
+                estFps = clamp(round(estFps * 10) / 10, 0, 2e9)
 
                 local estFpsS = tostring(estFps)
                 if not estFpsS:find("%.") then
@@ -12303,7 +12589,7 @@ local windowFuncs; windowFuncs = {
                     tweenOnce(v.TabButton.Indicator, TIn(0.5 / handleAnimationSpeed(self.AnimationSpeed)), { Position = U2n(0, visible and 0 or -2, 0.5, 0) })
                 end
             end
-            
+
             return
         end
 
@@ -12533,7 +12819,10 @@ tooltipObject = newObject({
 
         spawn(function()
             while wait(1 / 48) do
-                object.Proxy:Refresh()
+                -- The tooltip follows the pointer only while it has visible text.
+                if object.Options.Text ~= "" then
+                    object.Proxy:Refresh()
+                end
             end
         end)
 
@@ -12728,60 +13017,84 @@ return library
 
     modules[objects["Instance9"]] = function(...)
         local script = objects["Instance9"];
-local data = {
-    EN = {
-        Dialog1 = "OK",
-        Dialog2 = "NO",
-        
-        KeySystemTitle = "Key Required",
-        KeyPlaceholder = "Your key here...",
-        
-        KeyButton1 = "Get Key",
-        KeyButton2 = "Copied the URL to Clipboard!",
-        KeyButton3 = "Copy the URL from the Text Box",
-        KeyButton4 = "Check Key",
-        KeyButton5 = "Checking...",
-        KeyButton6 = "Invalid Key",
-        KeyButton7 = "Valid Key!"
-    },
+local data = [===[eyJSVSI6eyJLZXlQbGFjZWhvbGRlciI6ItCS0LLQtdC00LjRgtC1INCy0LDRiCDQutC70Y7RhyDQt9C00LXRgdGMLi4uIiwiS2V5U3lzdGVtVGl0bGUiOiLQotGA0LXQsdGD0LXRgtGB0Y8g0LrQu9GO0YciLCJEaWFsb2cxIjoi0J7QmiIsIktleUJ1dHRvbjIiOiLQodGB0YvQu9C60LAg0YHQutC+0L/QuNGA0L7QstCw0L3QsCEiLCJTZXR0aW5ncyI6eyJUaXRsZSI6eyJUaGVtZXMgUmVzdG9yZWQiOiLQotC10LzRiyDQstC+0YHRgdGC0LDQvdC+0LLQu9C10L3RiyIsIkNvcGllZCI6ItCh0LrQvtC/0LjRgNC+0LLQsNC90L4iLCJTdWNjZXNzIjoi0KPRgdC/0LXRiNC90L4iLCJEZWxldGUgVGhlbWUiOiLQo9C00LDQu9C40YLRjCDRgtC10LzRgyIsIlJlc3RvcmUgVGhlbWVzIjoi0JLQvtGB0YHRgtCw0L3QvtCy0LjRgtGMINGC0LXQvNGLIiwiVGhlbWUgRXhpc3RzIjoi0KLQtdC80LAg0YHRg9GJ0LXRgdGC0LLRg9C10YIiLCJFcnJvciI6ItCe0YjQuNCx0LrQsCIsIkNvbmZpZyBFeGlzdHMiOiLQmtC+0L3RhNC40LPRg9GA0LDRhtC40Y8g0YHRg9GJ0LXRgdGC0LLRg9C10YIifSwiVmFsdWVzIjp7IlRvcCI6ItCh0LLQtdGA0YXRgyIsIlJpZ2h0Ijoi0KHQv9GA0LDQstCwIiwiU3Ryb2tlIjoi0JrQvtC90YLRg9GAIiwiTGVmdCI6ItCh0LvQtdCy0LAiLCJOb25lIjoi0J3QtdGCIn0sIlRleHQiOnsiRW11bGF0b3IiOiLQrdC80YPQu9GP0YLQvtGAIiwiT3V0c2lkZSBPdXRsaW5lIGVuYWJsZWQiOiLQktC60LvRjtGH0LjRgtGMINCy0L3QtdGI0L3RjtGOINC+0LHQstC+0LTQutGDIiwiR28gdG8gT3RoZXIgU2V0dGluZ3MgcGFnZSI6ItCf0LXRgNC10LnRgtC4INC6INC00YDRg9Cz0LjQvCDQvdCw0YHRgtGA0L7QudC60LDQvCIsIkRlbGV0ZSBUaGVtZSI6ItCj0LTQsNC70LjRgtGMINGC0LXQvNGDIiwiQmx1ciBJbnRlbnNpdHkiOiLQmNC90YLQtdC90YHQuNCy0L3QvtGB0YLRjCDRgNCw0LfQvNGL0YLQuNGPIiwiTW9kZXJuIFRvZ2dsZXMiOiLQodC+0LLRgNC10LzQtdC90L3Ri9C1INC/0LXRgNC10LrQu9GO0YfQsNGC0LXQu9C4IiwiTWFpbiBTZXR0aW5ncyI6ItCe0YHQvdC+0LLQvdGL0LUg0L3QsNGB0YLRgNC+0LnQutC4IiwiTGlicmFyeSB2ZXJzaW9uIjoi0JLQtdGA0YHQuNGPINCx0LjQsdC70LjQvtGC0LXQutC4IiwiSW5mbyBMYWJlbCI6ItCY0L3RhNC+0YDQvNCw0YbQuNC+0L3QvdCw0Y8g0LzQtdGC0LrQsCIsIldpbmRvdyBSb3VuZCBDb3JuZXIgcmFkaXVzIjoi0KDQsNC00LjRg9GBINGB0LrRgNGD0LPQu9C10L3QuNGPINGD0LPQu9C+0LIg0L7QutC90LAiLCJCYWNrZ3JvdW5kIEltYWdlIjoi0KTQvtC90L7QstC+0LUg0LjQt9C+0LHRgNCw0LbQtdC90LjQtSIsIlNhdmUgVGhlbWUiOiLQodC+0YXRgNCw0L3QuNGC0Ywg0YLQtdC80YMiLCJDb25maWcgJ1NoYXJlZFN0cmluZycgaGFzIGJlZW4gc3VjY2Vzc2Z1bGx5IGxvYWRlZCEiOiLQmtC+0L3RhNC40LPRg9GA0LDRhtC40Y8gwqtTaGFyZWRTdHJpbmfCuyDRg9GB0L/QtdGI0L3QviDQt9Cw0LPRgNGD0LbQtdC90LAhIiwiVG9nZ2xlcyI6ItCf0LXRgNC10LrQu9GO0YfQsNGC0LXQu9C4IiwiTGlnaHQgTW9kZSI6ItCh0LLQtdGC0LvQsNGPINGC0LXQvNCwIiwiRnVsbCBVSS1TaXplZCBCbHVyIjoi0KDQsNC30LzRi9GC0LjQtSDQv9C+INGA0LDQt9C80LXRgNGDINC40L3RgtC10YDRhNC10LnRgdCwIiwiQWx3YXlzIFNob3cgTW9iaWxlIEJ1dHRvbiI6ItCS0YHQtdCz0LTQsCDQv9C+0LrQsNC30YvQstCw0YLRjCDQvNC+0LHQuNC70YzQvdGD0Y4g0LrQvdC+0L/QutGDIiwiQ2xvc2UgVUkiOiLQl9Cw0LrRgNGL0YLRjCDQuNC90YLQtdGA0YTQtdC50YEiLCJTaG93IEluZm8gTGFiZWwiOiLQn9C+0LrQsNC30YvQstCw0YLRjCDQuNC90YTQvtGA0LzQsNGG0LjQvtC90L3Rg9GOINC80LXRgtC60YMiLCJDb25maWcgU2V0dGluZ3MiOiLQndCw0YHRgtGA0L7QudC60Lgg0LrQvtC90YTQuNCz0YPRgNCw0YbQuNC4IiwiTm90aWZpY2F0aW9ucyBEZWZhdWx0IHNpZGUiOiLQodGC0L7RgNC+0L3QsCDRg9Cy0LXQtNC+0LzQu9C10L3QuNC5INC/0L4g0YPQvNC+0LvRh9Cw0L3QuNGOIiwiVGhlbWUgRWRpdG9yIjoi0KDQtdC00LDQutGC0L7RgCDRgtC10LzRiyIsIlVJIEJsdXJyaW5nIEVuYWJsZWQiOiLQoNCw0LfQvNGL0YLQuNC1INC40L3RgtC10YDRhNC10LnRgdCwINCy0LrQu9GO0YfQtdC90L4iLCJCbHVyIEJlaGluZCBVSSI6ItCg0LDQt9C80YvRgtC40LUg0LfQsCDQuNC90YLQtdGA0YTQtdC50YHQvtC8IiwiQ29weSBDb2RlIjoi0JrQvtC/0LjRgNC+0LLQsNGC0Ywg0LrQvtC0IiwiVG9nZ2xlIFVJIGtleSI6ItCa0LvQsNCy0LjRiNCwINC/0LXRgNC10LrQu9GO0YfQtdC90LjRjyDQuNC90YLQtdGA0YTQtdC50YHQsCIsIkltYWdlIjoi0JjQt9C+0LHRgNCw0LbQtdC90LjQtSIsIkNoYW5nZSBQcmltYXJ5IENvbG9yIjoi0JjQt9C80LXQvdC40YLRjCDQvtGB0L3QvtCy0L3QvtC5INGG0LLQtdGCIiwiVGhpcyBnb25uYSByZXNldCB5b3VyIGN1cnJlbnQgdGhlbWUhXG5BcmUgeW91IHN1cmUiOiLQotC10LrRg9GJ0LDRjyDRgtC10LzQsCDQsdGD0LTQtdGCINGB0LHRgNC+0YjQtdC90LAhXG7QktGLINGD0LLQtdGA0LXQvdGLPyIsIkRlbGV0ZSBDb25maWciOiLQo9C00LDQu9C40YLRjCDQutC+0L3RhNC40LPRg9GA0LDRhtC40Y4iLCJJbmZvIGxhYmVsIGV4dHJhIHRleHQiOiLQlNC+0L/QvtC70L3QuNGC0LXQu9GM0L3Ri9C5INGC0LXQutGB0YIg0LjQvdGE0L7RgNC80LDRhtC40L7QvdC90L7QuSDQvNC10YLQutC4IiwiVGhlbWVzIHdpdGggbWF0Y2hpbmcgbmFtZXMgd2lsbCBiZSBvdmVyd3JpdHRlblxuQ29udGludWU/Ijoi0KLQtdC80Ysg0YEg0YHQvtCy0L/QsNC00LDRjtGJ0LjQvNC4INC40LzQtdC90LDQvNC4INCx0YPQtNGD0YIg0L/QtdGA0LXQt9Cw0L/QuNGB0LDQvdGLLlxu0J/RgNC+0LTQvtC70LbQuNGC0Yw/IiwiU2hvdyBNb2JpbGUgQnV0dG9uIjoi0J/QvtC60LDQt9GL0LLQsNGC0Ywg0LzQvtCx0LjQu9GM0L3Rg9GOINC60L3QvtC/0LrRgyIsIkludmFsaWQgY29uZmlnIHNoYXJlIHN0cmluZyEiOiLQndC10LTQvtC/0YPRgdGC0LjQvNCw0Y8g0YHRgtGA0L7QutCwINC+0LHRidC10LPQviDQtNC+0YHRgtGD0L/QsCDQutC+0L3RhNC40LPRg9GA0LDRhtC40LghIiwiTm90aWZpY2F0aW9ucyI6ItCj0LLQtdC00L7QvNC70LXQvdC40Y8iLCJUaGVtZSBNYW5hZ2VyIjoi0JzQtdC90LXQtNC20LXRgCDRgtC10LwiLCJNb2JpbGUgQnV0dG9uIjoi0JzQvtCx0LjQu9GM0L3QsNGPINC60L3QvtC/0LrQsCIsIk91dGxpbmVzL05lb25zIjoi0JrQvtC90YLRg9GA0Ysv0J3QtdC+0L0iLCJTaG93IE1vYmlsZSBCdXR0b24gbmVvbiI6ItCf0L7QutCw0LfRi9Cy0LDRgtGMINC90LXQvtC90L7QstGD0Y4g0L/QvtC00YHQstC10YLQutGDINC80L7QsdC40LvRjNC90L7QuSDQutC90L7Qv9C60LgiLCJOZW9uIFRoaWNrbmVzcyI6ItCi0L7Qu9GJ0LjQvdCwINC90LXQvtC90LAiLCJZZXMiOiLQlNCwIiwiUm91bmQgRXZlcnl0aGluZyI6ItCh0LrRgNGD0LPQu9C40YLRjCDQstGB0ZEiLCJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISI6ItCh0YLQsNC90LTQsNGA0YLQvdGL0LUg0YLQtdC80Ysg0YPRgdC/0LXRiNC90L4g0LLQvtGB0YHRgtCw0L3QvtCy0LvQtdC90YshIiwiT3BhY2l0eSI6ItCd0LXQv9GA0L7Qt9GA0LDRh9C90L7RgdGC0YwiLCJBdXRvIExvYWQgVGhlbWUiOiLQkNCy0YLQvtC30LDQs9GA0YPQt9C60LAg0YLQtdC80YsiLCJMb2FkIFRoZW1lIjoi0JfQsNCz0YDRg9C30LjRgtGMINGC0LXQvNGDIiwiSW52YWxpZCB0aGVtZSBuYW1lLiBVc2UgMeKAkzMyIGNoYXJhY3RlcnMsIG5vIFxcIG9yIC8iOiLQndC10LTQvtC/0YPRgdGC0LjQvNC+0LUg0LjQvNGPINGC0LXQvNGLLiAx4oCTMzIg0YHQuNC80LLQvtC70LAsINCx0LXQtyBcXCDQuCAvIiwiQ29kZSBjb3BpZWQgdG8gY2xpcGJvYXJkISI6ItCa0L7QtCDRgdC60L7Qv9C40YDQvtCy0LDQvSDQsiDQsdGD0YTQtdGAINC+0LHQvNC10L3QsCEiLCJTZWxlY3QgYW4gSW1hZ2UiOiLQktGL0LHRgNCw0YLRjCDQuNC30L7QsdGA0LDQttC10L3QuNC1IiwiTmVvbiBUeXBlIjoi0KLQuNC/INC90LXQvtC90LAiLCJVbmxvY2sgTW91c2UiOiLQoNCw0LfQsdC70L7QutC40YDQvtCy0LDRgtGMINC80YvRiNGMIiwiTGFyZ2UgTW9kZXJuIFRvZ2dsZXMiOiLQkdC+0LvRjNGI0LjQtSDRgdC+0LLRgNC10LzQtdC90L3Ri9C1INC/0LXRgNC10LrQu9GO0YfQsNGC0LXQu9C4IiwiU2F2aW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBhcmUgPGI+dW5hdmFpbGFibGUgaW4geW91ciBlbnZpcm9ubWVudDwvYj4hIjoi0KHQvtGF0YDQsNC90LXQvdC40LUg0LrQvtC90YTQuNCz0YPRgNCw0YbQuNC5INC4INGC0LXQvCA8Yj7QvdC10LTQvtGB0YLRg9C/0L3QviDQsiDQstCw0YjQtdC5INGB0YDQtdC00LU8L2I+ISIsIlNoYWRvdyBTaXplIjoi0KDQsNC30LzQtdGAINGC0LXQvdC4IiwiVGhlbWUgTmFtZSI6ItCY0LzRjyDRgtC10LzRiyIsIkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiOiLQktC60LvRjtGH0LjRgtGMINGE0L7RgNC80LDRgtC40YDQvtCy0LDQvdC90YvQuSDRgtC10LrRgdGCINC00LvRjyDQtNC+0L/QvtC70L3QuNGC0LXQu9GM0L3QvtCz0L4g0YLQtdC60YHRgtCwIiwiTG9va3MgbGlrZSB5b3VyIGV4ZWN1dG9yIGV4cGVyaWVuY2VkIGFuIGVycm9yIGxvYWRpbmcgY29uZmlnIGFuZCB0aGVtZXMgZnVuY3Rpb25zXG5QbGVhc2UgcmV0cnkhIjoi0J/QvtGF0L7QttC1LCDQv9GA0Lgg0LfQsNCz0YDRg9C30LrQtSDRhNGD0L3QutGG0LjQuSDQutC+0L3RhNC40LPRg9GA0LDRhtC40Lgg0Lgg0YLQtdC8INC/0YDQvtC40LfQvtGI0LvQsCDQvtGI0LjQsdC60LAuXG7Qn9C+0L/RgNC+0LHRg9C50YLQtSDQtdGJ0ZEg0YDQsNC3ISIsIkludmFsaWQgY29uZmlnIGZpbGUiOiLQndC10LTQvtC/0YPRgdGC0LjQvNGL0Lkg0YTQsNC50Lsg0LrQvtC90YTQuNCz0YPRgNCw0YbQuNC4IiwiSW52YWxpZCBjb25maWcgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIjoi0J3QtdC00L7Qv9GD0YHRgtC40LzQvtC1INC40LzRjyDQutC+0L3RhNC40LPRg9GA0LDRhtC40LguIDHigJMzMiDRgdC40LzQstC+0LvQsCwg0LHQtdC3IFxcINC4IC8iLCJUb2dnbGUgVUkiOiLQn9C10YDQtdC60LvRjtGH0LjRgtGMINC40L3RgtC10YDRhNC10LnRgSIsIkNvbmZpZyBTaGFyZSBzdHJpbmciOiLQodGC0YDQvtC60LAg0L7QsdGJ0LXQs9C+INC00L7RgdGC0YPQv9CwINC60L7QvdGE0LjQs9GD0YDQsNGG0LjQuCIsIlNhdmVkIENvbmZpZ3MiOiLQodC+0YXRgNCw0L3RkdC90L3Ri9C1INC60L7QvdGE0LjQs9GD0YDQsNGG0LjQuCIsIlVzZSBMZWdhY3kgTm90aWZpY2F0aW9uIHdpbmRvdyBzaXplIjoi0JjRgdC/0L7Qu9GM0LfQvtCy0LDRgtGMINGB0YLQsNGA0YvQuSDRgNCw0LfQvNC10YAg0L7QutC90LAg0YPQstC10LTQvtC80LvQtdC90LjQuSIsIkxvYWRpbmcgY29uZmlncyBhbmQgdGhlbWVzIGZ1bmN0aW9ucywgd2FpdC4uLiI6ItCX0LDQs9GA0YPQt9C60LAg0YTRg9C90LrRhtC40Lkg0LrQvtC90YTQuNCz0YPRgNCw0YbQuNC4INC4INGC0LXQvCwg0L/QvtC00L7QttC00LjRgtC1Li4uIiwiTm8iOiLQndC10YIiLCJMb2FkIENvbmZpZyI6ItCX0LDQs9GA0YPQt9C40YLRjCDQutC+0L3RhNC40LPRg9GA0LDRhtC40Y4iLCJCbHVyIFByb2ZpbGUiOiLQn9GA0L7RhNC40LvRjCDRgNCw0LfQvNGL0YLQuNGPIiwiQW5pbWF0aW9uIFNwZWVkcyI6ItCh0LrQvtGA0L7RgdGC0Ywg0LDQvdC40LzQsNGG0LjQuCIsIkV4ZWN1dG9yIHZlcnNpb24iOiLQktC10YDRgdC40Y8g0LjRgdC/0L7Qu9C90LjRgtC10LvRjyIsIk90aGVyIFNldHRpbmdzIjoi0JTRgNGD0LPQuNC1INC90LDRgdGC0YDQvtC50LrQuCIsIlNhdmUgQ29uZmlnIjoi0KHQvtGF0YDQsNC90LjRgtGMINC60L7QvdGE0LjQs9GD0YDQsNGG0LjRjiIsIkNvbmZpZyBOYW1lIjoi0JjQvNGPINC60L7QvdGE0LjQs9GD0YDQsNGG0LjQuCIsIkV4ZWN1dG9yIjoi0JjRgdC/0L7Qu9C90LjRgtC10LvRjCIsIkF1dG8gU2F2ZSBDb25maWciOiLQkNCy0YLQvtGB0L7RhdGA0LDQvdC10L3QuNC1INC60L7QvdGE0LjQs9GD0YDQsNGG0LjQuCIsIlJlc3RvcmUgRGVmYXVsdCBUaGVtZXMiOiLQktC+0YHRgdGC0LDQvdC+0LLQuNGC0Ywg0YHRgtCw0L3QtNCw0YDRgtC90YvQtSDRgtC10LzRiyIsIkdvIHRvIFRoZW1lIFNldHRpbmdzIHBhZ2UiOiLQn9C10YDQtdC50YLQuCDQuiDQvdCw0YHRgtGA0L7QudC60LDQvCDRgtC10LzRiyIsIlRoZW1lIEdlbmVyYXRvciI6ItCT0LXQvdC10YDQsNGC0L7RgCDRgtC10LzRiyIsIlNhdmVkIFRoZW1lcyI6ItCh0L7RhdGA0LDQvdGR0L3QvdGL0LUg0YLQtdC80YsiLCJMaWJyYXJ5IGV4ZWN1dGlvbnMiOiLQl9Cw0L/Rg9GB0LrQuCDQsdC40LHQu9C40L7RgtC10LrQuCIsIlRoZW1lIjoi0KLQtdC80LAiLCJPdGhlciI6ItCU0YDRg9Cz0LjQtSIsIkdvIEJhY2siOiLQndCw0LfQsNC0IiwiVG9nZ2xlIEtleWJpbmQgZWRpdGluZyBtb2RlIjoi0J/QtdGA0LXQutC70Y7Rh9C40YLRjCDRgNC10LbQuNC8INGA0LXQtNCw0LrRgtC40YDQvtCy0LDQvdC40Y8g0LrQu9Cw0LLQuNGIIiwiVUkgRGVjb3JhdGlvbnMiOiLQntGE0L7RgNC80LvQtdC90LjQtSDQuNC90YLQtdGA0YTQtdC50YHQsCIsIkxhbmd1YWdlIjoi0K/Qt9GL0LoiLCJPcGVuIENvbnNvbGUiOiLQntGC0LrRgNGL0YLRjCDQutC+0L3RgdC+0LvRjCIsIkVuYWJsZWQiOiLQktC60LvRjtGH0LXQvdC+IiwiSW52YWxpZCBzaGFyZSBzdHJpbmchIjoi0J3QtdC00L7Qv9GD0YHRgtC40LzQsNGPINGB0YLRgNC+0LrQsCDQvtCx0YnQtdCz0L4g0LTQvtGB0YLRg9C/0LAhIiwiUHJlbWFkZSBUaGVtZXMiOiLQk9C+0YLQvtCy0YvQtSDRgtC10LzRiyIsIlVJIE1hc3RlciBWb2x1bWUiOiLQntCx0YnQsNGPINCz0YDQvtC80LrQvtGB0YLRjCDQuNC90YLQtdGA0YTQtdC50YHQsCIsIkRldmljZSI6ItCj0YHRgtGA0L7QudGB0YLQstC+IiwiQmFja2dyb3VuZCBPcGFjaXR5Ijoi0J3QtdC/0YDQvtC30YDQsNGH0L3QvtGB0YLRjCDRhNC+0L3QsCIsIlRoZW1lIFNoYXJlIHN0cmluZyI6ItCh0YLRgNC+0LrQsCDQvtCx0YnQtdCz0L4g0LTQvtGB0YLRg9C/0LAg0YLQtdC80YsiLCJUaGVtZSBTdHJpbmciOiLQodGC0YDQvtC60LAg0YLQtdC80YsiLCJCbHVycyI6ItCg0LDQt9C80YvRgtC40LUiLCJSZW1vdmUgU3Ryb2tlcyI6ItCj0LHRgNCw0YLRjCDQvtCx0LLQvtC00LrRgyIsIlNoYWRvdyBPcGFjaXR5Ijoi0J3QtdC/0YDQvtC30YDQsNGH0L3QvtGB0YLRjCDRgtC10L3QuCIsIlVzZSBSYW5kb20gQ29sb3IiOiLQmNGB0L/QvtC70YzQt9C+0LLQsNGC0Ywg0YHQu9GD0YfQsNC50L3Ri9C5INGG0LLQtdGCIiwiR28gdG8gQ29uZmlnIFNldHRpbmdzIHBhZ2UiOiLQn9C10YDQtdC50YLQuCDQuiDQvdCw0YHRgtGA0L7QudC60LDQvCDQutC+0L3RhNC40LPRg9GA0LDRhtC40LgiLCJJbnZhbGlkIHRoZW1lIGZpbGUiOiLQndC10LTQvtC/0YPRgdGC0LjQvNGL0Lkg0YTQsNC50Lsg0YLQtdC80YsiLCJBdXRvIExvYWQgQ29uZmlnIjoi0JDQstGC0L7Qt9Cw0LPRgNGD0LfQutCwINC60L7QvdGE0LjQs9GD0YDQsNGG0LjQuCIsIlRoZW1lIFNldHRpbmdzIjoi0J3QsNGB0YLRgNC+0LnQutC4INGC0LXQvNGLIn0sIlBsYWNlaG9sZGVyVGV4dCI6eyJFbnRlciBDb25maWcgbmFtZSI6ItCS0LLQtdC00LjRgtC1INC40LzRjyDQutC+0L3RhNC40LPRg9GA0LDRhtC40LgiLCJNYW51YWwgSW5mbyBMYWJlbCBleHRyYSB0ZXh0Ijoi0JTQvtC/0L7Qu9C90LjRgtC10LvRjNC90YvQuSDRgtC10LrRgdGCINC40L3RhNC+0YDQvNCw0YbQuNC+0L3QvdC+0Lkg0LzQtdGC0LrQuCIsIkVudGVyIFRoZW1lIG5hbWUiOiLQktCy0LXQtNC40YLQtSDQuNC80Y8g0YLQtdC80YsifSwiVG9vbHRpcCI6eyI8Yj5OT1QgQUxXQVlTIFdPUktJTkc8L2I+XG5Vc3VhbGx5IGhpZ2ggcXVhbGl0eSByZXF1aXJlZCBmb3IgdGhpcyBmZWF0dXJlIHRvIHdvcmsiOiI8Yj7QoNCQ0JHQntCi0JDQldCiINCd0JUg0JLQodCV0JPQlNCQPC9iPlxu0JTQu9GPINGN0YLQvtC5INGE0YPQvdC60YbQuNC4INC+0LHRi9GH0L3QviDRgtGA0LXQsdGD0LXRgtGB0Y8g0LLRi9GB0L7QutC+0LUg0LrQsNGH0LXRgdGC0LLQviDQs9GA0LDRhNC40LrQuC4iLCJJbiBHcm91cEJveGVzIChsaWtlIHRoaXMgb25lIHRvZ2dsZSBoZXJlKSwgc2l6ZSB3b24ndCBjaGFuZ2UhIjoi0JIg0LPRgNGD0L/Qv9Cw0YUgKNC60LDQuiDRjdGC0L7RgiDQv9C10YDQtdC60LvRjtGH0LDRgtC10LvRjCkg0YDQsNC30LzQtdGAINC90LUg0LjQt9C80LXQvdC40YLRgdGPLiIsIllvdXIgZXhlY3V0b3IgZG9lcyBub3Qgc3VwcG9ydCB0aGF0IGZ1bmN0aW9uIjoi0JLQsNGI0LAg0YHRgNC10LTQsCDQstGL0L/QvtC70L3QtdC90LjRjyDQvdC1INC/0L7QtNC00LXRgNC20LjQstCw0LXRgiDRjdGC0YMg0YTRg9C90LrRhtC40Y4uIiwiU2hvd3MgbW9iaWxlIGJ1dHRvbiB3aGVuIFVJIGlzIG1pbmltaXplZCI6ItCf0L7QutCw0LfRi9Cy0LDQtdGCINC80L7QsdC40LvRjNC90YPRjiDQutC90L7Qv9C60YMsINC60L7Qs9C00LAg0LjQvdGC0LXRgNGE0LXQudGBINGB0LLRkdGA0L3Rg9GCLiIsIk5PVEU6IFByb2ZpbGUgaXMgdmlzaWJsZSBvbmx5IGluIHNvbWUgc2NyaXB0cywgc28gb2Z0ZW4gdGhhdCBmZWF0dXJlIGRvZXMgbm90aGluZyEiOiLQn9Cg0JjQnNCV0KfQkNCd0JjQlTog0L/RgNC+0YTQuNC70Ywg0LLQuNC00LXQvSDRgtC+0LvRjNC60L4g0LIg0L3QtdC60L7RgtC+0YDRi9GFINGB0LrRgNC40L/RgtCw0YUsINC/0L7RjdGC0L7QvNGDINGE0YPQvdC60YbQuNGPINGH0LDRgdGC0L4g0L3QuNGH0LXQs9C+INC90LUg0LTQtdC70LDQtdGCLiJ9fSwiRGlhbG9nMiI6ItCd0LXRgiIsIktleUJ1dHRvbjUiOiLQn9GA0L7QstC10YDQutCwLi4uIiwiS2V5QnV0dG9uMSI6ItCf0L7Qu9GD0YfQuNGC0Ywg0LrQu9GO0YciLCJLZXlCdXR0b242Ijoi0J3QtdCy0LXRgNC90YvQuSDQutC70Y7RhyIsIktleUJ1dHRvbjciOiLQktC10YDQvdGL0Lkg0LrQu9GO0YchIiwiS2V5QnV0dG9uMyI6ItCh0LrQvtC/0LjRgNGD0LnRgtC1INGB0YHRi9C70LrRgyDQuNC3INGC0LXQutGB0YLQvtCy0L7Qs9C+INC/0L7Qu9GPIiwiS2V5QnV0dG9uNCI6ItCf0YDQvtCy0LXRgNC40YLRjCDQutC70Y7RhyJ9LCJERSI6eyJLZXlQbGFjZWhvbGRlciI6IkdpYiBkZWluZW4gU2NobMO8c3NlbCBoaWVyIGVpbi4uLiIsIktleVN5c3RlbVRpdGxlIjoiU2NobMO8c3NlbCBlcmZvcmRlcmxpY2giLCJEaWFsb2cxIjoiT0siLCJLZXlCdXR0b24yIjoiVVJMIGtvcGllcnQhIiwiU2V0dGluZ3MiOnsiVGl0bGUiOnsiVGhlbWVzIFJlc3RvcmVkIjoiVGhlbWVuIHdpZWRlcmhlcmdlc3RlbGx0IiwiQ29waWVkIjoiS29waWVydCIsIlN1Y2Nlc3MiOiJFcmZvbGciLCJEZWxldGUgVGhlbWUiOiJUaGVtYSBsw7ZzY2hlbiIsIlJlc3RvcmUgVGhlbWVzIjoiVGhlbWVuIHdpZWRlcmhlcnN0ZWxsZW4iLCJUaGVtZSBFeGlzdHMiOiJUaGVtYSB2b3JoYW5kZW4iLCJFcnJvciI6IkZlaGxlciIsIkNvbmZpZyBFeGlzdHMiOiJLb25maWd1cmF0aW9uIHZvcmhhbmRlbiJ9LCJWYWx1ZXMiOnsiVG9wIjoiT2JlbiIsIlJpZ2h0IjoiUmVjaHRzIiwiU3Ryb2tlIjoiS29udHVyIiwiTGVmdCI6IkxpbmtzIiwiTm9uZSI6IktlaW5lIn0sIlRleHQiOnsiRW11bGF0b3IiOiJFbXVsYXRvciIsIk91dHNpZGUgT3V0bGluZSBlbmFibGVkIjoiw4R1w59lcmUgS29udHVyIGFrdGl2aWVyZW4iLCJHbyB0byBPdGhlciBTZXR0aW5ncyBwYWdlIjoiWnUgZGVuIHdlaXRlcmVuIEVpbnN0ZWxsdW5nZW4iLCJEZWxldGUgVGhlbWUiOiJEZXNpZ24gbMO2c2NoZW4iLCJCbHVyIEludGVuc2l0eSI6IlVuc2Now6RyZmVpbnRlbnNpdMOkdCIsIk1vZGVybiBUb2dnbGVzIjoiTW9kZXJuZSBTY2hhbHRlciIsIk1haW4gU2V0dGluZ3MiOiJFaW5zdGVsbHVuZ2VuIiwiTGlicmFyeSB2ZXJzaW9uIjoiQmlibGlvdGhla3N2ZXJzaW9uIiwiSW5mbyBMYWJlbCI6IkluZm9sZWlzdGUiLCJXaW5kb3cgUm91bmQgQ29ybmVyIHJhZGl1cyI6IkVja2VucmFkaXVzIGRlcyBGZW5zdGVycyIsIkJhY2tncm91bmQgSW1hZ2UiOiJIaW50ZXJncnVuZGJpbGQiLCJTYXZlIFRoZW1lIjoiRGVzaWduIHNwZWljaGVybiIsIkNvbmZpZyAnU2hhcmVkU3RyaW5nJyBoYXMgYmVlbiBzdWNjZXNzZnVsbHkgbG9hZGVkISI6IktvbmZpZ3VyYXRpb24g4oCeU2hhcmVkU3RyaW5n4oCcIHd1cmRlIGVyZm9sZ3JlaWNoIGdlbGFkZW4hIiwiVG9nZ2xlcyI6IlNjaGFsdGVyIiwiTGlnaHQgTW9kZSI6IkhlbGxlciBNb2R1cyIsIkZ1bGwgVUktU2l6ZWQgQmx1ciI6IlVuc2Now6RyZmUgaW4gVUktR3LDtsOfZSIsIkFsd2F5cyBTaG93IE1vYmlsZSBCdXR0b24iOiJNb2JpbGVuIEJ1dHRvbiBpbW1lciBhbnplaWdlbiIsIkNsb3NlIFVJIjoiVUkgc2NobGllw59lbiIsIlNob3cgSW5mbyBMYWJlbCI6IkluZm9sZWlzdGUgYW56ZWlnZW4iLCJDb25maWcgU2V0dGluZ3MiOiJLb25maWd1cmF0aW9uc2VpbnN0ZWxsdW5nZW4iLCJOb3RpZmljYXRpb25zIERlZmF1bHQgc2lkZSI6IlN0YW5kYXJkc2VpdGUgZsO8ciBCZW5hY2hyaWNodGlndW5nZW4iLCJUaGVtZSBFZGl0b3IiOiJEZXNpZ24tRWRpdG9yIiwiVUkgQmx1cnJpbmcgRW5hYmxlZCI6IlVJLVVuc2Now6RyZmUgYWt0aXZpZXJ0IiwiQmx1ciBCZWhpbmQgVUkiOiJVSS1IaW50ZXJncnVuZCB3ZWljaHplaWNobmVuIiwiQ29weSBDb2RlIjoiQ29kZSBrb3BpZXJlbiIsIlRvZ2dsZSBVSSBrZXkiOiJUYXN0ZSB6dW0gVW1zY2hhbHRlbiBkZXIgVUkiLCJJbWFnZSI6IkJpbGQiLCJDaGFuZ2UgUHJpbWFyeSBDb2xvciI6IlByaW3DpHJmYXJiZSDDpG5kZXJuIiwiVGhpcyBnb25uYSByZXNldCB5b3VyIGN1cnJlbnQgdGhlbWUhXG5BcmUgeW91IHN1cmUiOiJEYWR1cmNoIHdpcmQgZGVpbiBha3R1ZWxsZXMgRGVzaWduIHp1csO8Y2tnZXNldHp0IVxuQmlzdCBkdSBzaWNoZXI/IiwiRGVsZXRlIENvbmZpZyI6IktvbmZpZ3VyYXRpb24gbMO2c2NoZW4iLCJJbmZvIGxhYmVsIGV4dHJhIHRleHQiOiJadXPDpHR6bGljaGVyIEluZm9sZWlzdGVuLVRleHQiLCJUaGVtZXMgd2l0aCBtYXRjaGluZyBuYW1lcyB3aWxsIGJlIG92ZXJ3cml0dGVuXG5Db250aW51ZT8iOiJWb3JoYW5kZW5lIERlc2lnbnMgbWl0IGdsZWljaGVuIE5hbWVuIHdlcmRlbiDDvGJlcnNjaHJpZWJlbi5cbkZvcnRmYWhyZW4/IiwiU2hvdyBNb2JpbGUgQnV0dG9uIjoiTW9iaWxlbiBCdXR0b24gYW56ZWlnZW4iLCJJbnZhbGlkIGNvbmZpZyBzaGFyZSBzdHJpbmchIjoiVW5nw7xsdGlnZXIgS29uZmlndXJhdGlvbnNmcmVpZ2FiZS1TdHJpbmchIiwiTm90aWZpY2F0aW9ucyI6IkJlbmFjaHJpY2h0aWd1bmdlbiIsIlRoZW1lIE1hbmFnZXIiOiJEZXNpZ252ZXJ3YWx0dW5nIiwiTW9iaWxlIEJ1dHRvbiI6Ik1vYmlsZXIgQnV0dG9uIiwiT3V0bGluZXMvTmVvbnMiOiJLb250dXJlbi9OZW9uIiwiU2hvdyBNb2JpbGUgQnV0dG9uIG5lb24iOiJOZW9uIGbDvHIgbW9iaWxlbiBCdXR0b24gYW56ZWlnZW4iLCJOZW9uIFRoaWNrbmVzcyI6Ik5lb25zdMOkcmtlIiwiWWVzIjoiSmEiLCJSb3VuZCBFdmVyeXRoaW5nIjoiQWxsZXMgYWJydW5kZW4iLCJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISI6IlN0YW5kYXJkZGVzaWducyBlcmZvbGdyZWljaCB3aWVkZXJoZXJnZXN0ZWxsdCEiLCJPcGFjaXR5IjoiRGVja2tyYWZ0IiwiQXV0byBMb2FkIFRoZW1lIjoiRGVzaWduIGF1dG9tYXRpc2NoIGxhZGVuIiwiTG9hZCBUaGVtZSI6IkRlc2lnbiBsYWRlbiIsIkludmFsaWQgdGhlbWUgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIjoiVW5nw7xsdGlnZXIgVGhlbWVubmFtZS4gMeKAkzMyIFplaWNoZW4gdmVyd2VuZGVuLCBrZWluIFxcIG9kZXIgLyIsIkNvZGUgY29waWVkIHRvIGNsaXBib2FyZCEiOiJDb2RlIGluIGRpZSBad2lzY2hlbmFibGFnZSBrb3BpZXJ0ISIsIlNlbGVjdCBhbiBJbWFnZSI6IkJpbGQgYXVzd8OkaGxlbiIsIk5lb24gVHlwZSI6Ik5lb250eXAiLCJVbmxvY2sgTW91c2UiOiJNYXVzIGVudHNwZXJyZW4iLCJMYXJnZSBNb2Rlcm4gVG9nZ2xlcyI6Ikdyb8OfZSBtb2Rlcm5lIFNjaGFsdGVyIiwiU2F2aW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBhcmUgPGI+dW5hdmFpbGFibGUgaW4geW91ciBlbnZpcm9ubWVudDwvYj4hIjoiRGFzIFNwZWljaGVybiB2b24gS29uZmlndXJhdGlvbmVuIHVuZCBEZXNpZ25zIGlzdCBpbiBkZWluZXIgVW1nZWJ1bmcgPGI+bmljaHQgdmVyZsO8Z2JhcjwvYj4hIiwiU2hhZG93IFNpemUiOiJTY2hhdHRlbmdyw7bDn2UiLCJUaGVtZSBOYW1lIjoiRGVzaWdubmFtZSIsIkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiOiJSaWNoIFRleHQgZsO8ciB6dXPDpHR6bGljaGVuIFRleHQgYWt0aXZpZXJlbiIsIkxvb2tzIGxpa2UgeW91ciBleGVjdXRvciBleHBlcmllbmNlZCBhbiBlcnJvciBsb2FkaW5nIGNvbmZpZyBhbmQgdGhlbWVzIGZ1bmN0aW9uc1xuUGxlYXNlIHJldHJ5ISI6IkRlaW4gRXhlY3V0b3IgaGF0IG9mZmVuYmFyIGVpbmVuIEZlaGxlciBiZWltIExhZGVuIGRlciBLb25maWd1cmF0aW9ucy0gdW5kIERlc2lnbmZ1bmt0aW9uZW4gZmVzdGdlc3RlbGx0LlxuQml0dGUgdmVyc3VjaGUgZXMgZXJuZXV0ISIsIkludmFsaWQgY29uZmlnIGZpbGUiOiJVbmfDvGx0aWdlIEtvbmZpZ3VyYXRpb25zZGF0ZWkiLCJJbnZhbGlkIGNvbmZpZyBuYW1lLiBVc2UgMeKAkzMyIGNoYXJhY3RlcnMsIG5vIFxcIG9yIC8iOiJVbmfDvGx0aWdlciBLb25maWd1cmF0aW9uc25hbWUuIDHigJMzMiBaZWljaGVuIHZlcndlbmRlbiwga2VpbiBcXCBvZGVyIC8iLCJUb2dnbGUgVUkiOiJVSSB1bXNjaGFsdGVuIiwiQ29uZmlnIFNoYXJlIHN0cmluZyI6IktvbmZpZ3VyYXRpb25zZnJlaWdhYmUtU3RyaW5nIiwiU2F2ZWQgQ29uZmlncyI6Ikdlc3BlaWNoZXJ0ZSBLb25maWd1cmF0aW9uZW4iLCJVc2UgTGVnYWN5IE5vdGlmaWNhdGlvbiB3aW5kb3cgc2l6ZSI6IkFsdGUgR3LDtsOfZSBkZXMgQmVuYWNocmljaHRpZ3VuZ3NmZW5zdGVycyB2ZXJ3ZW5kZW4iLCJMb2FkaW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBmdW5jdGlvbnMsIHdhaXQuLi4iOiJLb25maWd1cmF0aW9ucy0gdW5kIERlc2lnbmZ1bmt0aW9uZW4gd2VyZGVuIGdlbGFkZW4sIGJpdHRlIHdhcnRlbi4uLiIsIk5vIjoiTmVpbiIsIkxvYWQgQ29uZmlnIjoiS29uZmlndXJhdGlvbiBsYWRlbiIsIkJsdXIgUHJvZmlsZSI6IlVuc2Now6RyZmVwcm9maWwiLCJBbmltYXRpb24gU3BlZWRzIjoiQW5pbWF0aW9uc2dlc2Nod2luZGlna2VpdCIsIkV4ZWN1dG9yIHZlcnNpb24iOiJFeGVjdXRvci1WZXJzaW9uIiwiT3RoZXIgU2V0dGluZ3MiOiJXZWl0ZXJlIEVpbnN0ZWxsdW5nZW4iLCJTYXZlIENvbmZpZyI6IktvbmZpZ3VyYXRpb24gc3BlaWNoZXJuIiwiQ29uZmlnIE5hbWUiOiJLb25maWd1cmF0aW9uc25hbWUiLCJFeGVjdXRvciI6IkV4ZWN1dG9yIiwiQXV0byBTYXZlIENvbmZpZyI6IktvbmZpZ3VyYXRpb24gYXV0b21hdGlzY2ggc3BlaWNoZXJuIiwiUmVzdG9yZSBEZWZhdWx0IFRoZW1lcyI6IlN0YW5kYXJkZGVzaWducyB3aWVkZXJoZXJzdGVsbGVuIiwiR28gdG8gVGhlbWUgU2V0dGluZ3MgcGFnZSI6Ilp1IGRlbiBEZXNpZ25laW5zdGVsbHVuZ2VuIiwiVGhlbWUgR2VuZXJhdG9yIjoiRGVzaWduZ2VuZXJhdG9yIiwiU2F2ZWQgVGhlbWVzIjoiR2VzcGVpY2hlcnRlIERlc2lnbnMiLCJMaWJyYXJ5IGV4ZWN1dGlvbnMiOiJCaWJsaW90aGVrc2F1c2bDvGhydW5nZW4iLCJUaGVtZSI6IkRlc2lnbiIsIk90aGVyIjoiV2VpdGVyZSIsIkdvIEJhY2siOiJadXLDvGNrIiwiVG9nZ2xlIEtleWJpbmQgZWRpdGluZyBtb2RlIjoiVGFzdGVuYmVsZWd1bmdzbW9kdXMgdW1zY2hhbHRlbiIsIlVJIERlY29yYXRpb25zIjoiVUktRGVrb3JhdGlvbmVuIiwiTGFuZ3VhZ2UiOiJTcHJhY2hlIiwiT3BlbiBDb25zb2xlIjoiS29uc29sZSDDtmZmbmVuIiwiRW5hYmxlZCI6IkFrdGl2aWVydCIsIkludmFsaWQgc2hhcmUgc3RyaW5nISI6IlVuZ8O8bHRpZ2VyIEZyZWlnYWJlLVN0cmluZyEiLCJQcmVtYWRlIFRoZW1lcyI6IlZvcmdlZmVydGlndGUgRGVzaWducyIsIlVJIE1hc3RlciBWb2x1bWUiOiJVSS1HZXNhbXRsYXV0c3TDpHJrZSIsIkRldmljZSI6IkdlcsOkdCIsIkJhY2tncm91bmQgT3BhY2l0eSI6IkhpbnRlcmdydW5kLURlY2trcmFmdCIsIlRoZW1lIFNoYXJlIHN0cmluZyI6IlRoZW1lbmZyZWlnYWJlLVN0cmluZyIsIlRoZW1lIFN0cmluZyI6IkRlc2lnbi1TdHJpbmciLCJCbHVycyI6IlVuc2Now6RyZmUiLCJSZW1vdmUgU3Ryb2tlcyI6IktvbnR1cmVuIGVudGZlcm5lbiIsIlNoYWRvdyBPcGFjaXR5IjoiU2NoYXR0ZW4tRGVja2tyYWZ0IiwiVXNlIFJhbmRvbSBDb2xvciI6Ilp1ZsOkbGxpZ2UgRmFyYmUgdmVyd2VuZGVuIiwiR28gdG8gQ29uZmlnIFNldHRpbmdzIHBhZ2UiOiJadSBkZW4gS29uZmlndXJhdGlvbnNlaW5zdGVsbHVuZ2VuIiwiSW52YWxpZCB0aGVtZSBmaWxlIjoiVW5nw7xsdGlnZSBUaGVtZW5kYXRlaSIsIkF1dG8gTG9hZCBDb25maWciOiJLb25maWd1cmF0aW9uIGF1dG9tYXRpc2NoIGxhZGVuIiwiVGhlbWUgU2V0dGluZ3MiOiJEZXNpZ25laW5zdGVsbHVuZ2VuIn0sIlBsYWNlaG9sZGVyVGV4dCI6eyJFbnRlciBDb25maWcgbmFtZSI6IktvbmZpZ3VyYXRpb25zbmFtZW4gZWluZ2ViZW4iLCJNYW51YWwgSW5mbyBMYWJlbCBleHRyYSB0ZXh0IjoiWnVzw6R0emxpY2hlciBUZXh0IGbDvHIgZGllIEluZm9sZWlzdGUiLCJFbnRlciBUaGVtZSBuYW1lIjoiVGhlbWVubmFtZW4gZWluZ2ViZW4ifSwiVG9vbHRpcCI6eyI8Yj5OT1QgQUxXQVlTIFdPUktJTkc8L2I+XG5Vc3VhbGx5IGhpZ2ggcXVhbGl0eSByZXF1aXJlZCBmb3IgdGhpcyBmZWF0dXJlIHRvIHdvcmsiOiI8Yj5GVU5LVElPTklFUlQgTklDSFQgSU1NRVI8L2I+XG5Gw7xyIGRpZXNlIEZ1bmt0aW9uIGlzdCBub3JtYWxlcndlaXNlIGVpbmUgaG9oZSBHcmFmaWtxdWFsaXTDpHQgZXJmb3JkZXJsaWNoLiIsIkluIEdyb3VwQm94ZXMgKGxpa2UgdGhpcyBvbmUgdG9nZ2xlIGhlcmUpLCBzaXplIHdvbid0IGNoYW5nZSEiOiJJbiBHcnVwcGVuZmVsZGVybiAod2llIGRpZXNlbSBTY2hhbHRlciBoaWVyKSDDpG5kZXJ0IHNpY2ggZGllIEdyw7bDn2UgbmljaHQhIiwiWW91ciBleGVjdXRvciBkb2VzIG5vdCBzdXBwb3J0IHRoYXQgZnVuY3Rpb24iOiJEZWluZSBBdXNmw7xocnVuZ3N1bWdlYnVuZyB1bnRlcnN0w7x0enQgZGllc2UgRnVua3Rpb24gbmljaHQuIiwiU2hvd3MgbW9iaWxlIGJ1dHRvbiB3aGVuIFVJIGlzIG1pbmltaXplZCI6IlplaWd0IGRpZSBtb2JpbGUgU2NoYWx0ZmzDpGNoZSBhbiwgd2VubiBkaWUgVUkgbWluaW1pZXJ0IGlzdC4iLCJOT1RFOiBQcm9maWxlIGlzIHZpc2libGUgb25seSBpbiBzb21lIHNjcmlwdHMsIHNvIG9mdGVuIHRoYXQgZmVhdHVyZSBkb2VzIG5vdGhpbmchIjoiSElOV0VJUzogRGFzIFByb2ZpbCBpc3QgbnVyIGluIGVpbmlnZW4gU2tyaXB0ZW4gc2ljaHRiYXI7IGjDpHVmaWcgYmV3aXJrdCBkaWVzZSBGdW5rdGlvbiBkYWhlciBuaWNodHMhIn19LCJEaWFsb2cyIjoiTmVpbiIsIktleUJ1dHRvbjUiOiJXaXJkIMO8YmVycHLDvGZ0Li4uIiwiS2V5QnV0dG9uMSI6IlNjaGzDvHNzZWwgYWJydWZlbiIsIktleUJ1dHRvbjYiOiJVbmfDvGx0aWdlciBTY2hsw7xzc2VsIiwiS2V5QnV0dG9uNyI6IkfDvGx0aWdlciBTY2hsw7xzc2VsISIsIktleUJ1dHRvbjMiOiJLb3BpZXJlIGRpZSBVUkwgYXVzIGRlbSBUZXh0ZmVsZCIsIktleUJ1dHRvbjQiOiJTY2hsw7xzc2VsIHByw7xmZW4ifSwiRVMiOnsiS2V5UGxhY2Vob2xkZXIiOiJJbnRyb2R1Y2UgdHUgY2xhdmUgYXF1w60uLi4iLCJLZXlTeXN0ZW1UaXRsZSI6IlNlIHJlcXVpZXJlIHVuYSBjbGF2ZSIsIkRpYWxvZzEiOiJBY2VwdGFyIiwiS2V5QnV0dG9uMiI6IsKhVVJMIGNvcGlhZGEgYWwgcG9ydGFwYXBlbGVzISIsIlNldHRpbmdzIjp7IlRpdGxlIjp7IlRoZW1lcyBSZXN0b3JlZCI6IlRlbWFzIHJlc3RhdXJhZG9zIiwiQ29waWVkIjoiQ29waWFkbyIsIlN1Y2Nlc3MiOiLDiXhpdG8iLCJEZWxldGUgVGhlbWUiOiJFbGltaW5hciB0ZW1hIiwiUmVzdG9yZSBUaGVtZXMiOiJSZXN0YXVyYXIgdGVtYXMiLCJUaGVtZSBFeGlzdHMiOiJFbCB0ZW1hIGV4aXN0ZSIsIkVycm9yIjoiRXJyb3IiLCJDb25maWcgRXhpc3RzIjoiTGEgY29uZmlndXJhY2nDs24gZXhpc3RlIn0sIlZhbHVlcyI6eyJUb3AiOiJBcnJpYmEiLCJSaWdodCI6IkRlcmVjaGEiLCJTdHJva2UiOiJDb250b3JubyIsIkxlZnQiOiJJenF1aWVyZGEiLCJOb25lIjoiTmluZ3VubyJ9LCJUZXh0Ijp7IkVtdWxhdG9yIjoiRW11bGFkb3IiLCJPdXRzaWRlIE91dGxpbmUgZW5hYmxlZCI6IkFjdGl2YXIgY29udG9ybm8gZXh0ZXJpb3IiLCJHbyB0byBPdGhlciBTZXR0aW5ncyBwYWdlIjoiSXIgYSBvdHJvcyBhanVzdGVzIiwiRGVsZXRlIFRoZW1lIjoiRWxpbWluYXIgdGVtYSIsIkJsdXIgSW50ZW5zaXR5IjoiSW50ZW5zaWRhZCBkZWwgZGVzZW5mb3F1ZSIsIk1vZGVybiBUb2dnbGVzIjoiSW50ZXJydXB0b3JlcyBtb2Rlcm5vcyIsIk1haW4gU2V0dGluZ3MiOiJBanVzdGVzIHByaW5jaXBhbGVzIiwiTGlicmFyeSB2ZXJzaW9uIjoiVmVyc2nDs24gZGUgbGEgYmlibGlvdGVjYSIsIkluZm8gTGFiZWwiOiJFdGlxdWV0YSBkZSBpbmZvcm1hY2nDs24iLCJXaW5kb3cgUm91bmQgQ29ybmVyIHJhZGl1cyI6IlJhZGlvIGRlIGxhcyBlc3F1aW5hcyBkZSBsYSB2ZW50YW5hIiwiQmFja2dyb3VuZCBJbWFnZSI6IkltYWdlbiBkZSBmb25kbyIsIlNhdmUgVGhlbWUiOiJHdWFyZGFyIHRlbWEiLCJDb25maWcgJ1NoYXJlZFN0cmluZycgaGFzIGJlZW4gc3VjY2Vzc2Z1bGx5IGxvYWRlZCEiOiLCoUxhIGNvbmZpZ3VyYWNpw7NuIMKrU2hhcmVkU3RyaW5nwrsgc2UgaGEgY2FyZ2FkbyBjb3JyZWN0YW1lbnRlISIsIlRvZ2dsZXMiOiJJbnRlcnJ1cHRvcmVzIiwiTGlnaHQgTW9kZSI6Ik1vZG8gY2xhcm8iLCJGdWxsIFVJLVNpemVkIEJsdXIiOiJEZXNlbmZvcXVlIGRlbCB0YW1hw7FvIGRlIGxhIGludGVyZmF6IiwiQWx3YXlzIFNob3cgTW9iaWxlIEJ1dHRvbiI6Ik1vc3RyYXIgc2llbXByZSBlbCBib3TDs24gbcOzdmlsIiwiQ2xvc2UgVUkiOiJDZXJyYXIgaW50ZXJmYXoiLCJTaG93IEluZm8gTGFiZWwiOiJNb3N0cmFyIGV0aXF1ZXRhIGRlIGluZm9ybWFjacOzbiIsIkNvbmZpZyBTZXR0aW5ncyI6IkFqdXN0ZXMgZGUgY29uZmlndXJhY2nDs24iLCJOb3RpZmljYXRpb25zIERlZmF1bHQgc2lkZSI6IkxhZG8gcHJlZGV0ZXJtaW5hZG8gZGUgbGFzIG5vdGlmaWNhY2lvbmVzIiwiVGhlbWUgRWRpdG9yIjoiRWRpdG9yIGRlIHRlbWFzIiwiVUkgQmx1cnJpbmcgRW5hYmxlZCI6IkRlc2VuZm9xdWUgZGUgaW50ZXJmYXogYWN0aXZhZG8iLCJCbHVyIEJlaGluZCBVSSI6IkRlc2VuZm9jYXIgZGV0csOhcyBkZSBsYSBpbnRlcmZheiIsIkNvcHkgQ29kZSI6IkNvcGlhciBjw7NkaWdvIiwiVG9nZ2xlIFVJIGtleSI6IlRlY2xhIHBhcmEgYWx0ZXJuYXIgbGEgaW50ZXJmYXoiLCJJbWFnZSI6IkltYWdlbiIsIkNoYW5nZSBQcmltYXJ5IENvbG9yIjoiQ2FtYmlhciBjb2xvciBwcmluY2lwYWwiLCJUaGlzIGdvbm5hIHJlc2V0IHlvdXIgY3VycmVudCB0aGVtZSFcbkFyZSB5b3Ugc3VyZSI6IsKhRXN0byByZXN0YWJsZWNlcsOhIHR1IHRlbWEgYWN0dWFsIVxuwr9Fc3TDoXMgc2VndXJvPyIsIkRlbGV0ZSBDb25maWciOiJFbGltaW5hciBjb25maWd1cmFjacOzbiIsIkluZm8gbGFiZWwgZXh0cmEgdGV4dCI6IlRleHRvIGFkaWNpb25hbCBkZSBsYSBldGlxdWV0YSBkZSBpbmZvcm1hY2nDs24iLCJUaGVtZXMgd2l0aCBtYXRjaGluZyBuYW1lcyB3aWxsIGJlIG92ZXJ3cml0dGVuXG5Db250aW51ZT8iOiJMb3MgdGVtYXMgY29uIG5vbWJyZXMgY29pbmNpZGVudGVzIHNlIHNvYnJlc2NyaWJpcsOhbi5cbsK/Q29udGludWFyPyIsIlNob3cgTW9iaWxlIEJ1dHRvbiI6Ik1vc3RyYXIgYm90w7NuIG3Ds3ZpbCIsIkludmFsaWQgY29uZmlnIHNoYXJlIHN0cmluZyEiOiLCoUNhZGVuYSBwYXJhIGNvbXBhcnRpciBjb25maWd1cmFjacOzbiBubyB2w6FsaWRhISIsIk5vdGlmaWNhdGlvbnMiOiJOb3RpZmljYWNpb25lcyIsIlRoZW1lIE1hbmFnZXIiOiJBZG1pbmlzdHJhZG9yIGRlIHRlbWFzIiwiTW9iaWxlIEJ1dHRvbiI6IkJvdMOzbiBtw7N2aWwiLCJPdXRsaW5lcy9OZW9ucyI6IkNvbnRvcm5vcy9OZW9uZXMiLCJTaG93IE1vYmlsZSBCdXR0b24gbmVvbiI6Ik1vc3RyYXIgbmXDs24gZGVsIGJvdMOzbiBtw7N2aWwiLCJOZW9uIFRoaWNrbmVzcyI6Ikdyb3NvciBkZWwgbmXDs24iLCJZZXMiOiJTw60iLCJSb3VuZCBFdmVyeXRoaW5nIjoiUmVkb25kZWFyIHRvZG8iLCJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISI6IsKhVGVtYXMgcHJlZGV0ZXJtaW5hZG9zIHJlc3RhdXJhZG9zIGNvcnJlY3RhbWVudGUhIiwiT3BhY2l0eSI6Ik9wYWNpZGFkIiwiQXV0byBMb2FkIFRoZW1lIjoiQ2FyZ2FyIHRlbWEgYXV0b23DoXRpY2FtZW50ZSIsIkxvYWQgVGhlbWUiOiJDYXJnYXIgdGVtYSIsIkludmFsaWQgdGhlbWUgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIjoiTm9tYnJlIGRlIHRlbWEgbm8gdsOhbGlkby4gVXNhIGRlIDEgYSAzMiBjYXJhY3RlcmVzLCBzaW4gXFwgbmkgLyIsIkNvZGUgY29waWVkIHRvIGNsaXBib2FyZCEiOiLCoUPDs2RpZ28gY29waWFkbyBhbCBwb3J0YXBhcGVsZXMhIiwiU2VsZWN0IGFuIEltYWdlIjoiU2VsZWNjaW9uYXIgdW5hIGltYWdlbiIsIk5lb24gVHlwZSI6IlRpcG8gZGUgbmXDs24iLCJVbmxvY2sgTW91c2UiOiJEZXNibG9xdWVhciByYXTDs24iLCJMYXJnZSBNb2Rlcm4gVG9nZ2xlcyI6IkludGVycnVwdG9yZXMgbW9kZXJub3MgZ3JhbmRlcyIsIlNhdmluZyBjb25maWdzIGFuZCB0aGVtZXMgYXJlIDxiPnVuYXZhaWxhYmxlIGluIHlvdXIgZW52aXJvbm1lbnQ8L2I+ISI6Ikd1YXJkYXIgY29uZmlndXJhY2lvbmVzIHkgdGVtYXMgPGI+bm8gZXN0w6EgZGlzcG9uaWJsZSBlbiB0dSBlbnRvcm5vPC9iPi4iLCJTaGFkb3cgU2l6ZSI6IlRhbWHDsW8gZGUgc29tYnJhIiwiVGhlbWUgTmFtZSI6Ik5vbWJyZSBkZWwgdGVtYSIsIkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiOiJBY3RpdmFyIHRleHRvIGVucmlxdWVjaWRvIHBhcmEgZWwgdGV4dG8gYWRpY2lvbmFsIiwiTG9va3MgbGlrZSB5b3VyIGV4ZWN1dG9yIGV4cGVyaWVuY2VkIGFuIGVycm9yIGxvYWRpbmcgY29uZmlnIGFuZCB0aGVtZXMgZnVuY3Rpb25zXG5QbGVhc2UgcmV0cnkhIjoiUGFyZWNlIHF1ZSB0dSBlamVjdXRvciBlbmNvbnRyw7MgdW4gZXJyb3IgYWwgY2FyZ2FyIGxhcyBmdW5jaW9uZXMgZGUgY29uZmlndXJhY2lvbmVzIHkgdGVtYXMuXG7CoUludMOpbnRhbG8gZGUgbnVldm8hIiwiSW52YWxpZCBjb25maWcgZmlsZSI6IkFyY2hpdm8gZGUgY29uZmlndXJhY2nDs24gbm8gdsOhbGlkbyIsIkludmFsaWQgY29uZmlnIG5hbWUuIFVzZSAx4oCTMzIgY2hhcmFjdGVycywgbm8gXFwgb3IgLyI6Ik5vbWJyZSBkZSBjb25maWd1cmFjacOzbiBubyB2w6FsaWRvLiBVc2EgZGUgMSBhIDMyIGNhcmFjdGVyZXMsIHNpbiBcXCBuaSAvIiwiVG9nZ2xlIFVJIjoiQWx0ZXJuYXIgaW50ZXJmYXoiLCJDb25maWcgU2hhcmUgc3RyaW5nIjoiQ2FkZW5hIHBhcmEgY29tcGFydGlyIGNvbmZpZ3VyYWNpw7NuIiwiU2F2ZWQgQ29uZmlncyI6IkNvbmZpZ3VyYWNpb25lcyBndWFyZGFkYXMiLCJVc2UgTGVnYWN5IE5vdGlmaWNhdGlvbiB3aW5kb3cgc2l6ZSI6IlVzYXIgZWwgdGFtYcOxbyBhbnRpZ3VvIGRlIGxhIHZlbnRhbmEgZGUgbm90aWZpY2FjaW9uZXMiLCJMb2FkaW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBmdW5jdGlvbnMsIHdhaXQuLi4iOiJDYXJnYW5kbyBsYXMgZnVuY2lvbmVzIGRlIGNvbmZpZ3VyYWNpb25lcyB5IHRlbWFzLCBlc3BlcmEuLi4iLCJObyI6Ik5vIiwiTG9hZCBDb25maWciOiJDYXJnYXIgY29uZmlndXJhY2nDs24iLCJCbHVyIFByb2ZpbGUiOiJQZXJmaWwgZGUgZGVzZW5mb3F1ZSIsIkFuaW1hdGlvbiBTcGVlZHMiOiJWZWxvY2lkYWQgZGUgYW5pbWFjacOzbiIsIkV4ZWN1dG9yIHZlcnNpb24iOiJWZXJzacOzbiBkZWwgZWplY3V0b3IiLCJPdGhlciBTZXR0aW5ncyI6Ik90cm9zIGFqdXN0ZXMiLCJTYXZlIENvbmZpZyI6Ikd1YXJkYXIgY29uZmlndXJhY2nDs24iLCJDb25maWcgTmFtZSI6Ik5vbWJyZSBkZSBjb25maWd1cmFjacOzbiIsIkV4ZWN1dG9yIjoiRWplY3V0b3IiLCJBdXRvIFNhdmUgQ29uZmlnIjoiR3VhcmRhciBjb25maWd1cmFjacOzbiBhdXRvbcOhdGljYW1lbnRlIiwiUmVzdG9yZSBEZWZhdWx0IFRoZW1lcyI6IlJlc3RhdXJhciB0ZW1hcyBwcmVkZXRlcm1pbmFkb3MiLCJHbyB0byBUaGVtZSBTZXR0aW5ncyBwYWdlIjoiSXIgYSBsb3MgYWp1c3RlcyBkZWwgdGVtYSIsIlRoZW1lIEdlbmVyYXRvciI6IkdlbmVyYWRvciBkZSB0ZW1hcyIsIlNhdmVkIFRoZW1lcyI6IlRlbWFzIGd1YXJkYWRvcyIsIkxpYnJhcnkgZXhlY3V0aW9ucyI6IkVqZWN1Y2lvbmVzIGRlIGxhIGJpYmxpb3RlY2EiLCJUaGVtZSI6IlRlbWEiLCJPdGhlciI6Ik90cm9zIiwiR28gQmFjayI6IlZvbHZlciIsIlRvZ2dsZSBLZXliaW5kIGVkaXRpbmcgbW9kZSI6IkFsdGVybmFyIG1vZG8gZGUgZWRpY2nDs24gZGUgdGVjbGFzIiwiVUkgRGVjb3JhdGlvbnMiOiJEZWNvcmFjaW9uZXMgZGUgbGEgaW50ZXJmYXoiLCJMYW5ndWFnZSI6IklkaW9tYSIsIk9wZW4gQ29uc29sZSI6IkFicmlyIGNvbnNvbGEiLCJFbmFibGVkIjoiQWN0aXZhZG8iLCJJbnZhbGlkIHNoYXJlIHN0cmluZyEiOiLCoUNhZGVuYSBwYXJhIGNvbXBhcnRpciBubyB2w6FsaWRhISIsIlByZW1hZGUgVGhlbWVzIjoiVGVtYXMgcHJlZGlzZcOxYWRvcyIsIlVJIE1hc3RlciBWb2x1bWUiOiJWb2x1bWVuIHByaW5jaXBhbCBkZSBsYSBpbnRlcmZheiIsIkRldmljZSI6IkRpc3Bvc2l0aXZvIiwiQmFja2dyb3VuZCBPcGFjaXR5IjoiT3BhY2lkYWQgZGVsIGZvbmRvIiwiVGhlbWUgU2hhcmUgc3RyaW5nIjoiQ2FkZW5hIHBhcmEgY29tcGFydGlyIHRlbWEiLCJUaGVtZSBTdHJpbmciOiJDYWRlbmEgZGVsIHRlbWEiLCJCbHVycyI6IkRlc2VuZm9xdWVzIiwiUmVtb3ZlIFN0cm9rZXMiOiJRdWl0YXIgY29udG9ybm9zIiwiU2hhZG93IE9wYWNpdHkiOiJPcGFjaWRhZCBkZSBzb21icmEiLCJVc2UgUmFuZG9tIENvbG9yIjoiVXNhciBjb2xvciBhbGVhdG9yaW8iLCJHbyB0byBDb25maWcgU2V0dGluZ3MgcGFnZSI6IklyIGEgbG9zIGFqdXN0ZXMgZGUgY29uZmlndXJhY2nDs24iLCJJbnZhbGlkIHRoZW1lIGZpbGUiOiJBcmNoaXZvIGRlIHRlbWEgbm8gdsOhbGlkbyIsIkF1dG8gTG9hZCBDb25maWciOiJDYXJnYXIgY29uZmlndXJhY2nDs24gYXV0b23DoXRpY2FtZW50ZSIsIlRoZW1lIFNldHRpbmdzIjoiQWp1c3RlcyBkZWwgdGVtYSJ9LCJQbGFjZWhvbGRlclRleHQiOnsiRW50ZXIgQ29uZmlnIG5hbWUiOiJJbnRyb2R1Y2UgZWwgbm9tYnJlIGRlIGxhIGNvbmZpZ3VyYWNpw7NuIiwiTWFudWFsIEluZm8gTGFiZWwgZXh0cmEgdGV4dCI6IlRleHRvIGFkaWNpb25hbCBtYW51YWwgZGUgbGEgZXRpcXVldGEgZGUgaW5mb3JtYWNpw7NuIiwiRW50ZXIgVGhlbWUgbmFtZSI6IkludHJvZHVjZSBlbCBub21icmUgZGVsIHRlbWEifSwiVG9vbHRpcCI6eyI8Yj5OT1QgQUxXQVlTIFdPUktJTkc8L2I+XG5Vc3VhbGx5IGhpZ2ggcXVhbGl0eSByZXF1aXJlZCBmb3IgdGhpcyBmZWF0dXJlIHRvIHdvcmsiOiI8Yj5OTyBTSUVNUFJFIEZVTkNJT05BPC9iPlxuTm9ybWFsbWVudGUgc2UgcmVxdWllcmUgdW5hIGNhbGlkYWQgZ3LDoWZpY2EgYWx0YS4iLCJJbiBHcm91cEJveGVzIChsaWtlIHRoaXMgb25lIHRvZ2dsZSBoZXJlKSwgc2l6ZSB3b24ndCBjaGFuZ2UhIjoiRW4gbG9zIGdydXBvcyAoY29tbyBlc3RlIGludGVycnVwdG9yKSwgZWwgdGFtYcOxbyBubyBjYW1iaWFyw6EuIiwiWW91ciBleGVjdXRvciBkb2VzIG5vdCBzdXBwb3J0IHRoYXQgZnVuY3Rpb24iOiJUdSBlbnRvcm5vIGRlIGVqZWN1Y2nDs24gbm8gYWRtaXRlIGVzYSBmdW5jacOzbi4iLCJTaG93cyBtb2JpbGUgYnV0dG9uIHdoZW4gVUkgaXMgbWluaW1pemVkIjoiTXVlc3RyYSBlbCBib3TDs24gbcOzdmlsIGN1YW5kbyBsYSBpbnRlcmZheiBlc3TDoSBtaW5pbWl6YWRhLiIsIk5PVEU6IFByb2ZpbGUgaXMgdmlzaWJsZSBvbmx5IGluIHNvbWUgc2NyaXB0cywgc28gb2Z0ZW4gdGhhdCBmZWF0dXJlIGRvZXMgbm90aGluZyEiOiJOT1RBOiBFbCBwZXJmaWwgc29sbyBlcyB2aXNpYmxlIGVuIGFsZ3Vub3Mgc2NyaXB0cywgcG9yIGxvIHF1ZSBlc3RhIGZ1bmNpw7NuIGEgbWVudWRvIG5vIGhhY2UgbmFkYS4ifX0sIkRpYWxvZzIiOiJObyIsIktleUJ1dHRvbjUiOiJDb21wcm9iYW5kby4uLiIsIktleUJ1dHRvbjEiOiJPYnRlbmVyIGNsYXZlIiwiS2V5QnV0dG9uNiI6IkNsYXZlIG5vIHbDoWxpZGEiLCJLZXlCdXR0b243IjoiwqFDbGF2ZSB2w6FsaWRhISIsIktleUJ1dHRvbjMiOiJDb3BpYSBsYSBVUkwgZGVsIGN1YWRybyBkZSB0ZXh0byIsIktleUJ1dHRvbjQiOiJDb21wcm9iYXIgY2xhdmUifSwiRU4iOnsiS2V5UGxhY2Vob2xkZXIiOiJZb3VyIGtleSBoZXJlLi4uIiwiS2V5U3lzdGVtVGl0bGUiOiJLZXkgUmVxdWlyZWQiLCJEaWFsb2cxIjoiT0siLCJLZXlCdXR0b24yIjoiQ29waWVkIHRoZSBVUkwgdG8gQ2xpcGJvYXJkISIsIlNldHRpbmdzIjp7IlRpdGxlIjp7IlRoZW1lcyBSZXN0b3JlZCI6IlRoZW1lcyBSZXN0b3JlZCIsIkNvcGllZCI6IkNvcGllZCIsIlN1Y2Nlc3MiOiJTdWNjZXNzIiwiRGVsZXRlIFRoZW1lIjoiRGVsZXRlIFRoZW1lIiwiUmVzdG9yZSBUaGVtZXMiOiJSZXN0b3JlIFRoZW1lcyIsIlRoZW1lIEV4aXN0cyI6IlRoZW1lIEV4aXN0cyIsIkVycm9yIjoiRXJyb3IiLCJDb25maWcgRXhpc3RzIjoiQ29uZmlnIEV4aXN0cyJ9LCJWYWx1ZXMiOnsiVG9wIjoiVG9wIiwiUmlnaHQiOiJSaWdodCIsIlN0cm9rZSI6IlN0cm9rZSIsIkxlZnQiOiJMZWZ0IiwiTm9uZSI6Ik5vbmUifSwiVGV4dCI6eyJFbXVsYXRvciI6IkVtdWxhdG9yIiwiT3V0c2lkZSBPdXRsaW5lIGVuYWJsZWQiOiJPdXRzaWRlIE91dGxpbmUgZW5hYmxlZCIsIkdvIHRvIE90aGVyIFNldHRpbmdzIHBhZ2UiOiJHbyB0byBPdGhlciBTZXR0aW5ncyBwYWdlIiwiRGVsZXRlIFRoZW1lIjoiRGVsZXRlIFRoZW1lIiwiQmx1ciBJbnRlbnNpdHkiOiJCbHVyIEludGVuc2l0eSIsIk1vZGVybiBUb2dnbGVzIjoiTW9kZXJuIFRvZ2dsZXMiLCJNYWluIFNldHRpbmdzIjoiTWFpbiBTZXR0aW5ncyIsIkxpYnJhcnkgdmVyc2lvbiI6IkxpYnJhcnkgdmVyc2lvbiIsIkluZm8gTGFiZWwiOiJJbmZvIExhYmVsIiwiV2luZG93IFJvdW5kIENvcm5lciByYWRpdXMiOiJXaW5kb3cgUm91bmQgQ29ybmVyIHJhZGl1cyIsIkJhY2tncm91bmQgSW1hZ2UiOiJCYWNrZ3JvdW5kIEltYWdlIiwiU2F2ZSBUaGVtZSI6IlNhdmUgVGhlbWUiLCJDb25maWcgJ1NoYXJlZFN0cmluZycgaGFzIGJlZW4gc3VjY2Vzc2Z1bGx5IGxvYWRlZCEiOiJDb25maWcgJ1NoYXJlZFN0cmluZycgaGFzIGJlZW4gc3VjY2Vzc2Z1bGx5IGxvYWRlZCEiLCJUb2dnbGVzIjoiVG9nZ2xlcyIsIkxpZ2h0IE1vZGUiOiJMaWdodCBNb2RlIiwiRnVsbCBVSS1TaXplZCBCbHVyIjoiRnVsbCBVSS1TaXplZCBCbHVyIiwiQWx3YXlzIFNob3cgTW9iaWxlIEJ1dHRvbiI6IkFsd2F5cyBTaG93IE1vYmlsZSBCdXR0b24iLCJDbG9zZSBVSSI6IkNsb3NlIFVJIiwiU2hvdyBJbmZvIExhYmVsIjoiU2hvdyBJbmZvIExhYmVsIiwiQ29uZmlnIFNldHRpbmdzIjoiQ29uZmlnIFNldHRpbmdzIiwiTm90aWZpY2F0aW9ucyBEZWZhdWx0IHNpZGUiOiJOb3RpZmljYXRpb25zIERlZmF1bHQgc2lkZSIsIlRoZW1lIEVkaXRvciI6IlRoZW1lIEVkaXRvciIsIlVJIEJsdXJyaW5nIEVuYWJsZWQiOiJVSSBCbHVycmluZyBFbmFibGVkIiwiQmx1ciBCZWhpbmQgVUkiOiJCbHVyIEJlaGluZCBVSSIsIkNvcHkgQ29kZSI6IkNvcHkgQ29kZSIsIlRvZ2dsZSBVSSBrZXkiOiJUb2dnbGUgVUkga2V5IiwiSW1hZ2UiOiJJbWFnZSIsIkNoYW5nZSBQcmltYXJ5IENvbG9yIjoiQ2hhbmdlIFByaW1hcnkgQ29sb3IiLCJUaGlzIGdvbm5hIHJlc2V0IHlvdXIgY3VycmVudCB0aGVtZSFcbkFyZSB5b3Ugc3VyZSI6IlRoaXMgZ29ubmEgcmVzZXQgeW91ciBjdXJyZW50IHRoZW1lIVxuQXJlIHlvdSBzdXJlIiwiRGVsZXRlIENvbmZpZyI6IkRlbGV0ZSBDb25maWciLCJJbmZvIGxhYmVsIGV4dHJhIHRleHQiOiJJbmZvIGxhYmVsIGV4dHJhIHRleHQiLCJUaGVtZXMgd2l0aCBtYXRjaGluZyBuYW1lcyB3aWxsIGJlIG92ZXJ3cml0dGVuXG5Db250aW51ZT8iOiJUaGVtZXMgd2l0aCBtYXRjaGluZyBuYW1lcyB3aWxsIGJlIG92ZXJ3cml0dGVuXG5Db250aW51ZT8iLCJTaG93IE1vYmlsZSBCdXR0b24iOiJTaG93IE1vYmlsZSBCdXR0b24iLCJJbnZhbGlkIGNvbmZpZyBzaGFyZSBzdHJpbmchIjoiSW52YWxpZCBjb25maWcgc2hhcmUgc3RyaW5nISIsIk5vdGlmaWNhdGlvbnMiOiJOb3RpZmljYXRpb25zIiwiVGhlbWUgTWFuYWdlciI6IlRoZW1lIE1hbmFnZXIiLCJNb2JpbGUgQnV0dG9uIjoiTW9iaWxlIEJ1dHRvbiIsIk91dGxpbmVzL05lb25zIjoiT3V0bGluZXMvTmVvbnMiLCJTaG93IE1vYmlsZSBCdXR0b24gbmVvbiI6IlNob3cgTW9iaWxlIEJ1dHRvbiBuZW9uIiwiTmVvbiBUaGlja25lc3MiOiJOZW9uIFRoaWNrbmVzcyIsIlllcyI6IlllcyIsIlJvdW5kIEV2ZXJ5dGhpbmciOiJSb3VuZCBFdmVyeXRoaW5nIiwiU3VjY2Vzc2Z1bGx5IHJlc3RvcmVkIHRoZW1lcyEiOiJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISIsIk9wYWNpdHkiOiJPcGFjaXR5IiwiQXV0byBMb2FkIFRoZW1lIjoiQXV0byBMb2FkIFRoZW1lIiwiTG9hZCBUaGVtZSI6IkxvYWQgVGhlbWUiLCJJbnZhbGlkIHRoZW1lIG5hbWUuIFVzZSAx4oCTMzIgY2hhcmFjdGVycywgbm8gXFwgb3IgLyI6IkludmFsaWQgdGhlbWUgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIiwiQ29kZSBjb3BpZWQgdG8gY2xpcGJvYXJkISI6IkNvZGUgY29waWVkIHRvIGNsaXBib2FyZCEiLCJTZWxlY3QgYW4gSW1hZ2UiOiJTZWxlY3QgYW4gSW1hZ2UiLCJOZW9uIFR5cGUiOiJOZW9uIFR5cGUiLCJVbmxvY2sgTW91c2UiOiJVbmxvY2sgTW91c2UiLCJMYXJnZSBNb2Rlcm4gVG9nZ2xlcyI6IkxhcmdlIE1vZGVybiBUb2dnbGVzIiwiU2F2aW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBhcmUgPGI+dW5hdmFpbGFibGUgaW4geW91ciBlbnZpcm9ubWVudDwvYj4hIjoiU2F2aW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBhcmUgPGI+dW5hdmFpbGFibGUgaW4geW91ciBlbnZpcm9ubWVudDwvYj4hIiwiU2hhZG93IFNpemUiOiJTaGFkb3cgU2l6ZSIsIlRoZW1lIE5hbWUiOiJUaGVtZSBOYW1lIiwiRW5hYmxlIFJpY2ggVGV4dCBmb3IgZXh0cmEgdGV4dCI6IkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiLCJMb29rcyBsaWtlIHlvdXIgZXhlY3V0b3IgZXhwZXJpZW5jZWQgYW4gZXJyb3IgbG9hZGluZyBjb25maWcgYW5kIHRoZW1lcyBmdW5jdGlvbnNcblBsZWFzZSByZXRyeSEiOiJMb29rcyBsaWtlIHlvdXIgZXhlY3V0b3IgZXhwZXJpZW5jZWQgYW4gZXJyb3IgbG9hZGluZyBjb25maWcgYW5kIHRoZW1lcyBmdW5jdGlvbnNcblBsZWFzZSByZXRyeSEiLCJJbnZhbGlkIGNvbmZpZyBmaWxlIjoiSW52YWxpZCBjb25maWcgZmlsZSIsIkludmFsaWQgY29uZmlnIG5hbWUuIFVzZSAx4oCTMzIgY2hhcmFjdGVycywgbm8gXFwgb3IgLyI6IkludmFsaWQgY29uZmlnIG5hbWUuIFVzZSAx4oCTMzIgY2hhcmFjdGVycywgbm8gXFwgb3IgLyIsIlRvZ2dsZSBVSSI6IlRvZ2dsZSBVSSIsIkNvbmZpZyBTaGFyZSBzdHJpbmciOiJDb25maWcgU2hhcmUgc3RyaW5nIiwiU2F2ZWQgQ29uZmlncyI6IlNhdmVkIENvbmZpZ3MiLCJVc2UgTGVnYWN5IE5vdGlmaWNhdGlvbiB3aW5kb3cgc2l6ZSI6IlVzZSBMZWdhY3kgTm90aWZpY2F0aW9uIHdpbmRvdyBzaXplIiwiTG9hZGluZyBjb25maWdzIGFuZCB0aGVtZXMgZnVuY3Rpb25zLCB3YWl0Li4uIjoiTG9hZGluZyBjb25maWdzIGFuZCB0aGVtZXMgZnVuY3Rpb25zLCB3YWl0Li4uIiwiTm8iOiJObyIsIkxvYWQgQ29uZmlnIjoiTG9hZCBDb25maWciLCJCbHVyIFByb2ZpbGUiOiJCbHVyIFByb2ZpbGUiLCJBbmltYXRpb24gU3BlZWRzIjoiQW5pbWF0aW9uIFNwZWVkcyIsIkV4ZWN1dG9yIHZlcnNpb24iOiJFeGVjdXRvciB2ZXJzaW9uIiwiT3RoZXIgU2V0dGluZ3MiOiJPdGhlciBTZXR0aW5ncyIsIlNhdmUgQ29uZmlnIjoiU2F2ZSBDb25maWciLCJDb25maWcgTmFtZSI6IkNvbmZpZyBOYW1lIiwiRXhlY3V0b3IiOiJFeGVjdXRvciIsIkF1dG8gU2F2ZSBDb25maWciOiJBdXRvIFNhdmUgQ29uZmlnIiwiUmVzdG9yZSBEZWZhdWx0IFRoZW1lcyI6IlJlc3RvcmUgRGVmYXVsdCBUaGVtZXMiLCJHbyB0byBUaGVtZSBTZXR0aW5ncyBwYWdlIjoiR28gdG8gVGhlbWUgU2V0dGluZ3MgcGFnZSIsIlRoZW1lIEdlbmVyYXRvciI6IlRoZW1lIEdlbmVyYXRvciIsIlNhdmVkIFRoZW1lcyI6IlNhdmVkIFRoZW1lcyIsIkxpYnJhcnkgZXhlY3V0aW9ucyI6IkxpYnJhcnkgZXhlY3V0aW9ucyIsIlRoZW1lIjoiVGhlbWUiLCJPdGhlciI6Ik90aGVyIiwiR28gQmFjayI6IkdvIEJhY2siLCJUb2dnbGUgS2V5YmluZCBlZGl0aW5nIG1vZGUiOiJUb2dnbGUgS2V5YmluZCBlZGl0aW5nIG1vZGUiLCJVSSBEZWNvcmF0aW9ucyI6IlVJIERlY29yYXRpb25zIiwiTGFuZ3VhZ2UiOiJMYW5ndWFnZSIsIk9wZW4gQ29uc29sZSI6Ik9wZW4gQ29uc29sZSIsIkVuYWJsZWQiOiJFbmFibGVkIiwiSW52YWxpZCBzaGFyZSBzdHJpbmchIjoiSW52YWxpZCBzaGFyZSBzdHJpbmchIiwiUHJlbWFkZSBUaGVtZXMiOiJQcmVtYWRlIFRoZW1lcyIsIlVJIE1hc3RlciBWb2x1bWUiOiJVSSBNYXN0ZXIgVm9sdW1lIiwiRGV2aWNlIjoiRGV2aWNlIiwiQmFja2dyb3VuZCBPcGFjaXR5IjoiQmFja2dyb3VuZCBPcGFjaXR5IiwiVGhlbWUgU2hhcmUgc3RyaW5nIjoiVGhlbWUgU2hhcmUgc3RyaW5nIiwiVGhlbWUgU3RyaW5nIjoiVGhlbWUgU3RyaW5nIiwiQmx1cnMiOiJCbHVycyIsIlJlbW92ZSBTdHJva2VzIjoiUmVtb3ZlIFN0cm9rZXMiLCJTaGFkb3cgT3BhY2l0eSI6IlNoYWRvdyBPcGFjaXR5IiwiVXNlIFJhbmRvbSBDb2xvciI6IlVzZSBSYW5kb20gQ29sb3IiLCJHbyB0byBDb25maWcgU2V0dGluZ3MgcGFnZSI6IkdvIHRvIENvbmZpZyBTZXR0aW5ncyBwYWdlIiwiSW52YWxpZCB0aGVtZSBmaWxlIjoiSW52YWxpZCB0aGVtZSBmaWxlIiwiQXV0byBMb2FkIENvbmZpZyI6IkF1dG8gTG9hZCBDb25maWciLCJUaGVtZSBTZXR0aW5ncyI6IlRoZW1lIFNldHRpbmdzIn0sIlBsYWNlaG9sZGVyVGV4dCI6eyJFbnRlciBDb25maWcgbmFtZSI6IkVudGVyIENvbmZpZyBuYW1lIiwiTWFudWFsIEluZm8gTGFiZWwgZXh0cmEgdGV4dCI6Ik1hbnVhbCBJbmZvIExhYmVsIGV4dHJhIHRleHQiLCJFbnRlciBUaGVtZSBuYW1lIjoiRW50ZXIgVGhlbWUgbmFtZSJ9LCJUb29sdGlwIjp7IjxiPk5PVCBBTFdBWVMgV09SS0lORzwvYj5cblVzdWFsbHkgaGlnaCBxdWFsaXR5IHJlcXVpcmVkIGZvciB0aGlzIGZlYXR1cmUgdG8gd29yayI6IjxiPk5PVCBBTFdBWVMgV09SS0lORzwvYj5cblVzdWFsbHkgaGlnaCBxdWFsaXR5IHJlcXVpcmVkIGZvciB0aGlzIGZlYXR1cmUgdG8gd29yayIsIkluIEdyb3VwQm94ZXMgKGxpa2UgdGhpcyBvbmUgdG9nZ2xlIGhlcmUpLCBzaXplIHdvbid0IGNoYW5nZSEiOiJJbiBHcm91cEJveGVzIChsaWtlIHRoaXMgb25lIHRvZ2dsZSBoZXJlKSwgc2l6ZSB3b24ndCBjaGFuZ2UhIiwiWW91ciBleGVjdXRvciBkb2VzIG5vdCBzdXBwb3J0IHRoYXQgZnVuY3Rpb24iOiJZb3VyIGV4ZWN1dG9yIGRvZXMgbm90IHN1cHBvcnQgdGhhdCBmdW5jdGlvbiIsIlNob3dzIG1vYmlsZSBidXR0b24gd2hlbiBVSSBpcyBtaW5pbWl6ZWQiOiJTaG93cyBtb2JpbGUgYnV0dG9uIHdoZW4gVUkgaXMgbWluaW1pemVkIiwiTk9URTogUHJvZmlsZSBpcyB2aXNpYmxlIG9ubHkgaW4gc29tZSBzY3JpcHRzLCBzbyBvZnRlbiB0aGF0IGZlYXR1cmUgZG9lcyBub3RoaW5nISI6Ik5PVEU6IFByb2ZpbGUgaXMgdmlzaWJsZSBvbmx5IGluIHNvbWUgc2NyaXB0cywgc28gb2Z0ZW4gdGhhdCBmZWF0dXJlIGRvZXMgbm90aGluZyEifX0sIkRpYWxvZzIiOiJOTyIsIktleUJ1dHRvbjUiOiJDaGVja2luZy4uLiIsIktleUJ1dHRvbjEiOiJHZXQgS2V5IiwiS2V5QnV0dG9uNiI6IkludmFsaWQgS2V5IiwiS2V5QnV0dG9uNyI6IlZhbGlkIEtleSEiLCJLZXlCdXR0b24zIjoiQ29weSB0aGUgVVJMIGZyb20gdGhlIFRleHQgQm94IiwiS2V5QnV0dG9uNCI6IkNoZWNrIEtleSJ9LCJGUiI6eyJLZXlQbGFjZWhvbGRlciI6IlNhaXNpc3NleiB2b3RyZSBjbMOpIGljaS4uLiIsIktleVN5c3RlbVRpdGxlIjoiQ2zDqSByZXF1aXNlIiwiRGlhbG9nMSI6Ik9LIiwiS2V5QnV0dG9uMiI6IlVSTCBjb3Bpw6llICEiLCJTZXR0aW5ncyI6eyJUaXRsZSI6eyJUaGVtZXMgUmVzdG9yZWQiOiJUaMOobWVzIHJlc3RhdXLDqXMiLCJDb3BpZWQiOiJDb3Bpw6kiLCJTdWNjZXNzIjoiU3VjY8OocyIsIkRlbGV0ZSBUaGVtZSI6IlN1cHByaW1lciBsZSB0aMOobWUiLCJSZXN0b3JlIFRoZW1lcyI6IlJlc3RhdXJlciBsZXMgdGjDqG1lcyIsIlRoZW1lIEV4aXN0cyI6IlRow6htZSBleGlzdGFudCIsIkVycm9yIjoiRXJyZXVyIiwiQ29uZmlnIEV4aXN0cyI6IkNvbmZpZ3VyYXRpb24gZXhpc3RhbnRlIn0sIlZhbHVlcyI6eyJUb3AiOiJIYXV0IiwiUmlnaHQiOiJEcm9pdGUiLCJTdHJva2UiOiJDb250b3VyIiwiTGVmdCI6IkdhdWNoZSIsIk5vbmUiOiJBdWN1biJ9LCJUZXh0Ijp7IkVtdWxhdG9yIjoiw4ltdWxhdGV1ciIsIk91dHNpZGUgT3V0bGluZSBlbmFibGVkIjoiQWN0aXZlciBsZSBjb250b3VyIGV4dMOpcmlldXIiLCJHbyB0byBPdGhlciBTZXR0aW5ncyBwYWdlIjoiQWxsZXIgYXV4IGF1dHJlcyBwYXJhbcOodHJlcyIsIkRlbGV0ZSBUaGVtZSI6IlN1cHByaW1lciBsZSB0aMOobWUiLCJCbHVyIEludGVuc2l0eSI6IkludGVuc2l0w6kgZHUgZmxvdSIsIk1vZGVybiBUb2dnbGVzIjoiSW50ZXJydXB0ZXVycyBtb2Rlcm5lcyIsIk1haW4gU2V0dGluZ3MiOiJQYXJhbcOodHJlcyBwcmluY2lwYXV4IiwiTGlicmFyeSB2ZXJzaW9uIjoiVmVyc2lvbiBkZSBsYSBiaWJsaW90aMOocXVlIiwiSW5mbyBMYWJlbCI6IsOJdGlxdWV0dGUgZOKAmWluZm9ybWF0aW9ucyIsIldpbmRvdyBSb3VuZCBDb3JuZXIgcmFkaXVzIjoiUmF5b24gZGVzIGNvaW5zIGRlIGxhIGZlbsOqdHJlIiwiQmFja2dyb3VuZCBJbWFnZSI6IkltYWdlIGTigJlhcnJpw6hyZS1wbGFuIiwiU2F2ZSBUaGVtZSI6IkVucmVnaXN0cmVyIGxlIHRow6htZSIsIkNvbmZpZyAnU2hhcmVkU3RyaW5nJyBoYXMgYmVlbiBzdWNjZXNzZnVsbHkgbG9hZGVkISI6IkxhIGNvbmZpZ3VyYXRpb24gwqsgU2hhcmVkU3RyaW5nIMK7IGEgw6l0w6kgY2hhcmfDqWUgYXZlYyBzdWNjw6hzICEiLCJUb2dnbGVzIjoiSW50ZXJydXB0ZXVycyIsIkxpZ2h0IE1vZGUiOiJNb2RlIGNsYWlyIiwiRnVsbCBVSS1TaXplZCBCbHVyIjoiRmxvdSDDoCBsYSB0YWlsbGUgZGUgbOKAmWludGVyZmFjZSIsIkFsd2F5cyBTaG93IE1vYmlsZSBCdXR0b24iOiJUb3Vqb3VycyBhZmZpY2hlciBsZSBib3V0b24gbW9iaWxlIiwiQ2xvc2UgVUkiOiJGZXJtZXIgbOKAmWludGVyZmFjZSIsIlNob3cgSW5mbyBMYWJlbCI6IkFmZmljaGVyIGzigJnDqXRpcXVldHRlIGTigJlpbmZvcm1hdGlvbnMiLCJDb25maWcgU2V0dGluZ3MiOiJQYXJhbcOodHJlcyBkZSBjb25maWd1cmF0aW9uIiwiTm90aWZpY2F0aW9ucyBEZWZhdWx0IHNpZGUiOiJDw7R0w6kgcGFyIGTDqWZhdXQgZGVzIG5vdGlmaWNhdGlvbnMiLCJUaGVtZSBFZGl0b3IiOiLDiWRpdGV1ciBkZSB0aMOobWUiLCJVSSBCbHVycmluZyBFbmFibGVkIjoiRmxvdSBkZSBs4oCZaW50ZXJmYWNlIGFjdGl2w6kiLCJCbHVyIEJlaGluZCBVSSI6IkZsb3V0ZXIgZGVycmnDqHJlIGzigJlpbnRlcmZhY2UiLCJDb3B5IENvZGUiOiJDb3BpZXIgbGUgY29kZSIsIlRvZ2dsZSBVSSBrZXkiOiJUb3VjaGUgZGUgYmFzY3VsZSBkZSBs4oCZaW50ZXJmYWNlIiwiSW1hZ2UiOiJJbWFnZSIsIkNoYW5nZSBQcmltYXJ5IENvbG9yIjoiQ2hhbmdlciBsYSBjb3VsZXVyIHByaW5jaXBhbGUiLCJUaGlzIGdvbm5hIHJlc2V0IHlvdXIgY3VycmVudCB0aGVtZSFcbkFyZSB5b3Ugc3VyZSI6IkNlbGEgcsOpaW5pdGlhbGlzZXJhIHZvdHJlIHRow6htZSBhY3R1ZWwgIVxuw4p0ZXMtdm91cyBzw7tyID8iLCJEZWxldGUgQ29uZmlnIjoiU3VwcHJpbWVyIGxhIGNvbmZpZ3VyYXRpb24iLCJJbmZvIGxhYmVsIGV4dHJhIHRleHQiOiJUZXh0ZSBzdXBwbMOpbWVudGFpcmUgZGUgbOKAmcOpdGlxdWV0dGUgZOKAmWluZm9ybWF0aW9ucyIsIlRoZW1lcyB3aXRoIG1hdGNoaW5nIG5hbWVzIHdpbGwgYmUgb3ZlcndyaXR0ZW5cbkNvbnRpbnVlPyI6IkxlcyB0aMOobWVzIHBvcnRhbnQgbGUgbcOqbWUgbm9tIHNlcm9udCByZW1wbGFjw6lzLlxuQ29udGludWVyID8iLCJTaG93IE1vYmlsZSBCdXR0b24iOiJBZmZpY2hlciBsZSBib3V0b24gbW9iaWxlIiwiSW52YWxpZCBjb25maWcgc2hhcmUgc3RyaW5nISI6IkNoYcOubmUgZGUgcGFydGFnZSBkZSBjb25maWd1cmF0aW9uIGludmFsaWRlICEiLCJOb3RpZmljYXRpb25zIjoiTm90aWZpY2F0aW9ucyIsIlRoZW1lIE1hbmFnZXIiOiJHZXN0aW9ubmFpcmUgZGUgdGjDqG1lcyIsIk1vYmlsZSBCdXR0b24iOiJCb3V0b24gbW9iaWxlIiwiT3V0bGluZXMvTmVvbnMiOiJDb250b3Vycy9Ow6lvbnMiLCJTaG93IE1vYmlsZSBCdXR0b24gbmVvbiI6IkFmZmljaGVyIGxlIG7DqW9uIGR1IGJvdXRvbiBtb2JpbGUiLCJOZW9uIFRoaWNrbmVzcyI6IsOJcGFpc3NldXIgZHUgbsOpb24iLCJZZXMiOiJPdWkiLCJSb3VuZCBFdmVyeXRoaW5nIjoiQXJyb25kaXIgdG91cyBsZXMgw6lsw6ltZW50cyIsIlN1Y2Nlc3NmdWxseSByZXN0b3JlZCB0aGVtZXMhIjoiVGjDqG1lcyBwYXIgZMOpZmF1dCByZXN0YXVyw6lzIGF2ZWMgc3VjY8OocyAhIiwiT3BhY2l0eSI6Ik9wYWNpdMOpIiwiQXV0byBMb2FkIFRoZW1lIjoiQ2hhcmdlciBhdXRvbWF0aXF1ZW1lbnQgbGUgdGjDqG1lIiwiTG9hZCBUaGVtZSI6IkNoYXJnZXIgbGUgdGjDqG1lIiwiSW52YWxpZCB0aGVtZSBuYW1lLiBVc2UgMeKAkzMyIGNoYXJhY3RlcnMsIG5vIFxcIG9yIC8iOiJOb20gZGUgdGjDqG1lIGludmFsaWRlLiAxIMOgIDMyIGNhcmFjdMOocmVzLCBzYW5zIFxcIG5pIC8iLCJDb2RlIGNvcGllZCB0byBjbGlwYm9hcmQhIjoiQ29kZSBjb3Bpw6kgZGFucyBsZSBwcmVzc2UtcGFwaWVycyAhIiwiU2VsZWN0IGFuIEltYWdlIjoiU8OpbGVjdGlvbm5lciB1bmUgaW1hZ2UiLCJOZW9uIFR5cGUiOiJUeXBlIGRlIG7DqW9uIiwiVW5sb2NrIE1vdXNlIjoiRMOpdmVycm91aWxsZXIgbGEgc291cmlzIiwiTGFyZ2UgTW9kZXJuIFRvZ2dsZXMiOiJHcmFuZHMgaW50ZXJydXB0ZXVycyBtb2Rlcm5lcyIsIlNhdmluZyBjb25maWdzIGFuZCB0aGVtZXMgYXJlIDxiPnVuYXZhaWxhYmxlIGluIHlvdXIgZW52aXJvbm1lbnQ8L2I+ISI6IkxhIHNhdXZlZ2FyZGUgZGVzIGNvbmZpZ3VyYXRpb25zIGV0IGRlcyB0aMOobWVzIGVzdCA8Yj5pbmRpc3BvbmlibGUgZGFucyB2b3RyZSBlbnZpcm9ubmVtZW50PC9iPiAhIiwiU2hhZG93IFNpemUiOiJUYWlsbGUgZGUgbOKAmW9tYnJlIiwiVGhlbWUgTmFtZSI6Ik5vbSBkdSB0aMOobWUiLCJFbmFibGUgUmljaCBUZXh0IGZvciBleHRyYSB0ZXh0IjoiQWN0aXZlciBsZSB0ZXh0ZSBlbnJpY2hpIHBvdXIgbGUgdGV4dGUgc3VwcGzDqW1lbnRhaXJlIiwiTG9va3MgbGlrZSB5b3VyIGV4ZWN1dG9yIGV4cGVyaWVuY2VkIGFuIGVycm9yIGxvYWRpbmcgY29uZmlnIGFuZCB0aGVtZXMgZnVuY3Rpb25zXG5QbGVhc2UgcmV0cnkhIjoiVW5lIGVycmV1ciBzZW1ibGUgw6p0cmUgc3VydmVudWUgbG9ycyBkdSBjaGFyZ2VtZW50IGRlcyBmb25jdGlvbnMgZGUgY29uZmlndXJhdGlvbiBldCBkZSB0aMOobWUuXG5WZXVpbGxleiByw6llc3NheWVyICEiLCJJbnZhbGlkIGNvbmZpZyBmaWxlIjoiRmljaGllciBkZSBjb25maWd1cmF0aW9uIGludmFsaWRlIiwiSW52YWxpZCBjb25maWcgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIjoiTm9tIGRlIGNvbmZpZ3VyYXRpb24gaW52YWxpZGUuIDEgw6AgMzIgY2FyYWN0w6hyZXMsIHNhbnMgXFwgbmkgLyIsIlRvZ2dsZSBVSSI6IkFmZmljaGVyL21hc3F1ZXIgbOKAmWludGVyZmFjZSIsIkNvbmZpZyBTaGFyZSBzdHJpbmciOiJDaGHDrm5lIGRlIHBhcnRhZ2UgZGUgY29uZmlndXJhdGlvbiIsIlNhdmVkIENvbmZpZ3MiOiJDb25maWd1cmF0aW9ucyBlbnJlZ2lzdHLDqWVzIiwiVXNlIExlZ2FjeSBOb3RpZmljYXRpb24gd2luZG93IHNpemUiOiJVdGlsaXNlciBs4oCZYW5jaWVubmUgdGFpbGxlIGRlIGZlbsOqdHJlIGRlIG5vdGlmaWNhdGlvbiIsIkxvYWRpbmcgY29uZmlncyBhbmQgdGhlbWVzIGZ1bmN0aW9ucywgd2FpdC4uLiI6IkNoYXJnZW1lbnQgZGVzIGZvbmN0aW9ucyBkZSBjb25maWd1cmF0aW9uIGV0IGRlIHRow6htZSwgdmV1aWxsZXogcGF0aWVudGVyLi4uIiwiTm8iOiJOb24iLCJMb2FkIENvbmZpZyI6IkNoYXJnZXIgbGEgY29uZmlndXJhdGlvbiIsIkJsdXIgUHJvZmlsZSI6IlByb2ZpbCBkZSBmbG91IiwiQW5pbWF0aW9uIFNwZWVkcyI6IlZpdGVzc2UgZGVzIGFuaW1hdGlvbnMiLCJFeGVjdXRvciB2ZXJzaW9uIjoiVmVyc2lvbiBkZSBs4oCZZXjDqWN1dGV1ciIsIk90aGVyIFNldHRpbmdzIjoiQXV0cmVzIHBhcmFtw6h0cmVzIiwiU2F2ZSBDb25maWciOiJFbnJlZ2lzdHJlciBsYSBjb25maWd1cmF0aW9uIiwiQ29uZmlnIE5hbWUiOiJOb20gZGUgbGEgY29uZmlndXJhdGlvbiIsIkV4ZWN1dG9yIjoiRXjDqWN1dGV1ciIsIkF1dG8gU2F2ZSBDb25maWciOiJFbnJlZ2lzdHJlciBhdXRvbWF0aXF1ZW1lbnQgbGEgY29uZmlndXJhdGlvbiIsIlJlc3RvcmUgRGVmYXVsdCBUaGVtZXMiOiJSZXN0YXVyZXIgbGVzIHRow6htZXMgcGFyIGTDqWZhdXQiLCJHbyB0byBUaGVtZSBTZXR0aW5ncyBwYWdlIjoiQWxsZXIgYXV4IHBhcmFtw6h0cmVzIGR1IHRow6htZSIsIlRoZW1lIEdlbmVyYXRvciI6IkfDqW7DqXJhdGV1ciBkZSB0aMOobWUiLCJTYXZlZCBUaGVtZXMiOiJUaMOobWVzIGVucmVnaXN0csOpcyIsIkxpYnJhcnkgZXhlY3V0aW9ucyI6IkV4w6ljdXRpb25zIGRlIGxhIGJpYmxpb3Row6hxdWUiLCJUaGVtZSI6IlRow6htZSIsIk90aGVyIjoiQXV0cmVzIiwiR28gQmFjayI6IlJldG91ciIsIlRvZ2dsZSBLZXliaW5kIGVkaXRpbmcgbW9kZSI6IkFjdGl2ZXIgbGUgbW9kZSBkZSBtb2RpZmljYXRpb24gZGVzIHJhY2NvdXJjaXMiLCJVSSBEZWNvcmF0aW9ucyI6IkTDqWNvcmF0aW9ucyBkZSBs4oCZaW50ZXJmYWNlIiwiTGFuZ3VhZ2UiOiJMYW5ndWUiLCJPcGVuIENvbnNvbGUiOiJPdXZyaXIgbGEgY29uc29sZSIsIkVuYWJsZWQiOiJBY3RpdsOpIiwiSW52YWxpZCBzaGFyZSBzdHJpbmchIjoiQ2hhw65uZSBkZSBwYXJ0YWdlIGludmFsaWRlICEiLCJQcmVtYWRlIFRoZW1lcyI6IlRow6htZXMgcHLDqWTDqWZpbmlzIiwiVUkgTWFzdGVyIFZvbHVtZSI6IlZvbHVtZSBwcmluY2lwYWwgZGUgbOKAmWludGVyZmFjZSIsIkRldmljZSI6IkFwcGFyZWlsIiwiQmFja2dyb3VuZCBPcGFjaXR5IjoiT3BhY2l0w6kgZGUgbOKAmWFycmnDqHJlLXBsYW4iLCJUaGVtZSBTaGFyZSBzdHJpbmciOiJDaGHDrm5lIGRlIHBhcnRhZ2UgZHUgdGjDqG1lIiwiVGhlbWUgU3RyaW5nIjoiQ2hhw65uZSBkdSB0aMOobWUiLCJCbHVycyI6IkZsb3VzIiwiUmVtb3ZlIFN0cm9rZXMiOiJTdXBwcmltZXIgbGVzIGNvbnRvdXJzIiwiU2hhZG93IE9wYWNpdHkiOiJPcGFjaXTDqSBkZSBs4oCZb21icmUiLCJVc2UgUmFuZG9tIENvbG9yIjoiVXRpbGlzZXIgdW5lIGNvdWxldXIgYWzDqWF0b2lyZSIsIkdvIHRvIENvbmZpZyBTZXR0aW5ncyBwYWdlIjoiQWxsZXIgYXV4IHBhcmFtw6h0cmVzIGRlIGNvbmZpZ3VyYXRpb24iLCJJbnZhbGlkIHRoZW1lIGZpbGUiOiJGaWNoaWVyIGRlIHRow6htZSBpbnZhbGlkZSIsIkF1dG8gTG9hZCBDb25maWciOiJDaGFyZ2VyIGF1dG9tYXRpcXVlbWVudCBsYSBjb25maWd1cmF0aW9uIiwiVGhlbWUgU2V0dGluZ3MiOiJQYXJhbcOodHJlcyBkdSB0aMOobWUifSwiUGxhY2Vob2xkZXJUZXh0Ijp7IkVudGVyIENvbmZpZyBuYW1lIjoiU2Fpc2lyIGxlIG5vbSBkZSBsYSBjb25maWd1cmF0aW9uIiwiTWFudWFsIEluZm8gTGFiZWwgZXh0cmEgdGV4dCI6IlRleHRlIHN1cHBsw6ltZW50YWlyZSBtYW51ZWwgZGUgbOKAmcOpdGlxdWV0dGUgZOKAmWluZm9ybWF0aW9ucyIsIkVudGVyIFRoZW1lIG5hbWUiOiJTYWlzaXIgbGUgbm9tIGR1IHRow6htZSJ9LCJUb29sdGlwIjp7IjxiPk5PVCBBTFdBWVMgV09SS0lORzwvYj5cblVzdWFsbHkgaGlnaCBxdWFsaXR5IHJlcXVpcmVkIGZvciB0aGlzIGZlYXR1cmUgdG8gd29yayI6IjxiPk5FIEZPTkNUSU9OTkUgUEFTIFRPVUpPVVJTPC9iPlxuVW5lIHF1YWxpdMOpIGdyYXBoaXF1ZSDDqWxldsOpZSBlc3QgZ8OpbsOpcmFsZW1lbnQgbsOpY2Vzc2FpcmUuIiwiSW4gR3JvdXBCb3hlcyAobGlrZSB0aGlzIG9uZSB0b2dnbGUgaGVyZSksIHNpemUgd29uJ3QgY2hhbmdlISI6IkRhbnMgbGVzIGdyb3VwZXMgKGNvbW1lIGNlbHVpLWNpKSwgbGEgdGFpbGxlIG5lIGNoYW5nZXJhIHBhcy4iLCJZb3VyIGV4ZWN1dG9yIGRvZXMgbm90IHN1cHBvcnQgdGhhdCBmdW5jdGlvbiI6IlZvdHJlIGVudmlyb25uZW1lbnQgZOKAmWV4w6ljdXRpb24gbmUgcHJlbmQgcGFzIGVuIGNoYXJnZSBjZXR0ZSBmb25jdGlvbi4iLCJTaG93cyBtb2JpbGUgYnV0dG9uIHdoZW4gVUkgaXMgbWluaW1pemVkIjoiQWZmaWNoZSBsZSBib3V0b24gbW9iaWxlIGxvcnNxdWUgbOKAmWludGVyZmFjZSBlc3QgcsOpZHVpdGUuIiwiTk9URTogUHJvZmlsZSBpcyB2aXNpYmxlIG9ubHkgaW4gc29tZSBzY3JpcHRzLCBzbyBvZnRlbiB0aGF0IGZlYXR1cmUgZG9lcyBub3RoaW5nISI6IlJFTUFSUVVFIDogbGUgcHJvZmlsIG7igJllc3QgdmlzaWJsZSBxdWUgZGFucyBjZXJ0YWlucyBzY3JpcHRzIDsgY2V0dGUgb3B0aW9uIHBldXQgZG9uYyBuZSByaWVuIGZhaXJlLiJ9fSwiRGlhbG9nMiI6Ik5vbiIsIktleUJ1dHRvbjUiOiJWw6lyaWZpY2F0aW9uLi4uIiwiS2V5QnV0dG9uMSI6Ik9idGVuaXIgbGEgY2zDqSIsIktleUJ1dHRvbjYiOiJDbMOpIGludmFsaWRlIiwiS2V5QnV0dG9uNyI6IkNsw6kgdmFsaWRlICEiLCJLZXlCdXR0b24zIjoiQ29waWV6IGzigJlVUkwgZGVwdWlzIGxhIHpvbmUgZGUgdGV4dGUiLCJLZXlCdXR0b240IjoiVsOpcmlmaWVyIGxhIGNsw6kifSwiVUsiOnsiS2V5UGxhY2Vob2xkZXIiOiLQktCy0LXQtNGW0YLRjCDRgdCy0ZbQuSDQutC70Y7RhyDRgtGD0YIuLi4iLCJLZXlTeXN0ZW1UaXRsZSI6ItCf0L7RgtGA0ZbQsdC10L0g0LrQu9GO0YciLCJEaWFsb2cxIjoi0JPQsNGA0LDQt9C0IiwiS2V5QnV0dG9uMiI6IlVSTCDRgdC60L7Qv9GW0LnQvtCy0LDQvdC+ISIsIlNldHRpbmdzIjp7IlZhbHVlcyI6eyJUb3AiOiLQl9Cy0LXRgNGF0YMiLCJSaWdodCI6ItCf0YDQsNCy0L7RgNGD0YciLCJTdHJva2UiOiLQmtC+0L3RgtGD0YAiLCJMZWZ0Ijoi0JvRltCy0L7RgNGD0YciLCJOb25lIjoi0J3QtdC80LDRlCJ9LCJUaXRsZSI6eyJUaGVtZXMgUmVzdG9yZWQiOiLQotC10LzQuCDQstGW0LTQvdC+0LLQu9C10L3QviIsIkNvcGllZCI6ItCh0LrQvtC/0ZbQudC+0LLQsNC90L4iLCJTdWNjZXNzIjoi0KPRgdC/0ZbRhSIsIkRlbGV0ZSBUaGVtZSI6ItCS0LjQtNCw0LvQuNGC0Lgg0YLQtdC80YMiLCJSZXN0b3JlIFRoZW1lcyI6ItCS0ZbQtNC90L7QstC40YLQuCDRgtC10LzQuCIsIlRoZW1lIEV4aXN0cyI6ItCi0LXQvNCwINGW0YHQvdGD0ZQiLCJFcnJvciI6ItCf0L7QvNC40LvQutCwIiwiQ29uZmlnIEV4aXN0cyI6ItCa0L7QvdGE0ZbQs9GD0YDQsNGG0ZbRjyDRltGB0L3Rg9GUIn0sIlRleHQiOnsiRW11bGF0b3IiOiLQldC80YPQu9GP0YLQvtGAIiwiT3V0c2lkZSBPdXRsaW5lIGVuYWJsZWQiOiLQo9Cy0ZbQvNC60L3Rg9GC0Lgg0LfQvtCy0L3RltGI0L3RltC5INC60L7QvdGC0YPRgCIsIkdvIHRvIE90aGVyIFNldHRpbmdzIHBhZ2UiOiLQn9C10YDQtdC50YLQuCDQtNC+INGW0L3RiNC40YUg0L3QsNC70LDRiNGC0YPQstCw0L3RjCIsIkRlbGV0ZSBUaGVtZSI6ItCS0LjQtNCw0LvQuNGC0Lgg0YLQtdC80YMiLCJCbHVyIEludGVuc2l0eSI6ItCG0L3RgtC10L3RgdC40LLQvdGW0YHRgtGMINGA0L7Qt9C80LjRgtGC0Y8iLCJNb2Rlcm4gVG9nZ2xlcyI6ItCh0YPRh9Cw0YHQvdGWINC/0LXRgNC10LzQuNC60LDRh9GWIiwiTWFpbiBTZXR0aW5ncyI6ItCe0YHQvdC+0LLQvdGWINC90LDQu9Cw0YjRgtGD0LLQsNC90L3RjyIsIkxpYnJhcnkgdmVyc2lvbiI6ItCS0LXRgNGB0ZbRjyDQsdGW0LHQu9GW0L7RgtC10LrQuCIsIkluZm8gTGFiZWwiOiLQhtC90YTQvtGA0LzQsNGG0ZbQudC90LAg0LzRltGC0LrQsCIsIldpbmRvdyBSb3VuZCBDb3JuZXIgcmFkaXVzIjoi0KDQsNC00ZbRg9GBINC30LDQvtC60YDRg9Cz0LvQtdC90L3RjyDQutGD0YLRltCyINCy0ZbQutC90LAiLCJCYWNrZ3JvdW5kIEltYWdlIjoi0KTQvtC90L7QstC1INC30L7QsdGA0LDQttC10L3QvdGPIiwiU2F2ZSBUaGVtZSI6ItCX0LHQtdGA0LXQs9GC0Lgg0YLQtdC80YMiLCJDb25maWcgJ1NoYXJlZFN0cmluZycgaGFzIGJlZW4gc3VjY2Vzc2Z1bGx5IGxvYWRlZCEiOiLQmtC+0L3RhNGW0LPRg9GA0LDRhtGW0Y4gwqtTaGFyZWRTdHJpbmfCuyDRg9GB0L/RltGI0L3QviDQt9Cw0LLQsNC90YLQsNC20LXQvdC+ISIsIlRvZ2dsZXMiOiLQn9C10YDQtdC80LjQutCw0YfRliIsIkxpZ2h0IE1vZGUiOiLQodCy0ZbRgtC70LjQuSDRgNC10LbQuNC8IiwiRnVsbCBVSS1TaXplZCBCbHVyIjoi0KDQvtC30LzQuNGC0YLRjyDQt9CwINGA0L7Qt9C80ZbRgNC+0Lwg0ZbQvdGC0LXRgNGE0LXQudGB0YMiLCJBbHdheXMgU2hvdyBNb2JpbGUgQnV0dG9uIjoi0JfQsNCy0LbQtNC4INC/0L7QutCw0LfRg9Cy0LDRgtC4INC80L7QsdGW0LvRjNC90YMg0LrQvdC+0L/QutGDIiwiQ2xvc2UgVUkiOiLQl9Cw0LrRgNC40YLQuCDRltC90YLQtdGA0YTQtdC50YEiLCJTaG93IEluZm8gTGFiZWwiOiLQn9C+0LrQsNC30YPQstCw0YLQuCDRltC90YTQvtGA0LzQsNGG0ZbQudC90YMg0LzRltGC0LrRgyIsIkNvbmZpZyBTZXR0aW5ncyI6ItCd0LDQu9Cw0YjRgtGD0LLQsNC90L3RjyDQutC+0L3RhNGW0LPRg9GA0LDRhtGW0ZciLCJOb3RpZmljYXRpb25zIERlZmF1bHQgc2lkZSI6ItCh0YLQvtGA0L7QvdCwINGB0L/QvtCy0ZbRidC10L3RjCDQt9CwINC30LDQvNC+0LLRh9GD0LLQsNC90L3Rj9C8IiwiVGhlbWUgRWRpdG9yIjoi0KDQtdC00LDQutGC0L7RgCDRgtC10LwiLCJVSSBCbHVycmluZyBFbmFibGVkIjoi0KDQvtC30LzQuNGC0YLRjyDRltC90YLQtdGA0YTQtdC50YHRgyDRg9Cy0ZbQvNC60L3QtdC90L4iLCJCbHVyIEJlaGluZCBVSSI6ItCg0L7Qt9C80LjRgtGC0Y8g0LfQsCDRltC90YLQtdGA0YTQtdC50YHQvtC8IiwiQ29weSBDb2RlIjoi0JrQvtC/0ZbRjtCy0LDRgtC4INC60L7QtCIsIlRvZ2dsZSBVSSBrZXkiOiLQmtC70LDQstGW0YjQsCDQv9C10YDQtdC80LjQutCw0L3QvdGPINGW0L3RgtC10YDRhNC10LnRgdGDIiwiSW1hZ2UiOiLQl9C+0LHRgNCw0LbQtdC90L3RjyIsIkNoYW5nZSBQcmltYXJ5IENvbG9yIjoi0JfQvNGW0L3QuNGC0Lgg0L7RgdC90L7QstC90LjQuSDQutC+0LvRltGAIiwiVGhpcyBnb25uYSByZXNldCB5b3VyIGN1cnJlbnQgdGhlbWUhXG5BcmUgeW91IHN1cmUiOiLQptC1INGB0LrQuNC90LUg0L/QvtGC0L7Rh9C90YMg0YLQtdC80YMhXG7QktC4INCy0L/QtdCy0L3QtdC90ZY/IiwiRGVsZXRlIENvbmZpZyI6ItCS0LjQtNCw0LvQuNGC0Lgg0LrQvtC90YTRltCz0YPRgNCw0YbRltGOIiwiSW5mbyBsYWJlbCBleHRyYSB0ZXh0Ijoi0JTQvtC00LDRgtC60L7QstC40Lkg0YLQtdC60YHRgiDRltC90YTQvtGA0LzQsNGG0ZbQudC90L7RlyDQvNGW0YLQutC4IiwiVGhlbWVzIHdpdGggbWF0Y2hpbmcgbmFtZXMgd2lsbCBiZSBvdmVyd3JpdHRlblxuQ29udGludWU/Ijoi0KLQtdC80Lgg0Lcg0L7QtNC90LDQutC+0LLQuNC80Lgg0L3QsNC30LLQsNC80Lgg0LHRg9C00LUg0L/QtdGA0LXQt9Cw0L/QuNGB0LDQvdC+Llxu0J/RgNC+0LTQvtCy0LbQuNGC0Lg/IiwiU2hvdyBNb2JpbGUgQnV0dG9uIjoi0J/QvtC60LDQt9GD0LLQsNGC0Lgg0LzQvtCx0ZbQu9GM0L3RgyDQutC90L7Qv9C60YMiLCJJbnZhbGlkIGNvbmZpZyBzaGFyZSBzdHJpbmchIjoi0J3QtdC/0YDQuNC/0YPRgdGC0LjQvNC40Lkg0YDRj9C00L7QuiDRgdC/0ZbQu9GM0L3QvtCz0L4g0LTQvtGB0YLRg9C/0YMg0LrQvtC90YTRltCz0YPRgNCw0YbRltGXISIsIk5vdGlmaWNhdGlvbnMiOiLQodC/0L7QstGW0YnQtdC90L3RjyIsIlRoZW1lIE1hbmFnZXIiOiLQnNC10L3QtdC00LbQtdGAINGC0LXQvCIsIk1vYmlsZSBCdXR0b24iOiLQnNC+0LHRltC70YzQvdCwINC60L3QvtC/0LrQsCIsIk91dGxpbmVzL05lb25zIjoi0JrQvtC90YLRg9GA0Lgv0J3QtdC+0L0iLCJTaG93IE1vYmlsZSBCdXR0b24gbmVvbiI6ItCf0L7QutCw0LfRg9Cy0LDRgtC4INC90LXQvtC9INC80L7QsdGW0LvRjNC90L7RlyDQutC90L7Qv9C60LgiLCJOZW9uIFRoaWNrbmVzcyI6ItCi0L7QstGJ0LjQvdCwINC90LXQvtC90YMiLCJZZXMiOiLQotCw0LoiLCJSb3VuZCBFdmVyeXRoaW5nIjoi0JfQsNC+0LrRgNGD0LPQu9C40YLQuCDQstGB0LUiLCJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISI6ItCh0YLQsNC90LTQsNGA0YLQvdGWINGC0LXQvNC4INGD0YHQv9GW0YjQvdC+INCy0ZbQtNC90L7QstC70LXQvdC+ISIsIk9wYWNpdHkiOiLQndC10L/RgNC+0LfQvtGA0ZbRgdGC0YwiLCJBdXRvIExvYWQgVGhlbWUiOiLQkNCy0YLQvtC80LDRgtC40YfQvdC+INC30LDQstCw0L3RgtCw0LbRg9Cy0LDRgtC4INGC0LXQvNGDIiwiTG9hZCBUaGVtZSI6ItCX0LDQstCw0L3RgtCw0LbQuNGC0Lgg0YLQtdC80YMiLCJJbnZhbGlkIHRoZW1lIG5hbWUuIFVzZSAx4oCTMzIgY2hhcmFjdGVycywgbm8gXFwgb3IgLyI6ItCd0LXQv9GA0LjQv9GD0YHRgtC40LzQsCDQvdCw0LfQstCwINGC0LXQvNC4LiAx4oCTMzIg0YHQuNC80LLQvtC70LgsINCx0LXQtyBcXCDRliAvIiwiQ29kZSBjb3BpZWQgdG8gY2xpcGJvYXJkISI6ItCa0L7QtCDRgdC60L7Qv9GW0LnQvtCy0LDQvdC+INC00L4g0LHRg9GE0LXRgNCwINC+0LHQvNGW0L3RgyEiLCJTZWxlY3QgYW4gSW1hZ2UiOiLQktC40LHRgNCw0YLQuCDQt9C+0LHRgNCw0LbQtdC90L3RjyIsIk5lb24gVHlwZSI6ItCi0LjQvyDQvdC10L7QvdGDIiwiVW5sb2NrIE1vdXNlIjoi0KDQvtC30LHQu9C+0LrRg9Cy0LDRgtC4INC80LjRiNGDIiwiTGFyZ2UgTW9kZXJuIFRvZ2dsZXMiOiLQktC10LvQuNC60ZYg0YHRg9GH0LDRgdC90ZYg0L/QtdGA0LXQvNC40LrQsNGH0ZYiLCJTYXZpbmcgY29uZmlncyBhbmQgdGhlbWVzIGFyZSA8Yj51bmF2YWlsYWJsZSBpbiB5b3VyIGVudmlyb25tZW50PC9iPiEiOiLQl9Cx0LXRgNC10LbQtdC90L3RjyDQutC+0L3RhNGW0LPRg9GA0LDRhtGW0Lkg0ZYg0YLQtdC8IDxiPtC90LXQtNC+0YHRgtGD0L/QvdC1INGDINCy0LDRiNC+0LzRgyDRgdC10YDQtdC00L7QstC40YnRljwvYj4hIiwiU2hhZG93IFNpemUiOiLQoNC+0LfQvNGW0YAg0YLRltC90ZYiLCJUaGVtZSBOYW1lIjoi0J3QsNC30LLQsCDRgtC10LzQuCIsIkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiOiLQo9Cy0ZbQvNC60L3Rg9GC0Lgg0YTQvtGA0LzQsNGC0L7QstCw0L3QuNC5INGC0LXQutGB0YIg0LTQu9GPINC00L7QtNCw0YLQutC+0LLQvtCz0L4g0YLQtdC60YHRgtGDIiwiTG9va3MgbGlrZSB5b3VyIGV4ZWN1dG9yIGV4cGVyaWVuY2VkIGFuIGVycm9yIGxvYWRpbmcgY29uZmlnIGFuZCB0aGVtZXMgZnVuY3Rpb25zXG5QbGVhc2UgcmV0cnkhIjoi0KHRhdC+0LbQtSwg0L/RltC0INGH0LDRgSDQt9Cw0LLQsNC90YLQsNC20LXQvdC90Y8g0YTRg9C90LrRhtGW0Lkg0LrQvtC90YTRltCz0YPRgNCw0YbRltC5INGWINGC0LXQvCDRgdGC0LDQu9Cw0YHRjyDQv9C+0LzQuNC70LrQsC5cbtCh0L/RgNC+0LHRg9C50YLQtSDRidC1INGA0LDQtyEiLCJJbnZhbGlkIGNvbmZpZyBmaWxlIjoi0J3QtdC/0YDQuNC/0YPRgdGC0LjQvNC40Lkg0YTQsNC50Lsg0LrQvtC90YTRltCz0YPRgNCw0YbRltGXIiwiSW52YWxpZCBjb25maWcgbmFtZS4gVXNlIDHigJMzMiBjaGFyYWN0ZXJzLCBubyBcXCBvciAvIjoi0J3QtdC/0YDQuNC/0YPRgdGC0LjQvNCwINC90LDQt9Cy0LAg0LrQvtC90YTRltCz0YPRgNCw0YbRltGXLiAx4oCTMzIg0YHQuNC80LLQvtC70LgsINCx0LXQtyBcXCDRliAvIiwiVG9nZ2xlIFVJIjoi0J/QtdGA0LXQvNC60L3Rg9GC0Lgg0ZbQvdGC0LXRgNGE0LXQudGBIiwiQ29uZmlnIFNoYXJlIHN0cmluZyI6ItCg0Y/QtNC+0Log0YHQv9GW0LvRjNC90L7Qs9C+INC00L7RgdGC0YPQv9GDINC60L7QvdGE0ZbQs9GD0YDQsNGG0ZbRlyIsIlNhdmVkIENvbmZpZ3MiOiLQl9Cx0LXRgNC10LbQtdC90ZYg0LrQvtC90YTRltCz0YPRgNCw0YbRltGXIiwiVXNlIExlZ2FjeSBOb3RpZmljYXRpb24gd2luZG93IHNpemUiOiLQktC40LrQvtGA0LjRgdGC0L7QstGD0LLQsNGC0Lgg0YHRgtCw0YDQuNC5INGA0L7Qt9C80ZbRgCDQstGW0LrQvdCwINGB0L/QvtCy0ZbRidC10L3RjCIsIkxvYWRpbmcgY29uZmlncyBhbmQgdGhlbWVzIGZ1bmN0aW9ucywgd2FpdC4uLiI6ItCX0LDQstCw0L3RgtCw0LbQtdC90L3RjyDRhNGD0L3QutGG0ZbQuSDQutC+0L3RhNGW0LPRg9GA0LDRhtGW0Lkg0ZYg0YLQtdC8LCDQt9Cw0YfQtdC60LDQudGC0LUuLi4iLCJObyI6ItCd0ZYiLCJMb2FkIENvbmZpZyI6ItCX0LDQstCw0L3RgtCw0LbQuNGC0Lgg0LrQvtC90YTRltCz0YPRgNCw0YbRltGOIiwiQmx1ciBQcm9maWxlIjoi0J/RgNC+0YTRltC70Ywg0YDQvtC30LzQuNGC0YLRjyIsIkFuaW1hdGlvbiBTcGVlZHMiOiLQqNCy0LjQtNC60ZbRgdGC0Ywg0LDQvdGW0LzQsNGG0ZbRlyIsIkV4ZWN1dG9yIHZlcnNpb24iOiLQktC10YDRgdGW0Y8g0LLQuNC60L7QvdCw0LLRhtGPIiwiT3RoZXIgU2V0dGluZ3MiOiLQhtC90YjRliDQvdCw0LvQsNGI0YLRg9Cy0LDQvdC90Y8iLCJTYXZlIENvbmZpZyI6ItCX0LHQtdGA0LXQs9GC0Lgg0LrQvtC90YTRltCz0YPRgNCw0YbRltGOIiwiQ29uZmlnIE5hbWUiOiLQndCw0LfQstCwINC60L7QvdGE0ZbQs9GD0YDQsNGG0ZbRlyIsIkV4ZWN1dG9yIjoi0JLQuNC60L7QvdCw0LLQtdGG0YwiLCJBdXRvIFNhdmUgQ29uZmlnIjoi0JDQstGC0L7QvNCw0YLQuNGH0L3QviDQt9Cx0LXRgNGW0LPQsNGC0Lgg0LrQvtC90YTRltCz0YPRgNCw0YbRltGOIiwiUmVzdG9yZSBEZWZhdWx0IFRoZW1lcyI6ItCS0ZbQtNC90L7QstC40YLQuCDRgdGC0LDQvdC00LDRgNGC0L3RliDRgtC10LzQuCIsIkdvIHRvIFRoZW1lIFNldHRpbmdzIHBhZ2UiOiLQn9C10YDQtdC50YLQuCDQtNC+INC90LDQu9Cw0YjRgtGD0LLQsNC90Ywg0YLQtdC80LgiLCJUaGVtZSBHZW5lcmF0b3IiOiLQk9C10L3QtdGA0LDRgtC+0YAg0YLQtdC8IiwiU2F2ZWQgVGhlbWVzIjoi0JfQsdC10YDQtdC20LXQvdGWINGC0LXQvNC4IiwiTGlicmFyeSBleGVjdXRpb25zIjoi0JfQsNC/0YPRgdC60Lgg0LHRltCx0LvRltC+0YLQtdC60LgiLCJUaGVtZSI6ItCi0LXQvNCwIiwiT3RoZXIiOiLQhtC90YjQtSIsIkdvIEJhY2siOiLQndCw0LfQsNC0IiwiVG9nZ2xlIEtleWJpbmQgZWRpdGluZyBtb2RlIjoi0J/QtdGA0LXQvNC60L3Rg9GC0Lgg0YDQtdC20LjQvCDRgNC10LTQsNCz0YPQstCw0L3QvdGPINC60LvQsNCy0ZbRiCIsIlVJIERlY29yYXRpb25zIjoi0J7RhNC+0YDQvNC70LXQvdC90Y8g0ZbQvdGC0LXRgNGE0LXQudGB0YMiLCJMYW5ndWFnZSI6ItCc0L7QstCwIiwiT3BlbiBDb25zb2xlIjoi0JLRltC00LrRgNC40YLQuCDQutC+0L3RgdC+0LvRjCIsIkVuYWJsZWQiOiLQo9Cy0ZbQvNC60L3QtdC90L4iLCJJbnZhbGlkIHNoYXJlIHN0cmluZyEiOiLQndC10L/RgNC40L/Rg9GB0YLQuNC80LjQuSDRgNGP0LTQvtC6INGB0L/RltC70YzQvdC+0LPQviDQtNC+0YHRgtGD0L/RgyEiLCJQcmVtYWRlIFRoZW1lcyI6ItCT0L7RgtC+0LLRliDRgtC10LzQuCIsIlVJIE1hc3RlciBWb2x1bWUiOiLQntGB0L3QvtCy0L3QsCDQs9GD0YfQvdGW0YHRgtGMINGW0L3RgtC10YDRhNC10LnRgdGDIiwiRGV2aWNlIjoi0J/RgNC40YHRgtGA0ZbQuSIsIkJhY2tncm91bmQgT3BhY2l0eSI6ItCd0LXQv9GA0L7Qt9C+0YDRltGB0YLRjCDRgtC70LAiLCJUaGVtZSBTaGFyZSBzdHJpbmciOiLQoNGP0LTQvtC6INGB0L/RltC70YzQvdC+0LPQviDQtNC+0YHRgtGD0L/RgyDRgtC10LzQuCIsIlRoZW1lIFN0cmluZyI6ItCg0Y/QtNC+0Log0YLQtdC80LgiLCJCbHVycyI6ItCg0L7Qt9C80LjRgtGC0Y8iLCJSZW1vdmUgU3Ryb2tlcyI6ItCf0YDQuNCx0YDQsNGC0Lgg0LrQvtC90YLRg9GA0LgiLCJTaGFkb3cgT3BhY2l0eSI6ItCd0LXQv9GA0L7Qt9C+0YDRltGB0YLRjCDRgtGW0L3RliIsIlVzZSBSYW5kb20gQ29sb3IiOiLQktC40LrQvtGA0LjRgdGC0L7QstGD0LLQsNGC0Lgg0LLQuNC/0LDQtNC60L7QstC40Lkg0LrQvtC70ZbRgCIsIkdvIHRvIENvbmZpZyBTZXR0aW5ncyBwYWdlIjoi0J/QtdGA0LXQudGC0Lgg0LTQviDQvdCw0LvQsNGI0YLRg9Cy0LDQvdGMINC60L7QvdGE0ZbQs9GD0YDQsNGG0ZbRlyIsIkludmFsaWQgdGhlbWUgZmlsZSI6ItCd0LXQv9GA0LjQv9GD0YHRgtC40LzQuNC5INGE0LDQudC7INGC0LXQvNC4IiwiQXV0byBMb2FkIENvbmZpZyI6ItCQ0LLRgtC+0LzQsNGC0LjRh9C90L4g0LfQsNCy0LDQvdGC0LDQttGD0LLQsNGC0Lgg0LrQvtC90YTRltCz0YPRgNCw0YbRltGOIiwiVGhlbWUgU2V0dGluZ3MiOiLQndCw0LvQsNGI0YLRg9Cy0LDQvdC90Y8g0YLQtdC80LgifSwiUGxhY2Vob2xkZXJUZXh0Ijp7IkVudGVyIENvbmZpZyBuYW1lIjoi0JLQstC10LTRltGC0Ywg0L3QsNC30LLRgyDQutC+0L3RhNGW0LPRg9GA0LDRhtGW0ZciLCJNYW51YWwgSW5mbyBMYWJlbCBleHRyYSB0ZXh0Ijoi0JLQstC10LTRltGC0Ywg0LTQvtC00LDRgtC60L7QstC40Lkg0YLQtdC60YHRgiDRltC90YTQvtGA0LzQsNGG0ZbQudC90L7RlyDQvNGW0YLQutC4IiwiRW50ZXIgVGhlbWUgbmFtZSI6ItCS0LLQtdC00ZbRgtGMINC90LDQt9Cy0YMg0YLQtdC80LgifSwiVG9vbHRpcCI6eyI8Yj5OT1QgQUxXQVlTIFdPUktJTkc8L2I+XG5Vc3VhbGx5IGhpZ2ggcXVhbGl0eSByZXF1aXJlZCBmb3IgdGhpcyBmZWF0dXJlIHRvIHdvcmsiOiI8Yj7Qn9Cg0JDQptCu0IQg0J3QlSDQl9CQ0JLQltCU0Jg8L2I+XG7Ql9Cw0LfQstC40YfQsNC5INC00LvRjyDRhtGW0ZTRlyDRhNGD0L3QutGG0ZbRlyDQv9C+0YLRgNGW0LHQvdCwINCy0LjRgdC+0LrQsCDRj9C60ZbRgdGC0Ywg0LPRgNCw0YTRltC60LguIiwiSW4gR3JvdXBCb3hlcyAobGlrZSB0aGlzIG9uZSB0b2dnbGUgaGVyZSksIHNpemUgd29uJ3QgY2hhbmdlISI6ItCjINCz0YDRg9C/0LDRhSAo0Y/Qui3QvtGCINGG0LXQuSDQv9C10YDQtdC80LjQutCw0YcpINGA0L7Qt9C80ZbRgCDQvdC1INC30LzRltC90LjRgtGM0YHRjy4iLCJZb3VyIGV4ZWN1dG9yIGRvZXMgbm90IHN1cHBvcnQgdGhhdCBmdW5jdGlvbiI6ItCS0LDRiCDQstC40LrQvtC90LDQstC10YbRjCDQvdC1INC/0ZbQtNGC0YDQuNC80YPRlCDRhtGOINGE0YPQvdC60YbRltGOLiIsIlNob3dzIG1vYmlsZSBidXR0b24gd2hlbiBVSSBpcyBtaW5pbWl6ZWQiOiLQn9C+0LrQsNC30YPRlCDQvNC+0LHRltC70YzQvdGDINC60L3QvtC/0LrRgywg0LrQvtC70Lgg0ZbQvdGC0LXRgNGE0LXQudGBINC30LPQvtGA0L3Rg9GC0L4uIiwiTk9URTogUHJvZmlsZSBpcyB2aXNpYmxlIG9ubHkgaW4gc29tZSBzY3JpcHRzLCBzbyBvZnRlbiB0aGF0IGZlYXR1cmUgZG9lcyBub3RoaW5nISI6ItCf0KDQmNCc0IbQotCa0JA6INC/0YDQvtGE0ZbQu9GMINCy0LjQtNC90L4g0LvQuNGI0LUg0LIg0LTQtdGP0LrQuNGFINGB0LrRgNC40L/RgtCw0YUsINGC0L7QvNGDINGG0Y8g0YTRg9C90LrRhtGW0Y8g0YfQsNGB0YLQviDQvdGW0YfQvtCz0L4g0L3QtSDRgNC+0LHQuNGC0YwhIn19LCJEaWFsb2cyIjoi0J3RliIsIktleUJ1dHRvbjUiOiLQn9C10YDQtdCy0ZbRgNC60LAuLi4iLCJLZXlCdXR0b24xIjoi0J7RgtGA0LjQvNCw0YLQuCDQutC70Y7RhyIsIktleUJ1dHRvbjYiOiLQndC10LTRltC50YHQvdC40Lkg0LrQu9GO0YciLCJLZXlCdXR0b243Ijoi0JTRltC50YHQvdC40Lkg0LrQu9GO0YchIiwiS2V5QnV0dG9uMyI6ItCh0LrQvtC/0ZbRjtC50YLQtSBVUkwg0ZbQtyDRgtC10LrRgdGC0L7QstC+0LPQviDQv9C+0LvRjyIsIktleUJ1dHRvbjQiOiLQn9C10YDQtdCy0ZbRgNC40YLQuCDQutC70Y7RhyJ9LCJFSiI6eyJLZXlQbGFjZWhvbGRlciI6IvCflJHinI3vuI/igKYiLCJLZXlTeXN0ZW1UaXRsZSI6IvCflJHinZciLCJEaWFsb2cxIjoi4pyFIiwiS2V5QnV0dG9uMiI6IvCflJfwn5OL4pyFIiwiU2V0dGluZ3MiOnsiVGl0bGUiOnsiVGhlbWVzIFJlc3RvcmVkIjoi8J+OqOKchSIsIkNvcGllZCI6IvCfk4vinIUiLCJTdWNjZXNzIjoi4pyFIiwiRGVsZXRlIFRoZW1lIjoi8J+Xke+4j/CfjqgiLCJSZXN0b3JlIFRoZW1lcyI6IuKGqe+4j/CfjqgiLCJUaGVtZSBFeGlzdHMiOiLwn46o4pqg77iPIiwiRXJyb3IiOiLimqDvuI8iLCJDb25maWcgRXhpc3RzIjoi8J+TgeKaoO+4jyJ9LCJWYWx1ZXMiOnsiVG9wIjoi4qyG77iPIiwiUmlnaHQiOiLinqHvuI8iLCJTdHJva2UiOiLwn5aN77iPIiwiTGVmdCI6IuKshe+4jyIsIk5vbmUiOiLwn5qrIn0sIlRleHQiOnsiRW11bGF0b3IiOiLwn46uIiwiT3V0c2lkZSBPdXRsaW5lIGVuYWJsZWQiOiLirZXinIUiLCJHbyB0byBPdGhlciBTZXR0aW5ncyBwYWdlIjoi4p6h77iP4pqZ77iP4ouvIiwiRGVsZXRlIFRoZW1lIjoi8J+Xke+4j/CfjqgiLCJCbHVyIEludGVuc2l0eSI6IvCfjKvvuI/wn5OKIiwiTW9kZXJuIFRvZ2dsZXMiOiLwn5SY4pyoIiwiTWFpbiBTZXR0aW5ncyI6IuKame+4j/Cfj6AiLCJMaWJyYXJ5IHZlcnNpb24iOiLwn5Oa8J+UoiIsIkluZm8gTGFiZWwiOiLihLnvuI/wn4+377iPIiwiV2luZG93IFJvdW5kIENvcm5lciByYWRpdXMiOiLwn6qf4pec8J+TjyIsIkJhY2tncm91bmQgSW1hZ2UiOiLwn5a877iPIiwiU2F2ZSBUaGVtZSI6IvCfkr7wn46o4qyG77iPIiwiQ29uZmlnICdTaGFyZWRTdHJpbmcnIGhhcyBiZWVuIHN1Y2Nlc3NmdWxseSBsb2FkZWQhIjoi8J+TgSDigJhTaGFyZWRTdHJpbmfigJkg4pyF4qyH77iPIiwiVG9nZ2xlcyI6IvCflJgiLCJMaWdodCBNb2RlIjoi4piA77iPIiwiRnVsbCBVSS1TaXplZCBCbHVyIjoi8J+Mq++4j/Cfqp8iLCJBbHdheXMgU2hvdyBNb2JpbGUgQnV0dG9uIjoi8J+TseKZvu+4jyIsIkNsb3NlIFVJIjoi4pyW77iP8J+qnyIsIlNob3cgSW5mbyBMYWJlbCI6IvCfkYHvuI/ihLnvuI8iLCJDb25maWcgU2V0dGluZ3MiOiLimpnvuI/wn5OBIiwiTm90aWZpY2F0aW9ucyBEZWZhdWx0IHNpZGUiOiLwn5SU4oaU77iPIiwiVGhlbWUgRWRpdG9yIjoi8J+OqOKcj++4jyIsIlVJIEJsdXJyaW5nIEVuYWJsZWQiOiLwn4yr77iP4pyFIiwiQmx1ciBCZWhpbmQgVUkiOiLwn4yr77iP4qyF77iP8J+qnyIsIkNvcHkgQ29kZSI6IvCfk4vwn5K7IiwiVG9nZ2xlIFVJIGtleSI6IvCflITwn6qf4oyo77iPIiwiSW1hZ2UiOiLwn5a877iPIiwiQ2hhbmdlIFByaW1hcnkgQ29sb3IiOiLwn46o8J+UhCIsIlRoaXMgZ29ubmEgcmVzZXQgeW91ciBjdXJyZW50IHRoZW1lIVxuQXJlIHlvdSBzdXJlIjoi8J+OqOKGqe+4j+KaoO+4j1xu4p2TIiwiRGVsZXRlIENvbmZpZyI6IvCfl5HvuI/wn5OBIiwiSW5mbyBsYWJlbCBleHRyYSB0ZXh0Ijoi4oS577iP8J+Pt++4j+KelfCflKQiLCJUaGVtZXMgd2l0aCBtYXRjaGluZyBuYW1lcyB3aWxsIGJlIG92ZXJ3cml0dGVuXG5Db250aW51ZT8iOiLwn46o8J+TneKaoO+4j1xu4p6h77iP4p2TIiwiU2hvdyBNb2JpbGUgQnV0dG9uIjoi8J+TsfCfkYHvuI8iLCJJbnZhbGlkIGNvbmZpZyBzaGFyZSBzdHJpbmchIjoi8J+TgfCflJfinYwiLCJOb3RpZmljYXRpb25zIjoi8J+UlCIsIlRoZW1lIE1hbmFnZXIiOiLwn46o8J+boO+4jyIsIk1vYmlsZSBCdXR0b24iOiLwn5Ox8J+UmCIsIk91dGxpbmVzL05lb25zIjoi4pyo8J+Wje+4jyIsIlNob3cgTW9iaWxlIEJ1dHRvbiBuZW9uIjoi8J+TsfCfkqEiLCJOZW9uIFRoaWNrbmVzcyI6IvCfkqHwn5OPIiwiWWVzIjoi4pyFIiwiUm91bmQgRXZlcnl0aGluZyI6IuKtlfCflIQiLCJTdWNjZXNzZnVsbHkgcmVzdG9yZWQgdGhlbWVzISI6IvCfjqjihqnvuI/inIUiLCJPcGFjaXR5Ijoi8J+UmCIsIkF1dG8gTG9hZCBUaGVtZSI6IvCflITwn46oIiwiTG9hZCBUaGVtZSI6IvCfjqjwn5OlIiwiSW52YWxpZCB0aGVtZSBuYW1lLiBVc2UgMeKAkzMyIGNoYXJhY3RlcnMsIG5vIFxcIG9yIC8iOiLwn46o8J+Pt++4j+KdjCAoMeKAkzMyIPCflKQgwrcg8J+aqyBcXCAvKSIsIkNvZGUgY29waWVkIHRvIGNsaXBib2FyZCEiOiLwn5K78J+Ti+KchSIsIlNlbGVjdCBhbiBJbWFnZSI6IvCflrzvuI/wn5SNIiwiTmVvbiBUeXBlIjoi8J+SofCfj7fvuI8iLCJVbmxvY2sgTW91c2UiOiLwn5ax77iP8J+UkyIsIkxhcmdlIE1vZGVybiBUb2dnbGVzIjoi8J+UmPCflI0iLCJTYXZpbmcgY29uZmlncyBhbmQgdGhlbWVzIGFyZSA8Yj51bmF2YWlsYWJsZSBpbiB5b3VyIGVudmlyb25tZW50PC9iPiEiOiLwn5K+8J+TgfCfjqggPGI+8J+aqzwvYj4hIiwiU2hhZG93IFNpemUiOiLwn4yR8J+TjyIsIlRoZW1lIE5hbWUiOiLwn46o8J+Pt++4jyIsIkVuYWJsZSBSaWNoIFRleHQgZm9yIGV4dHJhIHRleHQiOiLwn5Sk4pyo4pyFIiwiTG9va3MgbGlrZSB5b3VyIGV4ZWN1dG9yIGV4cGVyaWVuY2VkIGFuIGVycm9yIGxvYWRpbmcgY29uZmlnIGFuZCB0aGVtZXMgZnVuY3Rpb25zXG5QbGVhc2UgcmV0cnkhIjoi4pqg77iP4pqZ77iP8J+TgfCfjqhcbvCflITinZciLCJJbnZhbGlkIGNvbmZpZyBmaWxlIjoi8J+TgfCfk4TinYwiLCJJbnZhbGlkIGNvbmZpZyBuYW1lLiBVc2UgMeKAkzMyIGNoYXJhY3RlcnMsIG5vIFxcIG9yIC8iOiLwn5OB8J+Pt++4j+KdjCAoMeKAkzMyIPCflKQgwrcg8J+aqyBcXCAvKSIsIlRvZ2dsZSBVSSI6IvCflITwn6qfIiwiQ29uZmlnIFNoYXJlIHN0cmluZyI6IvCfk4Hwn5SXIiwiU2F2ZWQgQ29uZmlncyI6IvCfkr7wn5OBIiwiVXNlIExlZ2FjeSBOb3RpZmljYXRpb24gd2luZG93IHNpemUiOiLwn5SU8J+qn/Cfk5AiLCJMb2FkaW5nIGNvbmZpZ3MgYW5kIHRoZW1lcyBmdW5jdGlvbnMsIHdhaXQuLi4iOiLwn5OC4pqZ77iP8J+OqCDij7PigKYiLCJObyI6IuKdjCIsIkxvYWQgQ29uZmlnIjoi8J+TguKsh++4jyIsIkJsdXIgUHJvZmlsZSI6IvCfjKvvuI/wn5GkIiwiQW5pbWF0aW9uIFNwZWVkcyI6IvCfjp7vuI/imqEiLCJFeGVjdXRvciB2ZXJzaW9uIjoi4pqZ77iP8J+UoiIsIk90aGVyIFNldHRpbmdzIjoi4pqZ77iP4ouvIiwiU2F2ZSBDb25maWciOiLwn5K+8J+TgeKshu+4jyIsIkNvbmZpZyBOYW1lIjoi8J+TgfCfj7fvuI8iLCJFeGVjdXRvciI6IuKame+4j+KWtu+4jyIsIkF1dG8gU2F2ZSBDb25maWciOiLwn5SE8J+SviIsIlJlc3RvcmUgRGVmYXVsdCBUaGVtZXMiOiLihqnvuI/wn46oIiwiR28gdG8gVGhlbWUgU2V0dGluZ3MgcGFnZSI6IuKeoe+4j+Kame+4j/CfjqgiLCJUaGVtZSBHZW5lcmF0b3IiOiLwn46o4pyoIiwiU2F2ZWQgVGhlbWVzIjoi8J+SvvCfjqgiLCJMaWJyYXJ5IGV4ZWN1dGlvbnMiOiLwn5Oa4pa277iPIiwiVGhlbWUiOiLwn46oIiwiT3RoZXIiOiLii68iLCJHbyBCYWNrIjoi4qyF77iPIiwiVG9nZ2xlIEtleWJpbmQgZWRpdGluZyBtb2RlIjoi4oyo77iP8J+UhCIsIlVJIERlY29yYXRpb25zIjoi8J+qhPCfqp8iLCJMYW5ndWFnZSI6IvCfjJAiLCJPcGVuIENvbnNvbGUiOiLwn5al77iP4oaX77iPIiwiRW5hYmxlZCI6IuKchSIsIkludmFsaWQgc2hhcmUgc3RyaW5nISI6IvCflJfinYwiLCJQcmVtYWRlIFRoZW1lcyI6IvCfjqjinKjwn5OaIiwiVUkgTWFzdGVyIFZvbHVtZSI6IvCflIrwn46a77iPIiwiRGV2aWNlIjoi8J+TsfCfkrsiLCJCYWNrZ3JvdW5kIE9wYWNpdHkiOiLwn5a877iP8J+UmCIsIlRoZW1lIFNoYXJlIHN0cmluZyI6IvCfjqjwn5SXIiwiVGhlbWUgU3RyaW5nIjoi8J+OqPCflKQiLCJCbHVycyI6IvCfjKvvuI8iLCJSZW1vdmUgU3Ryb2tlcyI6IuKeluKclu+4jyIsIlNoYWRvdyBPcGFjaXR5Ijoi8J+MkfCflJgiLCJVc2UgUmFuZG9tIENvbG9yIjoi8J+OsvCfjqgiLCJHbyB0byBDb25maWcgU2V0dGluZ3MgcGFnZSI6IuKeoe+4j+Kame+4j/Cfk4EiLCJJbnZhbGlkIHRoZW1lIGZpbGUiOiLwn46o8J+ThOKdjCIsIkF1dG8gTG9hZCBDb25maWciOiLwn5SE8J+TgiIsIlRoZW1lIFNldHRpbmdzIjoi4pqZ77iP8J+OqCJ9LCJQbGFjZWhvbGRlclRleHQiOnsiRW50ZXIgQ29uZmlnIG5hbWUiOiLwn5OB4pyN77iPIiwiTWFudWFsIEluZm8gTGFiZWwgZXh0cmEgdGV4dCI6IuKEue+4j/Cfj7fvuI/inpXinI3vuI8iLCJFbnRlciBUaGVtZSBuYW1lIjoi8J+OqOKcje+4jyJ9LCJUb29sdGlwIjp7IjxiPk5PVCBBTFdBWVMgV09SS0lORzwvYj5cblVzdWFsbHkgaGlnaCBxdWFsaXR5IHJlcXVpcmVkIGZvciB0aGlzIGZlYXR1cmUgdG8gd29yayI6IjxiPuKaoO+4j/Cfmqvwn5SBPC9iPlxu8J+OqPCflJ3wn5ug77iPIiwiSW4gR3JvdXBCb3hlcyAobGlrZSB0aGlzIG9uZSB0b2dnbGUgaGVyZSksIHNpemUgd29uJ3QgY2hhbmdlISI6IvCfk6bihLnvuI/ihpTvuI/wn5qrIiwiWW91ciBleGVjdXRvciBkb2VzIG5vdCBzdXBwb3J0IHRoYXQgZnVuY3Rpb24iOiLimpnvuI/wn5qr8J+knfCfk4wiLCJTaG93cyBtb2JpbGUgYnV0dG9uIHdoZW4gVUkgaXMgbWluaW1pemVkIjoi8J+qn+KeluKeoe+4j/Cfk7Hwn5SY8J+Rge+4jyIsIk5PVEU6IFByb2ZpbGUgaXMgdmlzaWJsZSBvbmx5IGluIHNvbWUgc2NyaXB0cywgc28gb2Z0ZW4gdGhhdCBmZWF0dXJlIGRvZXMgbm90aGluZyEiOiLihLnvuI/wn5Gk8J+Rge+4j+KaoO+4j/Cfk5zigKbwn5qr4pqZ77iPIn19LCJEaWFsb2cyIjoi4p2MIiwiS2V5QnV0dG9uNSI6IvCflI3ij7MiLCJLZXlCdXR0b24xIjoi8J+UkeKsh++4jyIsIktleUJ1dHRvbjYiOiLwn5SR4p2MIiwiS2V5QnV0dG9uNyI6IvCflJHinIUiLCJLZXlCdXR0b24zIjoi8J+Ul/Cfk4Twn5OLIiwiS2V5QnV0dG9uNCI6IvCflJHwn5SNIn19]===]
+-- base64, because some executors might convert special symbols into some bs
+
+local rf, wf = getfenv().readfile, getfenv().writefile
+local succ = false
+
+local neededURL = "https://raw.githubusercontent.com/Its-Kawi/Fire-Library/refs/heads/main/Files/Translations/Full.raw"
+local http = game:GetService("HttpService")
+local bts = buffer.tostring
+local bfs = buffer.fromstring
+local ecs = game:GetService("EncodingService")
+
+local function tryHttpGet()
+    return game:HttpGet(neededURL)
+end
+
+local function httpG()
+    local s, r = pcall(tryHttpGet)
+    if s then
+        local s, d = pcall(http.JSONDecode, http, r)
+        if s then
+            succ = true
+            data = d
+            wf("FireLibrary/Cache/Translations.raw")
+        end
+    end
+end
+
+if rf and wf then
+    local s, gottenFile = pcall(rf, "FireLibrary/Cache/Translations.raw")
+    if s then
+        local s, d = pcall(http.JSONDecode, http, gottenFile)
+        if s then
+            succ = true
+            data = d
+        end
+    end
     
-    RU = {
-        Dialog1 = "ОК",
-        Dialog2 = "Нет",
+    if not succ then
+        local req = getfenv().request
+        local newData
         
-        KeySystemTitle = "Нужен Ключ",
-        KeyPlaceholder = "Ваш Ключ...",
-        
-        KeyButton1 = "Получить Ключ",
-        KeyButton2 = "Ссылка скопирована!",
-        KeyButton3 = "Скопируйте ссылку из Текстового Поля",
-        KeyButton4 = "Проверить Ключ",
-        KeyButton5 = "Проверка...",
-        KeyButton6 = "Неверный Ключ",
-        KeyButton7 = "Верный Ключ!"
-    }
-}
+        if req then
+            local s, r = pcall(req, { Url = neededURL, Method = "GET" })
+            s = s and (r.Success or r.StatusCode < 300)
+            
+            if not s then
+                local s, r = pcall(tryHttpGet)
+                if s then
+                    httpG()
+                end
+            end
+        else
+            httpG()
+        end
+    end
+end
+
+if not succ then
+    data = http:JSONDecode(bts(ecs:Base64Decode(bfs(data))))
+end    
 
 local getmetatable = getmetatable
 local typeof = typeof or type
 local freeze = table and table.freeze or function(...) return ... end
-local freeze = function(...)
-    freeze(...)
-    return ...
-end
 
 local function addF(self, value)
     if getmetatable(value) == "Translator" then
         self, value = value, self
     end
-    
+
     if typeof(value) == "string" then
         value = { Text = value }
     end
-    
+
     for i, v in self do
-        print(value[i], i, v)
         if value[i] == nil then
+            print(v)
             value[i] = v
         end
     end
@@ -12806,7 +13119,7 @@ return setmetatable(data, freeze({ __add = function(self, value)
             t = newT
             self[i] = t
         end
-        
+
         if typeof(t) == "table" then
             t += v
         end
@@ -12825,7 +13138,7 @@ return function(lib)
     
     local window = lib:Window({
         Text = "Apex",
-        Translations = { RU = "Окно-Пример" } + lib.Translate,
+        Translations = lib.Translate + { RU = "Окно-Пример", JA = "LOL", EN = "Apex", LO = "LMAO" },
         ThemeString = "ZzZgStv0PYYAQBFAg0JrhGAeSaOgpsxEFQEJgxQqQDDBnsbkW3EdeqDmVGBCj25QqQVWI3AvL5MHTdxB5aYNwDHUAxNpRy9U0jrVyMPjQnXjucXxXMu6cErgHSlTfuXQAACoYazdDFGQwAETbl7ZOj2y7xYskg31uWV0WdvECYBKQhEYMzOQO0eNDISFcHmLwjrZJSYiKFGQqQMeAs3Vwoo7QqQIhHQDYOOYg7FuJCVHo6pE",
         Keybind = Enum.KeyCode.RightShift,
         UserProfile = true,
@@ -13057,16 +13370,42 @@ local function newEffect(effectName, options)
 end
 
 local cursorProxyData = { }
+local maxBit32 = (2 ^ 31) - 1
+local biggestPriority = -maxBit32 - 1
+local activeQueue : { [number]: { } } = { }
+
+local function updateBiggestPriority()
+    local biggest = -maxBit32 - 1
+    for priority, queue in activeQueue do
+        if #queue > 0 then
+            biggest = max(biggest, priority)
+        end
+    end
+
+    biggestPriority = biggest
+end
+
 local CursorBase = {
-    Destroy = function(self)
-        local self = cursorProxyData[self]
-        if not self then return end
+    Destroy = function(proxy)
+        local data = cursorProxyData[proxy]
+        if not data then return end
 
-        self.Frame:Destroy()
-        self.Active = false
-        self.Destroyed = true
+        local queue = activeQueue[data._Priority]
+        if queue then
+            local index = find(queue, proxy)
+            if index then
+                remove(queue, index)
+            end
+            if #queue == 0 then
+                activeQueue[data._Priority] = nil
+            end
+        end
 
-        cursorProxyData[self] = nil
+        data.Active = false
+        data.Destroyed = true
+        data.Frame:Destroy()
+        cursorProxyData[proxy] = nil
+        updateBiggestPriority()
     end
 }
 
@@ -13084,10 +13423,6 @@ for i, v in EFFECTS do
     end
 end
 
-local biggestPriority = 0
-local maxBit32 = (2 ^ 31) - 1
-
-local activeQueue : { [number]: { } } = { }
 local cursorBase = {
     __index = function(self, index)
         local self = cursorProxyData[self]
@@ -13100,60 +13435,62 @@ local cursorBase = {
     end,
     __metatable = "Editable Cursor",
     __tostring = "Cursor",
-    __newindex = function(self, index, value)
-        self = cursorProxyData[self]
-        if not self then return end
+    __newindex = function(proxy, index, value)
+        local data = cursorProxyData[proxy]
+        if not data then return end
 
-        local isPriority = index == "Priority"
-        local isActive = index == "Active"
+        if index == "Priority" then
+            local oldPriority = data._Priority
+            local newPriority = clamp(value, -maxBit32, maxBit32)
+            data.Priority = newPriority
 
-        if isActive and self.Destroyed then value = false end
-        self[index] = isPriority and clamp(value, -maxBit32, maxBit32) or value
-
-        local myQueue, me
-        if isPriority or isActive and not value then
-            local old = self._Priority
-            self._Priority = isPriority and clamp(value, -maxBit32, maxBit32) or self.Priority
-
-            myQueue = activeQueue[old]
-            if myQueue then
-                me = find(myQueue, self)
-                if me then
-                    remove(myQueue, me)
+            if data.Active then
+                local oldQueue = activeQueue[oldPriority]
+                if oldQueue then
+                    local oldIndex = find(oldQueue, proxy)
+                    if oldIndex then remove(oldQueue, oldIndex) end
+                    if #oldQueue == 0 then activeQueue[oldPriority] = nil end
                 end
 
-                if #myQueue == 0 then
-                    activeQueue[old] = nil
+                local newQueue = activeQueue[newPriority] or { }
+                activeQueue[newPriority] = newQueue
+                local existing = find(newQueue, proxy)
+                if existing then remove(newQueue, existing) end
+                insert(newQueue, 1, proxy)
+            end
+
+            data._Priority = newPriority
+        elseif index == "Active" then
+            local active = not not value and not data.Destroyed
+            data.Active = active
+
+            if active then
+                local priority = data.Priority
+                local queue = activeQueue[priority] or { }
+                activeQueue[priority] = queue
+                local existing = find(queue, proxy)
+                if existing then remove(queue, existing) end
+                insert(queue, 1, proxy)
+                data._Priority = priority
+            else
+                local oldQueue = activeQueue[data._Priority]
+                if oldQueue then
+                    local oldIndex = find(oldQueue, proxy)
+                    if oldIndex then remove(oldQueue, oldIndex) end
+                    if #oldQueue == 0 then activeQueue[data._Priority] = nil end
                 end
+                data.Frame.Visible = false
             end
+        else
+            data[index] = value
         end
 
-        if isActive and value then
-            local priority = self.Priority
-
-            myQueue = activeQueue[priority] or { }
-            activeQueue[priority] = myQueue
-
-            me = find(myQueue, self)
-            if me then
-                remove(myQueue, me)
-            end
-
-            insert(myQueue, 1, self)
-        end
-
-        local biggest = -maxBit32 - 1
-        for priority in activeQueue do
-            biggest = max(biggest, priority)
-        end
-
-        if not self.Active then
-            self.Frame.Visible = false
+        if index == "Priority" or index == "Active" then
+            updateBiggestPriority()
         end
     end
 }
 
-local cursors = { }
 local cursorLib = {
     new = function(effects)
         local newCursor = cursorDefault:Clone()
@@ -13176,6 +13513,7 @@ local cursorLib = {
             Effects = effects or { },
 
             Frame = newCursor,
+            CursorImage = newCursor:FindFirstChildOfClass("ImageLabel"),
             Color = c3n(1, 1, 1),
 
             Image = "",
@@ -13187,7 +13525,6 @@ local cursorLib = {
             meta[i] = v
         end
 
-        insert(cursors, proxy)
 
         local effects = proxy.Effects
         for i = #effects, 1, -1 do
@@ -13253,67 +13590,74 @@ task.spawn(function() -- HANDLE CURSORS
         end
     end)
 
-    local mblc = Enum.MouseBehavior.LockCenter
-    local last
+    local lastCursor, lastImage, lastBlurry
     local function refreshCursor()
-        cursor.Position = U2o(mouse.X, mouse.Y)
-        for i, v in cursor:GetChildren() do
-            v.Visible = false
+        local queue = activeQueue[biggestPriority]
+        local currentCursor = queue and queue[1]
+        if not currentCursor then
+            if lastCursor then
+                lastCursor.Frame.Visible = false
+            end
+            lastCursor, lastImage, lastBlurry = nil, nil, nil
+            return false
         end
 
-        local queue = activeQueue[biggestPriority]
-        if not queue then return false end
+        if lastCursor and lastCursor ~= currentCursor then
+            lastCursor.Frame.Visible = false
+        end
 
-        local currentCursor = queue[1]
-        if not currentCursor then return false end
-
+        cursor.Position = U2o(mouse.X, mouse.Y)
         cursor.GroupTransparency = currentCursor.Transparency
         cursor.Size = U2o(currentCursor.Size * 2, currentCursor.Size * 2)
 
         local isActive = uis.MouseEnabled and mouseActive and windowActive and not guiServ.MenuIsOpen and currentCursor.Active
         local frame = currentCursor.Frame
-
         frame.Visible = isActive
         frame.AnchorPoint = currentCursor.Centered and v2(1, 1) or v2(0.5, 0.5)
 
-        if not isActive then return false end
+        if not isActive then
+            lastCursor, lastImage, lastBlurry = nil, nil, nil
+            return false
+        end
 
-        local cursorImage = frame:FindFirstChildOfClass("ImageLabel")
+        local cursorImage = currentCursor.CursorImage
         cursorImage.ImageColor3 = currentCursor.Color
 
-        if currentCursor.Image:gsub("[\n\r\f\t\0 ]", "") ~= "" then
-            cursorImage.Image = currentCursor.Image
-
-            for i, v in frame:GetChildren() do
-                v.Visible = false
-            end
-
-            cursorImage.Visible = true
-            cursorImage.ResampleMode = currentCursor.Blurry and rmd or rmp
-
-            return true
-        else
-            cursorImage.Image = "rbxassetid://" .. base
-            cursorImage.ResampleMode = rmd
-
-            for i, v in frame:GetChildren() do
-                v.Visible = true
-            end
-        end
-
-        local effects = currentCursor.Effects
-        for i = #effects, 1, -1 do
-            local effect = effects[i]
-            if not effect.Destroyed then
-                effect:Refresh()
+        local image = currentCursor.Image
+        local useCustomImage = image:gsub("[\n\r\f\t\0 ]", "") ~= ""
+        if lastCursor ~= currentCursor or lastImage ~= image or lastBlurry ~= currentCursor.Blurry then
+            if useCustomImage then
+                for _, child in frame:GetChildren() do
+                    child.Visible = false
+                end
+                cursorImage.Visible = true
+                cursorImage.Image = image
+                cursorImage.ResampleMode = currentCursor.Blurry and rmd or rmp
             else
-                remove(effects, i)
+                for _, child in frame:GetChildren() do
+                    child.Visible = true
+                end
+                cursorImage.Image = "rbxassetid://" .. base
+                cursorImage.ResampleMode = rmd
             end
         end
 
+        if not useCustomImage then
+            local effects = currentCursor.Effects
+            for i = #effects, 1, -1 do
+                local effect = effects[i]
+                if not effect.Destroyed then
+                    effect:Refresh()
+                else
+                    remove(effects, i)
+                end
+            end
+        end
+
+        lastCursor, lastImage, lastBlurry = currentCursor, image, currentCursor.Blurry
         return true
     end
-    
+
     local set = true
     local function cycle()
         if refreshCursor() then
@@ -13496,7 +13840,7 @@ local function hexDecode(str)
     return result
 end
 
-local origin = "7b224c4f223a5b22e0baa5e0bab2e0baa7222c224c616f222c22f09f87b1f09f87a6225d2c224b4f223a5b22ed959ceab5adec96b4222c224b6f7265616e222c22f09f87b0f09f87b7225d2c224b4b223a5b22d29ad0b0d0b7d0b0d29bd188d0b0222c224b617a616b68222c22f09f87b0f09f87bf225d2c225053223a5b22d9beda9ad8aad988222c2250617368746f222c22f09f87a6f09f87ab225d2c224247223a5b22d091d18ad0bbd0b3d0b0d180d181d0bad0b8222c2242756c67617269616e222c22f09f87a7f09f87ac225d2c22424f223a5b22e0bd96e0bdbce0bd91e0bc8be0bda6e0be90e0bd91e0bc8b222c225469626574616e222c22f09f87a8f09f87b3225d2c22434f223a5b22436f727375222c22436f72736963616e222c224652225d2c225357223a5b224b6973776168696c69222c2253776168696c69222c22f09f87b0f09f87aa225d2c224f43223a5b224f63636974616e222c224f63636974616e222c224652225d2c224947223a5b224967626f222c224967626f222c22f09f87b3f09f87ac225d2c225447223a5b22d0a2d0bed2b7d0b8d0bad3a3222c2254616a696b222c22f09f87b9f09f87af225d2c22594f223a5b22596f72c3b962c3a1222c22596f72756261222c22f09f87b3f09f87ac225d2c224353223a5b22c48c65c5a174696e61222c22437a656368222c22f09f87a8f09f87bf225d2c22574f223a5b22576f6c6f66222c22576f6c6f66222c22534e225d2c224553223a5b2245737061c3b16f6c222c225370616e697368222c22f09f87aaf09f87b8225d2c22544f223a5b224c65612046616b612d546f6e6761222c22546f6e67616e222c22544f225d2c224e4f223a5b224e6f72736b222c224e6f7277656769616e222c22f09f87b3f09f87b4225d2c22554b223a5b22d0a3d0bad180d0b0d197d0bdd181d18cd0bad0b0222c22556b7261696e69616e222c22f09f87baf09f87a6225d2c22544b223a5b2254c3bc726b6d656ec3a765222c225475726b6d656e222c22f09f87b9f09f87b2225d2c225054223a5b22506f7274756775c3aa73222c22506f7274756775657365222c22f09f87b5f09f87b9225d2c224d54223a5b224d616c7469222c224d616c74657365222c22f09f87b2f09f87b9225d2c22454c223a5b22ce95cebbcebbceb7cebdceb9cebaceac222c22477265656b222c22f09f87acf09f87b7225d2c224c54223a5b224c696574757669c5b3222c224c69746875616e69616e222c22f09f87b1f09f87b9225d2c22414c223a5b225368716970222c22416c62616e69616e222c22f09f87a6f09f87b1225d2c224944223a5b2242616861736120496e646f6e65736961222c22496e646f6e657369616e222c22f09f87aef09f87a9225d2c225848223a5b2269736958686f7361222c2258686f7361222c225a41225d2c225344223a5b22d8b3d986da8cd98a222c2253696e646869222c22f09f87b5f09f87b0225d2c225a48223a5b22e4b8ade69687222c224368696e657365222c22f09f87a8f09f87b3225d2c224954223a5b224974616c69616e6f222c224974616c69616e222c22f09f87aef09f87b9225d2c22544c223a5b2246696c6970696e6f222c2246696c6970696e6f222c22f09f87b5f09f87ad225d2c224854223a5b224b726579c3b26c204179697379656e222c224861697469616e204372656f6c65222c224854225d2c225448223a5b22e0b984e0b897e0b8a2222c2254686169222c22f09f87b9f09f87ad225d2c22504c223a5b22506f6c736b69222c22506f6c697368222c22f09f87b5f09f87b1225d2c224d4c223a5b22e0b4aee0b4b2e0b4afe0b4bee0b4b3e0b482222c224d616c6179616c616d222c22f09f87aef09f87b3225d2c224e4c223a5b224e656465726c616e6473222c224475746368222c22f09f87b3f09f87b1225d2c225255223a5b22d0a0d183d181d181d0bad0b8d0b9222c225275737369616e222c22f09f87b7f09f87ba225d2c224849223a5b22e0a4b9e0a4bfe0a4a8e0a58de0a4a6e0a580222c2248696e6469222c22f09f87aef09f87b3225d2c224445223a5b2244657574736368222c224765726d616e222c22f09f87a9f09f87aa225d2c224649223a5b2253756f6d69222c2246696e6e697368222c22f09f87abf09f87ae225d2c224245223a5b22d091d0b5d0bbd0b0d180d183d181d0bad0b0d18f222c2242656c6172757369616e222c22f09f87a7f09f87be225d2c224641223a5b22d981d8a7d8b1d8b3db8c222c225065727369616e222c22f09f87aef09f87b7225d2c224441223a5b2244616e736b222c2244616e697368222c22f09f87a9f09f87b0225d2c224e45223a5b22e0a4a8e0a587e0a4aae0a4bee0a4b2e0a580222c224e6570616c69222c22f09f87b3f09f87b5225d2c224a41223a5b22e697a5e69cace8aa9e222c224a6170616e657365222c22f09f87aff09f87b5225d2c224b59223a5b22d09ad18bd180d0b3d18bd0b7d187d0b0222c224b797267797a222c22f09f87b0f09f87ac225d2c22414d223a5b22e18aa0e1889be188ade18a9b222c22416d6861726963222c22f09f87aaf09f87b9225d2c224845223a5b22d7a2d791d7a8d799d7aa222c22486562726577222c22f09f87aef09f87b1225d2c224c41223a5b224c6174696e61222c224c6174696e222c225641225d2c225341223a5b22e0a4b8e0a482e0a4b8e0a58de0a495e0a583e0a4a4e0a4aee0a58d222c2253616e736b726974222c22494e225d2c225445223a5b22e0b0a4e0b186e0b0b2e0b181e0b097e0b181222c2254656c756775222c22f09f87aef09f87b3225d2c225649223a5b225469e1babf6e67205669e1bb8774222c22566965746e616d657365222c22f09f87bbf09f87b3225d2c225441223a5b22e0aea4e0aeaee0aebfe0aeb4e0af8d222c2254616d696c222c22f09f87aef09f87b3225d2c22454f223a5b224573706572616e746f222c224573706572616e746f222c22f09f8c8d225d2c22524f223a5b22526f6dc3a26ec483222c22526f6d616e69616e222c22f09f87b7f09f87b4225d2c224855223a5b224d6167796172222c2248756e67617269616e222c22f09f87adf09f87ba225d2c224d49223a5b2254652052656f204dc4816f7269222c224dc4816f7269222c224e5a225d2c225a55223a5b226973695a756c75222c225a756c75222c225a41225d2c224555223a5b224575736b617261222c22426173717565222c22f09f87aaf09f87b8225d2c225349223a5b22e0b783e0b792e0b682e0b784e0b6bd222c2253696e68616c61222c22f09f87b1f09f87b0225d2c22534e223a5b2243686953686f6e61222c2253686f6e61222c225a57225d2c22464a223a5b22566f73612056616b6176697469222c2246696a69616e222c22464a225d2c224d52223a5b22e0a4aee0a4b0e0a4bee0a4a0e0a580222c224d617261746869222c22f09f87aef09f87b3225d2c224b4e223a5b22e0b295e0b2a8e0b38de0b2a8e0b2a1222c224b616e6e616461222c22f09f87aef09f87b3225d2c22555a223a5b224f277a62656b636861222c22557a62656b222c22f09f87baf09f87bf225d2c22454e223a5b22456e676c697368222c22456e676c697368222c22f09f87baf09f87b8225d2c224c56223a5b224c6174766965c5a175222c224c61747669616e222c22f09f87b1f09f87bb225d2c224146223a5b22416672696b61616e73222c22416672696b61616e73222c225a41225d2c225352223a5b22d0a1d180d0bfd181d0bad0b8222c225365726269616e222c22f09f87b7f09f87b8225d2c225452223a5b2254c3bc726bc3a765222c225475726b697368222c22f09f87b9f09f87b7225d2c22424e223a5b22e0a6ace0a6bee0a682e0a6b2e0a6be222c2242656e67616c69222c22f09f87a7f09f87a9225d2c225459223a5b2252656f20546168697469222c22546168697469616e222c225046225d2c224841223a5b224861757361222c224861757361222c22f09f87b3f09f87ac225d2c225356223a5b225376656e736b61222c2253776564697368222c22f09f87b8f09f87aa225d2c224d59223a5b22426168617361204d656c617975222c224d616c6179222c22f09f87b2f09f87be225d2c224b4d223a5b22e19e97e19eb6e19e9fe19eb6e19e81e19f92e19e98e19f82e19e9a222c224b686d6572222c22f09f87b0f09f87ad225d2c224d4e223a5b22d09cd0bed0bdd0b3d0bed0bb222c224d6f6e676f6c69616e222c22f09f87b2f09f87b3225d2c224d4b223a5b22d09cd0b0d0bad0b5d0b4d0bed0bdd181d0bad0b8222c224d616365646f6e69616e222c22f09f87b2f09f87b0225d2c224741223a5b22476165696c6765222c224972697368222c22f09f87aef09f87aa225d2c224359223a5b2243796d72616567222c2257656c7368222c22f09f87acf09f87a7225d2c22474c223a5b2247616c65676f222c2247616c696369616e222c22f09f87aaf09f87b8225d2c224341223a5b22436174616cc3a0222c22436174616c616e222c22f09f87aaf09f87b8225d2c224152223a5b22d8a7d984d8b9d8b1d8a8d98ad8a9222c22417261626963222c22f09f87b8f09f87a6225d2c224252223a5b224272657a686f6e6567222c22427265746f6e222c224652225d2c22534b223a5b22536c6f76656ec48d696e61222c22536c6f76616b222c22f09f87b8f09f87b0225d2c224953223a5b22c38d736c656e736b61222c224963656c616e646963222c22f09f87aef09f87b8225d2c224554223a5b224565737469222c224573746f6e69616e222c22f09f87aaf09f87aa225d2c224652223a5b224672616ec3a7616973222c224672656e6368222c22f09f87abf09f87b7225d2c22534c223a5b22536c6f76656ec5a1c48d696e61222c22536c6f76656e69616e222c22f09f87b8f09f87ae225d2c224852223a5b224872766174736b69222c2243726f617469616e222c22f09f87adf09f87b7225d2c225552223a5b22d8a7d8b1d8afd988222c2255726475222c22f09f87b5f09f87b0225d2c225041223a5b22e0a8aae0a9b0e0a89ce0a8bee0a8ace0a980222c2250756e6a616269222c22f09f87aef09f87b3225d2c22415a223a5b22417ac9997262617963616e6361222c22417a65726261696a616e69222c22f09f87a6f09f87bf225d7d"
+local origin = "7b224c4f223a5b22e0baa5e0bab2e0baa7222c224c616f222c22f09f87b1f09f87a6225d2c224b4f223a5b22ed959ceab5adec96b4222c224b6f7265616e222c22f09f87b0f09f87b7225d2c224b4b223a5b22d29ad0b0d0b7d0b0d29bd188d0b0222c224b617a616b68222c22f09f87b0f09f87bf225d2c225053223a5b22d9beda9ad8aad988222c2250617368746f222c22f09f87a6f09f87ab225d2c224247223a5b22d091d18ad0bbd0b3d0b0d180d181d0bad0b8222c2242756c67617269616e222c22f09f87a7f09f87ac225d2c22424f223a5b22e0bd96e0bdbce0bd91e0bc8be0bda6e0be90e0bd91e0bc8b222c225469626574616e222c22f09f87a8f09f87b3225d2c22434f223a5b22436f727375222c22436f72736963616e222c224652225d2c225357223a5b224b6973776168696c69222c2253776168696c69222c22f09f87b0f09f87aa225d2c224f43223a5b224f63636974616e222c224f63636974616e222c224652225d2c224947223a5b224967626f222c224967626f222c22f09f87b3f09f87ac225d2c225447223a5b22d0a2d0bed2b7d0b8d0bad3a3222c2254616a696b222c22f09f87b9f09f87af225d2c22594f223a5b22596f72c3b962c3a1222c22596f72756261222c22f09f87b3f09f87ac225d2c224353223a5b22c48c65c5a174696e61222c22437a656368222c22f09f87a8f09f87bf225d2c22574f223a5b22576f6c6f66222c22576f6c6f66222c22534e225d2c224553223a5b2245737061c3b16f6c222c225370616e697368222c22f09f87aaf09f87b8225d2c22544f223a5b224c65612046616b612d546f6e6761222c22546f6e67616e222c22544f225d2c224e4f223a5b224e6f72736b222c224e6f7277656769616e222c22f09f87b3f09f87b4225d2c22554b223a5b22d0a3d0bad180d0b0d197d0bdd181d18cd0bad0b0222c22556b7261696e69616e222c22f09f87baf09f87a6225d2c22544b223a5b2254c3bc726b6d656ec3a765222c225475726b6d656e222c22f09f87b9f09f87b2225d2c225054223a5b22506f7274756775c3aa73222c22506f7274756775657365222c22f09f87b5f09f87b9225d2c224d54223a5b224d616c7469222c224d616c74657365222c22f09f87b2f09f87b9225d2c22454c223a5b22ce95cebbcebbceb7cebdceb9cebaceac222c22477265656b222c22f09f87acf09f87b7225d2c224c54223a5b224c696574757669c5b3222c224c69746875616e69616e222c22f09f87b1f09f87b9225d2c22414c223a5b225368716970222c22416c62616e69616e222c22f09f87a6f09f87b1225d2c224944223a5b2242616861736120496e646f6e65736961222c22496e646f6e657369616e222c22f09f87aef09f87a9225d2c225848223a5b2269736958686f7361222c2258686f7361222c225a41225d2c225344223a5b22d8b3d986da8cd98a222c2253696e646869222c22f09f87b5f09f87b0225d2c225a48223a5b22e4b8ade69687222c224368696e657365222c22f09f87a8f09f87b3225d2c224954223a5b224974616c69616e6f222c224974616c69616e222c22f09f87aef09f87b9225d2c22544c223a5b2246696c6970696e6f222c2246696c6970696e6f222c22f09f87b5f09f87ad225d2c224854223a5b224b726579c3b26c204179697379656e222c224861697469616e204372656f6c65222c224854225d2c225448223a5b22e0b984e0b897e0b8a2222c2254686169222c22f09f87b9f09f87ad225d2c22504c223a5b22506f6c736b69222c22506f6c697368222c22f09f87b5f09f87b1225d2c224d4c223a5b22e0b4aee0b4b2e0b4afe0b4bee0b4b3e0b482222c224d616c6179616c616d222c22f09f87aef09f87b3225d2c224e4c223a5b224e656465726c616e6473222c224475746368222c22f09f87b3f09f87b1225d2c225255223a5b22d0a0d183d181d181d0bad0b8d0b9222c225275737369616e222c22f09f87b7f09f87ba225d2c224849223a5b22e0a4b9e0a4bfe0a4a8e0a58de0a4a6e0a580222c2248696e6469222c22f09f87aef09f87b3225d2c224445223a5b2244657574736368222c224765726d616e222c22f09f87a9f09f87aa225d2c224649223a5b2253756f6d69222c2246696e6e697368222c22f09f87abf09f87ae225d2c224245223a5b22d091d0b5d0bbd0b0d180d183d181d0bad0b0d18f222c2242656c6172757369616e222c22f09f87a7f09f87be225d2c224641223a5b22d981d8a7d8b1d8b3db8c222c225065727369616e222c22f09f87aef09f87b7225d2c224441223a5b2244616e736b222c2244616e697368222c22f09f87a9f09f87b0225d2c224e45223a5b22e0a4a8e0a587e0a4aae0a4bee0a4b2e0a580222c224e6570616c69222c22f09f87b3f09f87b5225d2c224a41223a5b22e697a5e69cace8aa9e222c224a6170616e657365222c22f09f87aff09f87b5225d2c224b59223a5b22d09ad18bd180d0b3d18bd0b7d187d0b0222c224b797267797a222c22f09f87b0f09f87ac225d2c22414d223a5b22e18aa0e1889be188ade18a9b222c22416d6861726963222c22f09f87aaf09f87b9225d2c224845223a5b22d7a2d791d7a8d799d7aa222c22486562726577222c22f09f87aef09f87b1225d2c224c41223a5b224c6174696e61222c224c6174696e222c225641225d2c225341223a5b22e0a4b8e0a482e0a4b8e0a58de0a495e0a583e0a4a4e0a4aee0a58d222c2253616e736b726974222c22494e225d2c225445223a5b22e0b0a4e0b186e0b0b2e0b181e0b097e0b181222c2254656c756775222c22f09f87aef09f87b3225d2c225649223a5b225469e1babf6e67205669e1bb8774222c22566965746e616d657365222c22f09f87bbf09f87b3225d2c225a55223a5b226973695a756c75222c225a756c75222c225a41225d2c225441223a5b22e0aea4e0aeaee0aebfe0aeb4e0af8d222c2254616d696c222c22f09f87aef09f87b3225d2c22454f223a5b224573706572616e746f222c224573706572616e746f222c22f09f8c8d225d2c225041223a5b22e0a8aae0a9b0e0a89ce0a8bee0a8ace0a980222c2250756e6a616269222c22f09f87aef09f87b3225d2c224855223a5b224d6167796172222c2248756e67617269616e222c22f09f87adf09f87ba225d2c225552223a5b22d8a7d8b1d8afd988222c2255726475222c22f09f87b5f09f87b0225d2c224852223a5b224872766174736b69222c2243726f617469616e222c22f09f87adf09f87b7225d2c224555223a5b224575736b617261222c22426173717565222c22f09f87aaf09f87b8225d2c225349223a5b22e0b783e0b792e0b682e0b784e0b6bd222c2253696e68616c61222c22f09f87b1f09f87b0225d2c22534c223a5b22536c6f76656ec5a1c48d696e61222c22536c6f76656e69616e222c22f09f87b8f09f87ae225d2c22464a223a5b22566f73612056616b6176697469222c2246696a69616e222c22464a225d2c224d52223a5b22e0a4aee0a4b0e0a4bee0a4a0e0a580222c224d617261746869222c22f09f87aef09f87b3225d2c224b4e223a5b22e0b295e0b2a8e0b38de0b2a8e0b2a1222c224b616e6e616461222c22f09f87aef09f87b3225d2c22555a223a5b224f277a62656b636861222c22557a62656b222c22f09f87baf09f87bf225d2c22454e223a5b22456e676c697368222c22456e676c697368222c22f09f87baf09f87b8225d2c224c56223a5b224c6174766965c5a175222c224c61747669616e222c22f09f87b1f09f87bb225d2c224146223a5b22416672696b61616e73222c22416672696b61616e73222c225a41225d2c225352223a5b22d0a1d180d0bfd181d0bad0b8222c225365726269616e222c22f09f87b7f09f87b8225d2c225452223a5b2254c3bc726bc3a765222c225475726b697368222c22f09f87b9f09f87b7225d2c22424e223a5b22e0a6ace0a6bee0a682e0a6b2e0a6be222c2242656e67616c69222c22f09f87a7f09f87a9225d2c224652223a5b224672616ec3a7616973222c224672656e6368222c22f09f87abf09f87b7225d2c224554223a5b224565737469222c224573746f6e69616e222c22f09f87aaf09f87aa225d2c225356223a5b225376656e736b61222c2253776564697368222c22f09f87b8f09f87aa225d2c224953223a5b22c38d736c656e736b61222c224963656c616e646963222c22f09f87aef09f87b8225d2c22534b223a5b22536c6f76656ec48d696e61222c22536c6f76616b222c22f09f87b8f09f87b0225d2c22454a223a5b22f09f9880222c22456d6f6a69222c22f09f9880225d2c224d4b223a5b22d09cd0b0d0bad0b5d0b4d0bed0bdd181d0bad0b8222c224d616365646f6e69616e222c22f09f87b2f09f87b0225d2c224341223a5b22436174616cc3a0222c22436174616c616e222c22f09f87aaf09f87b8225d2c22474c223a5b2247616c65676f222c2247616c696369616e222c22f09f87aaf09f87b8225d2c224359223a5b2243796d72616567222c2257656c7368222c22f09f87acf09f87a7225d2c224741223a5b22476165696c6765222c224972697368222c22f09f87aef09f87aa225d2c224152223a5b22d8a7d984d8b9d8b1d8a8d98ad8a9222c22417261626963222c22f09f87b8f09f87a6225d2c224252223a5b224272657a686f6e6567222c22427265746f6e222c224652225d2c224b4d223a5b22e19e97e19eb6e19e9fe19eb6e19e81e19f92e19e98e19f82e19e9a222c224b686d6572222c22f09f87b0f09f87ad225d2c224d59223a5b22426168617361204d656c617975222c224d616c6179222c22f09f87b2f09f87be225d2c224841223a5b224861757361222c224861757361222c22f09f87b3f09f87ac225d2c22534e223a5b2243686953686f6e61222c2253686f6e61222c225a57225d2c225459223a5b2252656f20546168697469222c22546168697469616e222c225046225d2c224d4e223a5b22d09cd0bed0bdd0b3d0bed0bb222c224d6f6e676f6c69616e222c22f09f87b2f09f87b3225d2c224d49223a5b2254652052656f204dc4816f7269222c224dc4816f7269222c224e5a225d2c22524f223a5b22526f6dc3a26ec483222c22526f6d616e69616e222c22f09f87b7f09f87b4225d2c22415a223a5b22417ac9997262617963616e6361222c22417a65726261696a616e69222c22f09f87a6f09f87bf225d7d"
 return game:GetService("HttpService"):JSONDecode(hexDecode(origin))
     end;
 
@@ -13529,7 +13873,7 @@ return {
         local script = objects["Instance2"];
 return {
     Name = "FireLibrary",
-    Version = "5.2.6",
+    Version = "5.2.7",
     Author = "Kawi (@its_kawi on Discord)"
 }
     end;
@@ -13573,7 +13917,7 @@ local function memoize(fn)
 
         return unpack(result, 1, result.n)
     end]]
-    
+
     return fn
 end
 
@@ -13610,12 +13954,12 @@ local acos, max, pi, sqrt, sin, cos, rad = memoize(math.acos), memoize(math.max)
 local drawQuad do
     local sz = 0.2
     local halfPi = pi / 2
-    
+
     local function drawTriangle(v1, v2, v3, p0, p1)
         local s1 = (v1 - v2).Magnitude
         local s2 = (v2 - v3).Magnitude
         local s3 = (v3 - v1).Magnitude
-        
+
         local smax = max(s1, s2, s3)
         local A, B, C
         if s1 == smax then
@@ -13625,51 +13969,51 @@ local drawQuad do
         elseif s3 == smax then
             A, B, C = v3, v1, v2
         end
-    
+
         local para = ((B - A).X * (C - A).X + (B - A).Y * (C - A).Y + (B - A).Z * (C - A).Z ) / (A - B).Magnitude
         local perp = sqrt((C - A).Magnitude ^ 2 - para * para)
         local difPara = (A - B).Magnitude - para
         local halfPerp = perp / 2
-    
+
         local st = CFn(B, A)
         local za = CFa(halfPi, 0, 0)
-    
+
         local cf0 = st
-    
+
         local topLook = (cf0 * za).LookVector
         local neededLook = CFn(A + CFn(A, B).LookVector * para, C).LookVector
         local dot = topLook.X * neededLook.X + topLook.Y * neededLook.Y + topLook.Z * neededLook.Z
-    
+
         local ac = CFa(0, 0, acos(dot))
-    
+
         cf0 *= ac
         if ((cf0 * za).LookVector - neededLook).Magnitude > 0.01 then
             cf0 *= CFa(0, 0, -2 * acos(dot))
         end
-        
+
         cf0 *= CFn(0, halfPerp, -(difPara + para / 2))
-    
+
         local cf1 = st * ac * CFa(0, pi, 0)
         if ((cf1 * za).LookVector - neededLook).Magnitude > 0.01 then
             cf1 *= CFa(0, 0, 2 * acos(dot))
         end
-        
+
         cf1 *= CFn(0, halfPerp, difPara / 2)
-    
+
         if not p0 then
             p0 = pc:Clone()
             p0.Size = V3n(sz, sz, sz)
         end
-        
+
         local w0 = p0:FindFirstChild("WedgeMesh")
         if not w0 then
             w0 = mesh:Clone()
             w0.Parent = p0
         end
-        
+
         w0.Scale = V3n(0, perp / sz, para / sz)
         p0.CFrame = cf0
-        
+
         if not p1 then
             p1 = p0:Clone()
         end
@@ -13679,10 +14023,10 @@ local drawQuad do
             w1 = mesh:Clone()
             w1.Parent = p1
         end
-        
+
         w1.Scale = V3n(0, perp / sz, difPara / sz)
         p1.CFrame = cf1
-        
+
         return p0, p1
     end
 
@@ -13697,15 +14041,7 @@ local camera = workspace.CurrentCamera
 local binds = { }
 local coreFolder = Inew("Folder")
 
-local function count(t)
-    local n = 0
-    for i in t do
-        n += 1
-        
-    end
-    
-    return n
-end
+local visibleBindCount = 0
 
 local function parent(a, b)
     if a.Parent ~= b then
@@ -13731,55 +14067,63 @@ local prevCamera, prevCameraEvent
 local f; f = function()
     qualityLevel = ugs.SavedQualityLevel.Value
     camera = workspace.CurrentCamera or camera
-    
+
     local blurEnabled = isPC and qualityLevel > 7
-    lib.BlurringEnabled = blurEnabled
-    
+    if lib.BlurringEnabled ~= blurEnabled then
+        lib.BlurringEnabled = blurEnabled
+    end
+
     if camera ~= prevCamera then
         prevCamera = camera
-        
+
         if prevCameraEvent then
             prevCameraEvent:Disconnect()
         end
-        
+
         prevCameraEvent = camera.Changed:Connect(f)
     end
 
-    local enabled = blurEnabled and count(binds) ~= 0
-    if enabled then
-        enabled = false
-        for i, v in binds do
-            if v[6] then
-                enabled = true
-                break
-            end
-        end
-    end
-    
+    local enabled = blurEnabled and visibleBindCount > 0
+
     local par = enabled and camera or nil
+    local folderParentChanged = true
+    local parentReadOK, currentFolderParent = pcall(function()
+        return coreFolder.Parent
+    end)
+    if parentReadOK then
+        folderParentChanged = currentFolderParent ~= par
+    end
     if not pcall(parent, coreFolder, par) then
         coreFolder = Inew("Folder")
         pcall(parent, coreFolder, par)
+        folderParentChanged = true
     end
-    
-    coreFolder.Name = "UIBlur"
-    
-    for i, v in binds do
-        pcall(parent, v[2], coreFolder)
+    if coreFolder.Name ~= "UIBlur" then
+        coreFolder.Name = "UIBlur"
     end
-    
+
+    if folderParentChanged then
+        for _, binding in binds do
+            pcall(parent, binding[2], coreFolder)
+        end
+    end
+
     par = enabled and light or nil
-    if not pcall(parent, dof, par) then
+    local dofParentReadOK, currentDofParent = pcall(function()
+        return dof.Parent
+    end)
+    if (not dofParentReadOK or currentDofParent ~= par) and not pcall(parent, dof, par) then
         dof = Inew("DepthOfFieldEffect")
         pcall(parent, dof, par)
     end
 
-    dof.Name = "UIBlurEffect"
-    dof.Enabled = true
-    dof.FarIntensity = 0
-    dof.InFocusRadius = 50
-    dof.NearIntensity = lib.BlurSize * 0.4
-    dof.FocusDistance = 51.6
+    if dof.Name ~= "UIBlurEffect" then dof.Name = "UIBlurEffect" end
+    if not dof.Enabled then dof.Enabled = true end
+    if dof.FarIntensity ~= 0 then dof.FarIntensity = 0 end
+    if dof.InFocusRadius ~= 50 then dof.InFocusRadius = 50 end
+    local nearIntensity = lib.BlurSize * 0.4
+    if dof.NearIntensity ~= nearIntensity then dof.NearIntensity = nearIntensity end
+    if dof.FocusDistance ~= 51.6 then dof.FocusDistance = 51.6 end
 end
 
 workspace.Changed:Connect(f)
@@ -13788,25 +14132,25 @@ rs:Connect(f)
 local sizeFix = V2n(6, 0)
 local function updateOrientation(frame, parts)
     if not camera then return end
-    
+
     local zIndex = 1 - 0.05 * frame.ZIndex
     local tl, br = frame.AbsolutePosition + sizeFix, frame.AbsolutePosition + frame.AbsoluteSize - sizeFix
     local tr, bl = V2n(br.X, tl.Y), V2n(tl.X, br.Y)
-    
+
     do
         local rot = frame.AbsoluteRotation
         if rot % 180 ~= 0 then
             local mid = tl:Lerp(br, 0.5)
             local s, c = sin(rad(rot)), cos(rad(rot))
             local vec = tl
-            
+
             tl = V2n(c * (tl.X - mid.X) - s * (tl.Y - mid.Y), s * (tl.X - mid.X) + c * (tl.Y - mid.Y)) + mid
             tr = V2n(c * (tr.X - mid.X) - s * (tr.Y - mid.Y), s * (tr.X - mid.X) + c * (tr.Y - mid.Y)) + mid
             bl = V2n(c * (bl.X - mid.X) - s * (bl.Y - mid.Y), s * (bl.X - mid.X) + c * (bl.Y - mid.Y)) + mid
             br = V2n(c * (br.X - mid.X) - s * (br.Y - mid.Y), s * (br.X - mid.X) + c * (br.Y - mid.Y)) + mid
         end
     end
-    
+
     drawQuad(
         camera:ScreenPointToRay(tl.X, tl.Y, zIndex).Origin, 
         camera:ScreenPointToRay(tr.X, tr.Y, zIndex).Origin, 
@@ -13819,17 +14163,19 @@ end
 lib = {
     Bind = function(self, frame)
         if self:IsBinded(frame) then return binds[frame][7]() end
-        
+
         local parts = { }
         local holderFolder = Inew("Folder", coreFolder)
         local binding = { frame, holderFolder, parts }
-        
+
         local function refresh()
+            if binds[frame] ~= binding then return end
             if not pcall(parent, holderFolder, coreFolder) then
                 holderFolder = Inew("Folder", coreFolder)
                 binding[2] = holderFolder
+                binding[8] = nil
             end
-            
+
             local visible = frame.Visible
             if visible then
                 local current = frame.Parent
@@ -13838,30 +14184,69 @@ lib = {
                         visible = false
                         break
                     end
-                    
+
                     current = current.Parent
                 end
-                
-                if visible and not current or current == game then
+
+                if visible and (not current or current == game) then
                     visible = current == game
                 end
             end
-            
-            binding[6] = visible
+
             if not visible then
-                for i, v in parts do
-                    pcall(parent, v, nil)
+                if binding[6] then
+                    visibleBindCount = max(visibleBindCount - 1, 0)
+                    for i, v in parts do
+                        pcall(parent, v, nil)
+                    end
                 end
-                
+                binding[6] = false
+                binding[8] = nil
                 return
             end
-            
+
+            local wasVisible = binding[6]
+            if not wasVisible then
+                visibleBindCount += 1
+            end
+            binding[6] = true
+            local currentCamera = camera
+            local cameraCFrame = currentCamera and currentCamera.CFrame
+            local viewportSize = currentCamera and currentCamera.ViewportSize
+            local fieldOfView = currentCamera and currentCamera.FieldOfView
+            local position = frame.AbsolutePosition
+            local size = frame.AbsoluteSize
+            local rotation = frame.AbsoluteRotation
+            local zIndex = frame.ZIndex
+            local previous = binding[8]
+            local partsReady = true
+            for i = 1, 4 do
+                local part = parts[i]
+                if not part or part.Parent ~= holderFolder then
+                    partsReady = false
+                    break
+                end
+            end
+
+            if wasVisible and previous and partsReady
+                and previous.Camera == currentCamera
+                and previous.CameraCFrame == cameraCFrame
+                and previous.ViewportSize == viewportSize
+                and previous.FieldOfView == fieldOfView
+                and previous.Position == position
+                and previous.Size == size
+                and previous.Rotation == rotation
+                and previous.ZIndex == zIndex
+            then
+                return
+            end
+
             for i, v in parts do
                 if not pcall(parent, v, holderFolder) then
                     parts[i] = nil
                 end
             end
-            
+
             updateOrientation(frame, parts)
 
             for i, v in parts do
@@ -13869,17 +14254,26 @@ lib = {
                     parts[i] = nil
                 end
             end
-            
+
+            binding[8] = {
+                Camera = currentCamera,
+                CameraCFrame = cameraCFrame,
+                ViewportSize = viewportSize,
+                FieldOfView = fieldOfView,
+                Position = position,
+                Size = size,
+                Rotation = rotation,
+                ZIndex = zIndex
+            }
             holderFolder.Name = "UIBlurHolder"
         end
-        
+
         binding[4] = frame.Changed:Connect(refresh)
         binding[5] = rs:Connect(refresh)
-        binding[6] = true
         binding[7] = refresh
-        
+
         binds[frame] = binding
-        
+
         refresh()
     end,
     IsBinded = function(self, frame)
@@ -13887,21 +14281,25 @@ lib = {
     end,
     Unbind = function(self, frame)
         if not self:IsBinded(frame) then return end
-        
+
         local binding = binds[frame]
+        if binding[6] then
+            visibleBindCount = max(visibleBindCount - 1, 0)
+            binding[6] = false
+        end
+        binds[frame] = nil
 
         binding[1]:Destroy()
         binding[2]:Destroy()
         for i, v in binding[3] do
             v:Destroy()
         end
-        
+
         binding[4]:Disconnect()
         binding[5]:Disconnect()
         binding[6] = nil
         binding[7] = nil
-        
-        binds[frame] = nil
+
     end,
     UnBind = function(self, frame)
         return self:Unbind(frame)
@@ -14059,15 +14457,19 @@ local lib = setmetatable({
     end,
     RaceEventsWithTimeout = function(self, events, timeout)
         local timeoutEvent = self.new()
-        events[#events + 1] = timeoutEvent
+        local racingEvents = { }
+        for i, event in events do
+            racingEvents[i] = event
+        end
+        racingEvents[#racingEvents + 1] = timeoutEvent
 
         delay(timeout, timeoutEvent.Fire, timeoutEvent)
 
-        local racing = pack(self:RaceEvents(events))
+        local racing = pack(self:RaceEvents(racingEvents))
         local winner = remove(racing, 1)
         racing.n -= 1
 
-        return winner ~= #events, racing
+        return winner ~= #racingEvents, racing
     end
 }, freeze({ __call = function(self, ...) return self.new(...) end }))
 global[n] = lib
@@ -14265,69 +14667,87 @@ local imageSizeLimit = HQimageSizeLimit
 
 local ugs = UserSettings():GetService("UserGameSettings")
 local qualityLevel = ugs.SavedQualityLevel.Value
-local prevQ = -1
 
-local function blurRefresh(v, newQ)
-    local extraPx = lib.Enabled and v.Enabled and v._i > 0 and v._i * imageSizeLimit or 0
+local function blurRefresh(v)
+    local data = proxyToData[v]
+    if not data or data._d then return end
+
+    local parent = data.Parent
+    local active = lib.Enabled and data.Enabled and data._i > 0
+    local parentSize = active and getParentSize(parent) or nil
+    local extraPx = active and data._i * imageSizeLimit or 0
+    local neededScale = extraPx > 0
+        and max(imageSizeLimit - max(parentSize.X, parentSize.Y), 0) + extraPx
+        or 0
+
+    local instanceSize = extraPx > 0 and U2n(1, -neededScale, 1, -neededScale) or sizeU
+    local holderParent, qualityParent, holderSize
     if extraPx > 0 then
-        local parentSize = getParentSize(v.Parent)
-        local neededScale = max(imageSizeLimit - max(parentSize.X, parentSize.Y), 0) + extraPx
-
-        v.HQHolder.Parent = nil
-        v.Holder.Parent = v.Parent
-        v.Instance.Parent = v.Holder
-
-        v.Holder.Size = U2n(1, neededScale, 1, neededScale)
-        v.Instance.Size = U2n(1, -neededScale, 1, -neededScale)
+        holderParent = parent
+        qualityParent = nil
+        holderSize = U2n(1, neededScale, 1, neededScale)
     else
-        v.Holder.Parent = nil
-        v.HQHolder.Parent = v.Parent
-        v.Instance.Parent = v.HQHolder
-
-        v.Instance.Size = sizeU
+        holderParent = nil
+        qualityParent = parent
     end
+    local instanceParent = extraPx > 0 and data.Holder or data.HQHolder
+
+    local previous = data._refreshState
+    if previous
+        and previous.Parent == parent
+        and previous.ParentSize == parentSize
+        and previous.Intensity == data._i
+        and previous.ObjectEnabled == data.Enabled
+        and previous.LibraryEnabled == lib.Enabled
+        and previous.ImageSizeLimit == imageSizeLimit
+        and data.Holder.Parent == holderParent
+        and data.HQHolder.Parent == qualityParent
+        and data.Instance.Parent == instanceParent
+        and data.Instance.Size == instanceSize
+        and (not holderSize or data.Holder.Size == holderSize)
+    then
+        return
+    end
+
+    if data.Holder.Parent ~= holderParent then
+        data.Holder.Parent = holderParent
+    end
+    if data.HQHolder.Parent ~= qualityParent then
+        data.HQHolder.Parent = qualityParent
+    end
+    if data.Instance.Parent ~= instanceParent then
+        data.Instance.Parent = instanceParent
+    end
+    if holderSize and data.Holder.Size ~= holderSize then
+        data.Holder.Size = holderSize
+    end
+    if data.Instance.Size ~= instanceSize then
+        data.Instance.Size = instanceSize
+    end
+
+    data._refreshState = {
+        Parent = parent,
+        ParentSize = parentSize,
+        Intensity = data._i,
+        ObjectEnabled = data.Enabled,
+        LibraryEnabled = lib.Enabled,
+        ImageSizeLimit = imageSizeLimit
+    }
 end
 
 local rs = game:GetService("RunService")
-local se = rs.RenderStepped
-local newQFlag
 
 rs.PreRender:Connect(function()
     camera = workspace.CurrentCamera or camera
     vps = camera.ViewportSize
-    
+
     qualityLevel = ugs.SavedQualityLevel.Value
     imageSizeLimit = qualityLevel > 3 and HQimageSizeLimit or LQImageSizeLimit
-    
-    local newQ = (qualityLevel > 3) ~= (prevQ > 3)
-    prevQ = qualityLevel
-    newQFlag = newQFlag or newQ
-    
-    if qualityLevel > 3 then
-        for _, v in uiBlurs do
-            spawn(blurRefresh, v, newQ)
-        end
-    end
-end)
 
-spawn(function()
-    local ev = rs.Stepped
-    local evRep = 1
-    
-    while true do
-        if qualityLevel > 3 or #uiBlurs == 0 then wait() else
-            for _, v in uiBlurs do
-                local i = v._i
-                if v._p ~= i or newQFlag then
-                    proxyToData[v]._p = i
-                    spawn(blurRefresh, v, newQFlag)
-                end
-                
-                for i = 1, evRep do ev:Wait() end
-            end
-        end
-        
-        newQFlag = false
+    -- blurRefresh is non-yielding. Calling it directly avoids spawning one task
+    -- per blur object on every rendered frame.
+    for _, v in uiBlurs do
+        blurRefresh(v)
     end
 end)
 
@@ -14338,10 +14758,6 @@ local function newBlurObject(name, parent)
     qualityLevel = ugs.SavedQualityLevel.Value
     imageSizeLimit = qualityLevel > 3 and HQimageSizeLimit or LQImageSizeLimit
 
-    local newQ = (qualityLevel > 3) ~= (prevQ > 3)
-    prevQ = qualityLevel
-    newQFlag = newQFlag or newQ
-    
     local a, b, c = prepareInstances()
     a.Name = name or a.Name
     c.Name = a.Name
